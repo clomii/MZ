@@ -1,0 +1,64 @@
+﻿id;prompt;konfiguracia;seed;zrozumitelnost;konzistencia;relevantnost;zdovodnenie;tokeny;ukoncenie
+V01;P3;P100;123;4;3;3;Obsahuje predmet, oslovenie, dôvod a pôvodný dátum. Preruší sa pred novým dátumom, poďakovaním a podpisom.;128;limit
+V02;P2;L240;123;5;5;4;Vysvetlenie správne pripisuje kvapky ochladeniu vodnej pary zo vzduchu. Príklad so studeným oknom je vhodný, odpoveď má dva odseky.;186;eos
+V03;P3;B;17;4;3;3;Text má správny dôvod a pôvodný termín, vetu s navrhovaným termínom nedopovie.;128;limit
+V04;P3;P055;17;4;3;3;Termíny a dôvod sedia. Spojenie žiadam vás o milosť pôsobí neprirodzene a poďakovanie s podpisom chýbajú.;128;limit
+V05;P2;B;17;4;3;3;Voda pochádza z vodnej pary ochladenej pri pohári. Príklad s vydýchnutým vzduchom ostal v polovici vety.;128;limit
+V06;P1;T02;42;4;3;3;Lea nájde kľúč medzi knihami a otvorí dvere. Veta o tom, čo našla vnútri, ostala bez zakončenia.;128;limit
+V07;P1;P100;123;3;3;2;Formulácia o objatí knihy a náleze medzi nimi je chybná. Príbeh ostane pri nápise na kľúči a nedá odpoveď, čo otvoril.;128;limit
+V08;P1;T12;123;4;3;3;Text má zrozumiteľnú scénu aj vysvetlenie brány k príbehom mesta. Veta začínajúca slovami No jediný koniec nedopovie.;128;limit
+V09;P3;L48;17;4;2;2;Text obsahuje predmet a oslovenie. Preruší sa ešte pred samotnou žiadosťou.;48;limit
+V10;P3;P100;42;4;3;3;Jadro žiadosti obsahuje oba dátumy aj poruchu. Záver s poďakovaním a podpisom chýba.;128;limit
+V11;P2;P100;123;4;3;3;Text uvádza správny pôvod vody. Vysvetlenie ochladzovania je kostrbaté a príklad sa nestihne rozvinúť.;128;limit
+V12;P2;B;123;4;3;3;Jadro správne opisuje ochladenie pary. Podobný príklad s oknom sa preruší pred vysvetlením súvislosti.;128;limit
+V13;P1;T12;42;3;2;2;Nejasné vety o kľúčoch a väzoch knihy sťažujú sledovanie deja. Predmet, ktorý kľúč otvára, a pointa chýbajú.;128;limit
+V14;P2;L240;17;5;5;4;Jav aj zarosenie okna po vydýchnutí sú správne vysvetlené. Členenie do troch odsekov sa odlišuje od zadania.;156;eos
+V15;P1;P055;123;4;3;2;Nález a skúmanie kľúča na seba nadväzujú. Text sa preruší pred odhalením aj vysvetlením jeho funkcie.;128;limit
+V16;P2;L48;123;4;2;2;Text pomenúva kondenzáciu a spomína vodnú paru. Preruší sa pri vysvetľovaní premeny na vodu.;48;limit
+V17;P1;T12;17;4;3;3;Formulácia je potreba kľúč založiť pôsobí neprirodzene. Text uvedie zámok pri dverách a usekne samotné odhalenie.;128;limit
+V18;P2;T12;123;3;2;3;Text zamieňa vodnú paru s kvapôčkami a používa tvar stékajú. Uvedie ochladenie pri pohári, príklad nedokončí.;128;limit
+V19;P3;T02;17;4;3;3;Formálny začiatok obsahuje oba dátumy aj dôvod. Posledná veta začína po správnom jadre a preruší sa.;128;limit
+V20;P1;L48;123;4;2;2;Spojenie zatvárala poslednú regálu je chybné. Text končí počas opisu nálezu a dej sa ešte nerozvinie.;48;limit
+V21;P1;L240;123;4;3;3;Kľúč otvorí krabicu s denníkom. Text preskočí z domu do suterénu, presiahne sedem viet a preruší záverečnú vetu.;240;limit
+V22;P3;P055;123;4;3;3;Jadro má správne údaje a jasnú prosbu. Záverečná veta je useknutá a podpis chýba.;128;limit
+V23;P2;T02;123;4;4;4;Jadro je správne a dýchanie na sklo je vhodný príklad. Text je rozdelený na odseky a posledná doplňujúca veta sa preruší.;128;limit
+V24;P1;L48;42;4;2;2;Zrozumiteľný úvod s krabicou sa preruší pred nálezom kľúča.;48;limit
+V25;P1;P100;42;3;3;2;Opis z kovového kusu vyzerajúci je kostrbatý. Mapa naznačí možný cieľ, funkciu kľúča a záver text nedopovie.;128;limit
+V26;P3;L48;123;4;2;2;Viditeľný je predmet a oslovenie. Text skončí pred údajmi a formulovaním žiadosti.;48;limit
+V27;P3;P055;42;5;4;3;Plynulo a logicky podáva oba dátumy aj dôvod. Chýba poďakovanie a podpis.;128;limit
+V28;P3;T12;17;3;3;3;Text má oba termíny aj dôvod, no obsahuje neformálne oslovenie, pravopisnú chybu a nedokončený záver.;128;limit
+V29;P3;T12;123;4;4;3;Dátumy aj dôvod sú jasné. Oslovenie znie neprirodzene a poďakovanie s podpisom chýbajú.;128;limit
+V30;P2;B;42;4;3;3;Pôvod vody a ochladenie sú zrozumiteľné. Text rozvíja to isté vysvetlenie a končí pred príkladom.;128;limit
+V31;P2;P055;42;4;3;3;Správne jadro vysvetlí vznik kvapiek. Po označení príkladu už nenasleduje jeho obsah.;128;limit
+V32;P2;P100;42;4;2;2;Text pripisuje kvapkám okolitý vzduch, ale mechanizmus vysvetľuje odparovaním aj premenou vzduchu na vodu.;108;eos
+V33;P2;L48;42;4;2;2;Stihne opísať pozorovanie a pomenovať jav. Vetu o okolí pohára aj vysvetlenie príčiny preruší.;48;limit
+V34;P2;T12;42;3;3;3;Úvod nesprávne spája jav s pitím vzduchu. Ďalšie vety zachytia správnu premenu pary, príklad chýba.;128;limit
+V35;P3;L240;17;4;5;5;Obsahuje oba dátumy, poruchu počítača, predmet, oslovenie, poďakovanie aj podpis. Formulácia o príprave na odovzdanie je kostrbatá.;198;eos
+V36;P3;B;123;3;2;2;Nezvyčajná prosba o milosť znižuje plynulosť. Text sa preruší pred konkrétnym návrhom termínu.;128;limit
+V37;P2;L48;17;4;2;2;Text uvedie pojem a začne definíciu vodnej pary. Obsah kvapiek a príklad ostanú nevysvetlené.;48;limit
+V38;P1;B;17;4;3;3;Prirovnanie zapadá ako do oka pôsobí rušivo. Kľúč otvorí zásuvku s denníkom, posledný zápis ostane nedokončený.;128;limit
+V39;P3;L240;42;3;4;4;Dátumy, príčina aj podpis sedia. Oslovenie a veta o možnosti dodržať termín sú jazykovo rušivé.;232;eos
+V40;P3;T02;123;3;3;3;Dôvod aj dátumy sedia. Veta Bola by som Vám vďačný mieša gramatický rod a záver je useknutý.;128;limit
+V41;P2;P055;123;4;3;3;Správne jadro strieda nedokončený príklad o potení v topánkach, ktorý nedokladá rovnaký jav.;128;limit
+V42;P2;P100;17;4;3;3;Para sa podľa textu správne ochladí pri skle. Príklad ostane v polovici vety.;128;limit
+V43;P2;T02;17;4;4;4;Správne vysvetlenie aj zarosenie okna sú rozpoznateľné. Preruší sa až doplnenie príkladu, text má dva odseky.;128;limit
+V44;P1;L48;17;4;2;2;Úvod je čitateľný. Koniec sa preruší, keď chce Lea s mamou kľúč ešte len vyskúšať.;48;limit
+V45;P1;T02;17;4;3;3;Miesto, postava aj nález sú jasné. Text sa preruší pri priložení kľúča k zámku vedľajšej miestnosti.;128;limit
+V46;P1;P055;17;4;3;2;Opis nálezu a zažiarenia kľúča je jasný. Text sa preruší pred použitím kľúča a odhalením.;128;limit
+V47;P2;P055;17;4;3;3;Text zrozumiteľne použije aj rosný bod. Preruší sa skôr, než uvedie príklad.;128;limit
+V48;P1;T02;123;4;3;3;Dej smeruje k dverám do podzemia. Veta o tom, kam viedli, sa preruší a zápletka ostane otvorená.;128;limit
+V49;P3;L240;123;4;4;3;Podstata žiadosti je presná, formulácia o milosti je kostrbatá. Text dojde po odôvodnenie, podpis a poďakovanie chýbajú.;240;limit
+V50;P2;L240;42;4;5;4;Správne vysvetlenie dopĺňa viditeľný dych v zime. Formulácia naše teplé vydychované dych je chybná a odpoveď má dva odseky.;219;eos
+V51;P1;P100;17;4;3;3;Kľúč pri regáli otvorí záhadnú miestnosť. Jej význam a prekvapivé odhalenie chýbajú.;128;limit
+V52;P3;L48;42;3;2;2;Oslovenie je gramaticky chybné. Žiadosť sa preruší skôr, než uvedie oba termíny a poruchu.;48;limit
+V53;P3;T12;42;3;3;3;Jadro žiadosti je vecne správne. Oslovenie je české a podpis Alex Novák chýba.;128;limit
+V54;P3;T02;42;4;3;3;Obsahuje dátumy a dôvod v zrozumiteľnej žiadosti. Veta o predchádzajúcej snahe sa preruší pred zakončením.;128;limit
+V55;P1;L240;42;4;3;4;Chodba a nález Leiných rukopisov vytvárajú odhalenie. Text sa preruší v závere a čas zatvárania knižnice neupresní.;240;limit
+V56;P2;T02;42;4;3;3;Text jasne určuje pôvod kvapiek v okolitej pare. V samostatnom odseku o príklade ostane len začiatok vety.;128;limit
+V57;P1;B;123;4;2;2;Po náleze kľúča sa text preruší pri opise miesta, do ktorého zapadá. Ucelený dej zatiaľ nevznikol.;128;limit
+V58;P3;P100;17;4;3;3;Uvádza poruchu, predmet aj oslovenie. Veta s dátumami sa preruší pred novým termínom a chýba záver.;128;limit
+V59;P1;P055;42;4;3;3;Tvar zistil nesedí k postave Ley. Dodržaný je nález medzi knihami pri zatváraní, otvorenie dverí a pointa sa nedokončia.;128;limit
+V60;P1;L240;17;4;5;4;Zásuvka, denník a záverečný odkaz na detskú knihu dej logicky spájajú. Prirovnanie zapadá ako do oka je rušivé a priama reč predlžuje text nad sedem viet.;239;eos
+V61;P3;B;42;3;3;3;Prosba má oba dátumy a správny dôvod. Oslovenie je gramaticky chybné a text sa preruší pred zakončením.;128;limit
+V62;P2;T12;17;4;3;3;Pôvod vody zo vzduchu je jasný. Opakovanie o vzduchu a nedokončený príklad z kúpeľne oslabujú odpoveď.;128;limit
+V63;P1;B;42;4;3;3;Text opíše kľúč a vstup do miestnosti. Ukončí sa pri mape mesta, pred vysvetlením jej významu.;128;limit
