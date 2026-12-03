@@ -34,6 +34,7 @@
 
 \begin{document}
 \maketitle
+\raggedbottom
 
 \begin{abstract}
 Štúdia skúma vplyv limitu dĺžky, teploty a prahu top-\(p\) na texty generované
@@ -49,7 +50,66 @@ deväť párovaných výstupov.
 generovanie textu, jazykový model, EuroLLM, top-\(p\), teplota, vzorkovanie
 \end{IEEEkeywords}
 
-\section{Model a princíp generovania}
+\section{Popis problému (2)}
+
+Predtrénovaný jazykový model môže na ten istý prompt vytvoriť rôzne odpovede.
+Priebeh generovania ovplyvňuje spôsob výberu tokenov aj povolená dĺžka výstupu.
+Krátky limit môže napríklad prerušiť príbeh pred pointou alebo e-mail pred
+uvedením nového termínu. Nastavenia vzorkovania zasa ovplyvňujú, aké formulácie
+a pokračovania má model šancu vybrať.
+
+Cieľom práce je porovnať, ako sa pri jednom predtrénovanom modeli mení
+zrozumiteľnosť, konzistencia a relevantnosť textu pri zmene limitu dĺžky,
+teploty alebo prahu top-\(p\). Meranie sleduje aj počet vygenerovaných tokenov
+a dôvod ukončenia každej odpovede.
+
+\section{Popis existujúcich metód (6)}
+
+\subsection{Autoregresívne generovanie}
+
+Token je jednotka textu, napríklad celé slovo, jeho časť alebo interpunkcia. Model vypočíta
+skóre kandidátov pre nasledujúci token zo vstupu a doterajšieho výstupu. Po spracovaní skóre
+vyberie jeden token, pripojí ho k výstupu a krok zopakuje.
+
+\subsection{Greedy dekódovanie a lúčové vyhľadávanie}
+
+Pri greedy dekódovaní sa v každom kroku vyberie najpravdepodobnejší token.
+Lúčové vyhľadávanie (beam search) priebežne uchováva viac kandidátskych
+sekvencií. V každom kroku ich rozšíri a podľa skóre sekvencií ponechá skupinu
+najlepších pokračovaní. Šírka lúča určuje počet uchovávaných kandidátov.
+Obe metódy možno použiť pri deterministickom dekódovaní.~\cite{hfdecoding,nucleus}
+
+\subsection{Náhodné vzorkovanie a teplota}
+
+Pri náhodnom vzorkovaní sa ďalší token žrebuje podľa jeho pravdepodobnosti.
+Teplota \(T>0\) upravuje rozdelenie ešte pred výberom. Ak \(s_i\) označuje
+skóre tokenu \(i\), jeho pravdepodobnosť po použití teploty je
+\begin{equation}
+  P_T(i) = \frac{\exp(s_i/T)}{\sum_j \exp(s_j/T)},
+\end{equation}
+kde súčet prechádza tokenmi slovníka. Pri \(T<1\) sa pravdepodobnosť
+sústreďuje na silnejších kandidátov a pri \(T>1\) je rozdelenie
+rovnomernejšie. Aj pri \(T=0{,}20\) prebieha náhodné vzorkovanie.~\cite{nucleus}
+
+\subsection{Filtrovanie kandidátov pomocou top-k a top-p}
+
+Top-\(k\) vzorkovanie obmedzí výber na \(k\) najpravdepodobnejších tokenov.
+Pri top-\(p\) sa počet kandidátov prispôsobuje rozdeleniu pravdepodobností
+v danom kroku.~\cite{nucleus}
+
+Vzorkovanie top-\(p\) ponechá najmenšiu skupinu najpravdepodobnejších tokenov, ktorých súčet
+pravdepodobností dosiahne prah p. Po prepočítaní pravdepodobností sa vzorkuje z tejto skupiny.
+Pri pravdepodobnostiach 0,50, 0,30, 0,15 a 0,05 a p = 0,75 zostanú prvé dva tokeny. Pri p =
+1,00 sa vzorkuje z celého rozdelenia po zohľadnení teploty. Teplota môže aj pri rovnakom p
+zmeniť počet kandidátov.~\cite{nucleus}
+
+\subsection{Limit dĺžky a ukončenie generovania}
+
+Parameter \texttt{n\_predict} v llama.cpp určuje najvyšší povolený počet nových tokenov.
+Generovanie sa môže skončiť skôr, keď model vyberie koncový token. Ak dosiahne strop, skrátiť
+sa môže aj posledná veta.~\cite{llamaserver}
+
+\section{Návrh metódy a výber testovacích dát (4)}
 
 \subsection{Výber modelu}
 
@@ -65,36 +125,9 @@ kondenzácie model uviedol aj nesprávny smer premeny skupenstva. Pre hlavné me
 väčšiu verziu s novším doladením na inštrukcie a znovu spustil všetkých 63
 kombinácií.~\cite{euro9,pilot}
 
-Hlavné meranie prebehlo 29. novembra 2026 na Windows v Pythone 3.10.11 s nástrojom llama.cpp
-b12843 a backendom Vulkan na NVIDIA GeForce RTX 4070 Ti. Kontext mal 2~048 tokenov. Skript
-zabalil každý prompt do šablóny ChatML a tokenizer ho previedol na identifikátory tokenov.
-Každý beh začal samostatným promptom a určeným seedom.~\cite{chatml,llamaserver}
+\subsection{Experimentálny plán}
 
-\subsection{Výber nasledujúceho tokenu}
-
-Token je jednotka textu, napríklad celé slovo, jeho časť alebo interpunkcia. Model vypočíta
-skóre kandidátov pre nasledujúci token zo vstupu a doterajšieho výstupu. Po spracovaní skóre
-vyberie jeden token, pripojí ho k výstupu a krok zopakuje.
-
-\textbf{Temperature ($T$)} určuje, akou hodnotou sa delia skóre tokenov pred výpočtom
-pravdepodobností funkciou softmax. Pri T pod 1 sa pravdepodobnosť sústreďuje na silnejších
-kandidátov. Pri T nad 1 je rozdelenie rovnomernejšie. Aj pri T = 0,20 prebieha náhodné
-vzorkovanie.
-
-\textbf{Top-\(p\)} ponechá najmenšiu skupinu najpravdepodobnejších tokenov, ktorých súčet
-pravdepodobností dosiahne prah p. Po prepočítaní pravdepodobností sa vzorkuje z tejto skupiny.
-Pri pravdepodobnostiach 0,50, 0,30, 0,15 a 0,05 a p = 0,75 zostanú prvé dva tokeny. Pri p =
-1,00 sa vzorkuje z celého rozdelenia po zohľadnení teploty. Teplota môže aj pri rovnakom p
-zmeniť počet kandidátov.~\cite{llamaserver,nucleus}
-
-\textbf{Limit dĺžky (\texttt{n\_predict})} určuje najvyšší povolený počet nových tokenov.
-Generovanie sa môže skončiť skôr, keď model vyberie koncový token. Ak dosiahne strop, skrátiť
-sa môže aj posledná veta.~\cite{llamaserver}
-
-\section{Návrh experimentu}
-
-Navrhol som tri slovenské prompty, ktoré testujú tvorbu príbehu, vysvetlenie javu a dodržanie
-presných formálnych inštrukcií. Každý prompt dostal všetkých sedem konfigurácií. Každú
+Každý prompt dostal všetkých sedem konfigurácií. Každú
 kombináciu som spustil so seedmi 17, 42 a 123. Seed je počiatočná hodnota generátora
 pseudonáhodných čísel. Vzniklo $3 \times 7 \times 3 = 63$ textov a 9 textov na konfiguráciu.
 Nastavenia sumarizuje tabuľka~\ref{tab:nastavenia}.
@@ -130,6 +163,44 @@ L240 & 0,70 & 0,90 & 240 & Vyšší limit dĺžky \\
 \end{tabularx}
 \end{table}
 
+\subsection{Testovacie dáta}
+
+Testovaciu sadu tvoria tri ručne zostavené slovenské prompty. Príbeh overuje
+dodržanie zápletky a počtu viet, vysvetlenie umožňuje posúdiť vecnú správnosť
+a e-mail má presne určené dátumy aj náležitosti. Táto trojica pokrýva tvorivú,
+vysvetľovaciu a formálnu úlohu.
+
+\noindent\textbf{P1 Príbeh z knižnice}\par\nopagebreak[4]
+Napíš krátky príbeh po slovensky v 5 až 7 vetách. Lea pri zatváraní mestskej knižnice nájde
+medzi knihami tajomný kľúč. Vysvetli v príbehu, čo kľúč otvára, a zakonči ho prekvapivým, ale
+logickým odhalením. Nepíš nadpis.
+
+\noindent\textbf{P2 Vysvetlenie kondenzácie}\par\nopagebreak[4]
+Vysvetli po slovensky žiakovi základnej školy, prečo sa na vonkajšej strane pohára so studenou
+vodou tvoria kvapky. Použi pojem kondenzácia, vysvetli, odkiaľ pochádza voda v kvapkách, a
+pridaj jeden podobný príklad zo života. Napíš jeden krátky odsek.
+
+\noindent\textbf{P3 Formálna správa vyučujúcemu}\par\nopagebreak[4]
+Napíš po slovensky krátky formálny e-mail vyučujúcemu. Požiadaj o posun termínu odovzdania
+seminárnej práce z 10. decembra na 13. decembra pre technickú poruchu počítača. Uveď predmet,
+oslovenie, prosbu a poďakovanie. Podpíš sa menom Alex Novák.
+
+\section{Experimentovanie a vyhodnotenie (8)}
+
+\subsection{Priebeh experimentu}
+
+Hlavné meranie prebehlo 29. novembra 2026 na Windows v Pythone 3.10.11 s nástrojom llama.cpp
+b12843 a backendom Vulkan na NVIDIA GeForce RTX 4070 Ti. Kontext mal 2~048 tokenov. Skript
+zabalil každý prompt do šablóny ChatML a tokenizer ho previedol na identifikátory tokenov.
+Každý beh začal samostatným promptom a určeným seedom.~\cite{llamaserver,chatml}
+
+\subsection{Hodnotenie kvality}
+
+Každý výstup dostal tri samostatné známky od 1 do 5. Hodnotiteľ (asistent ChatGPT) dostal
+prompt, odpoveď a náhodne priradený identifikátor. Nastavenia sa k známkam pripojili až po
+hodnotení. Každá zo 63 odpovedí bola pre svoj prompt odlišná. Pridelené známky a zdôvodnenia
+sú v súbore \nolinkurl{hodnotenie.csv}. Bodovacie pravidlá uvádza tabuľka~\ref{tab:rubrika}.
+
 \begin{table*}[!t]
 \centering
 \caption{Pravidlá na pridelenie skóre}
@@ -150,33 +221,7 @@ Body & Zrozumiteľnosť Z & Konzistencia K & Relevantnosť R \\
 \end{tabularx}
 \end{table*}
 
-\subsection{P1 Príbeh z knižnice}
-
-Napíš krátky príbeh po slovensky v 5 až 7 vetách. Lea pri zatváraní mestskej knižnice nájde
-medzi knihami tajomný kľúč. Vysvetli v príbehu, čo kľúč otvára, a zakonči ho prekvapivým, ale
-logickým odhalením. Nepíš nadpis.
-
-\subsection{P2 Vysvetlenie kondenzácie}
-
-Vysvetli po slovensky žiakovi základnej školy, prečo sa na vonkajšej strane pohára so studenou
-vodou tvoria kvapky. Použi pojem kondenzácia, vysvetli, odkiaľ pochádza voda v kvapkách, a
-pridaj jeden podobný príklad zo života. Napíš jeden krátky odsek.
-
-\subsection{P3 Formálna správa vyučujúcemu}
-
-Napíš po slovensky krátky formálny e-mail vyučujúcemu. Požiadaj o posun termínu odovzdania
-seminárnej práce z 10. decembra na 13. decembra pre technickú poruchu počítača. Uveď predmet,
-oslovenie, prosbu a poďakovanie. Podpíš sa menom Alex Novák.
-
-\section{Hodnotenie kvality}
-
-Každý výstup dostal tri samostatné známky od 1 do 5. Hodnotiteľ (asistent ChatGPT) dostal
-prompt, odpoveď a náhodne priradený identifikátor. Nastavenia sa k známkam pripojili až po
-hodnotení. Každá zo 63 odpovedí bola pre svoj prompt odlišná. Pridelené známky a zdôvodnenia
-sú v súbore \nolinkurl{hodnotenie.csv}. Bodovacie pravidlá uvádza tabuľka~\ref{tab:rubrika}.
-
-\subsection{Kontrola požiadaviek jednotlivých promptov}
-
+\par\medskip\noindent\textbf{Kontrola požiadaviek jednotlivých promptov}\par\nopagebreak[4]
 \textbf{P1} Krátky príbeh bez nadpisu v 5 až 7 vetách. Lea nájde kľúč medzi knihami pri
 zatváraní mestskej knižnice. Dej vysvetlí, čo kľúč otvoril, a vedie k prekvapivému odhaleniu,
 ktoré zapadá do deja.
@@ -188,15 +233,14 @@ správnosť som overil podľa USGS.~\cite{usgs}
 \textbf{P3} Predmet, oslovenie, formálna prosba o posun z 10. na 13. decembra, porucha
 počítača, poďakovanie a podpis Alex Novák.
 
-\subsection{Výpočet výsledkov}
-
+\par\medskip\noindent\textbf{Výpočet výsledkov}\par\nopagebreak[4]
 Pre každú konfiguráciu som vypočítal priemer každej známky z deviatich výstupov. Celkové skóre
 je priemer všetkých 27 známok danej konfigurácie. Objektívne ukazovatele sú počet tokenov
 hlásený serverom a počet behov ukončených limitom (\texttt{stop\_type = limit}). Pri
 prirodzenom ukončení (\texttt{eos}) počet zahŕňa koncový token. Tabuľky uvádzajú zaokrúhlené
 hodnoty.
 
-\section{Výsledky merania}
+\subsection{Výsledky merania}
 
 Z, K a R označujú zrozumiteľnosť, konzistenciu a relevantnosť. V prvom prehľade má každý
 riadok deväť výstupov. Stĺpec Stop na limite počíta behy, ktoré vyčerpali povolený počet
@@ -250,8 +294,7 @@ L240 & 3,78 & 4,56 & 4,00 & 9 / 0 / 0 \\
 \end{tabular*}
 \end{table}
 
-\subsection{Vplyv dĺžky}
-
+\par\medskip\noindent\textbf{Vplyv dĺžky}\par\nopagebreak[4]
 Pri rovnakej teplote 0,70 a top-p 0,90 sa pri limitoch 48 aj 128 zastavilo na strope 9 z 9
 výstupov. Pri limite 240 strop dosiahli 3 z 9 výstupov. Boli to dva príbehy a jeden e-mail. V
 každej z deviatich dvojíc sa všetky tokeny kratšieho výstupu zhodovali so začiatkom dlhšieho
@@ -262,13 +305,22 @@ Pri prechode zo 128 na 240 tokenov stúplo priemerné celkové skóre z 3,11 na 
 všetkých deväť porovnaných výstupov. Najviac vzrástla konzistencia (z 2,78 na 4,33), pretože
 model častejšie stihol uzavrieť príbeh, uviesť príklad alebo dokončiť správu.
 
-\section{Ukážky a diskusia}
+\par\medskip\noindent\textbf{Vplyv vzorkovania}\par\nopagebreak[4]
+Nižšia teplota T02 dosiahla 3,44 oproti 3,11 v B. Päť výstupov sa zlepšilo a štyri ostali na
+rovnakom skóre. Pri T12 bolo celkové skóre 3,07. Najzreteľnejší pokles proti B bol v
+zrozumiteľnosti, z 3,78 na 3,44.
+
+Nižší prah top-p = 0,55 zlepšil priemer na 3,33, hlavne pri e-mailoch. Pri top-p = 1,00 vyšlo
+celkové skóre 3,11, rovnako ako v B. Jediný prirodzene ukončený výstup P100 bol V32. Pripísal
+vznik kvapiek premene vzduchu na vodu, preto dostal za relevantnosť iba 2 body. Technické
+ukončenie a vecnú správnosť bolo potrebné posúdiť samostatne.
+
+\subsection{Ukážky výstupov}
 
 Texty v každej dvojici vznikli z rovnakého promptu a seedu. Ukážky zachovávajú aj pôvodné
 znaky formátovania a prerušené vety.
 
-\subsection{Príbeh pri dvoch limitoch}
-
+\par\addvspace{6pt}\noindent\textbf{Príbeh pri dvoch limitoch}\par\nopagebreak[4]
 \begin{modelovytext}{V44}{L48}{17}{48 tokenov, limit}{4/2/2}
 Lea pri odchode z mestskej knižnice si všimne, že medzi regálmi leží malý, takmer
 nepozorovateľný kľúč. Keď sa vráti s mamou, rozhodnú sa ho skúsi
@@ -291,8 +343,7 @@ V44 sa preruší tesne pred použitím kľúča. V60 pokračuje rovnakým dejom.
 denníkom a posledná poznámka vysvetlí, čo postavy hľadali. Započítaním viet v priamej reči
 výstup presahuje zadaných sedem viet, preto dostal za relevantnosť 4 body.
 
-\subsection{Vysvetlenie pri dvoch teplotách}
-
+\par\addvspace{6pt}\noindent\textbf{Vysvetlenie pri dvoch teplotách}\par\nopagebreak[4]
 \begin{modelovytext}{V23}{T02}{123}{128 tokenov, limit}{4/4/4}
 Keď vložíš pohár so studenou vodou von, na jeho vonkajšej strane sa začnú tvoriť kvapky. Tento
 jav sa volá **kondenzácia**. Vzduch okolo pohára je teplý a obsahuje vodnú paru. Keď sa pohár
@@ -316,8 +367,7 @@ príklad dýchania na studené sklo. Pri teplote 1,20 výstup V18 označil vodn�
 potom ju opísal ako látku, ktorá sa až následne mení na kvapôčky. Pri kondenzácii sa plynná
 vodná para mení na kvapalnú vodu.~\cite{usgs}
 
-\subsection{Formálna žiadosť pri dvoch limitoch}
-
+\par\addvspace{6pt}\noindent\textbf{Formálna žiadosť pri dvoch limitoch}\par\nopagebreak[4]
 \begin{modelovytext}{V03}{B}{17}{128 tokenov, limit}{4/3/3}
 **Téma: Požiadavka na posunutie termínu odovzdania seminárnej práce**
 
@@ -352,18 +402,7 @@ V03 sa preruší v mieste, kde má byť nový termín. V35 doplní 13. december,
 podpis Alex Novák. Za splnenie zadania dostal 5 bodov. Pri zrozumiteľnosti stratil bod za
 kostrbatú formuláciu „som sa včas nebol schopný pripraviť“.
 
-\subsection{Vplyv vzorkovania}
-
-Nižšia teplota T02 dosiahla 3,44 oproti 3,11 v B. Päť výstupov sa zlepšilo a štyri ostali na
-rovnakom skóre. Pri T12 bolo celkové skóre 3,07. Najzreteľnejší pokles proti B bol v
-zrozumiteľnosti, z 3,78 na 3,44.
-
-Nižší prah top-p = 0,55 zlepšil priemer na 3,33, hlavne pri e-mailoch. Pri top-p = 1,00 vyšlo
-celkové skóre 3,11, rovnako ako v B. Jediný prirodzene ukončený výstup P100 bol V32. Pripísal
-vznik kvapiek premene vzduchu na vodu, preto dostal za relevantnosť iba 2 body. Technické
-ukončenie a vecnú správnosť bolo potrebné posúdiť samostatne.
-
-\section{Záver a obmedzenia}
+\subsection{Záver a obmedzenia}
 
 Pri tomto modeli a promptoch sa oplatilo najprv zvoliť dostatočný limit, aby model stihol
 splniť záverečné požiadavky. Porovnanie ukazuje výsledok jedného kvantizovaného modelu na
@@ -371,10 +410,9 @@ troch promptoch a troch seedoch. Skóre pridelil jeden hodnotiteľ a experiment 
 zmenu jedného parametra. Kombinácie viacerých zmien a výsledky na ďalších promptoch by
 vyžadovali ďalšie meranie.
 
-\appendices
+\subsection{Zopakovanie experimentu}
 
-\section{Zopakovanie experimentu}
-
+\begin{samepage}
 Skript potrebuje Python 3.10 alebo novší, súbor modelu GGUF a rozbalený server llama.cpp.
 Používa štandardnú knižnicu Pythonu. Na Windows s podporou Vulkanu stiahni archív
 llama-b12843-bin-win-vulkan-x64.zip a váhy z pripnutej revízie. Príkazy spusti v PowerShelli z
@@ -387,6 +425,7 @@ python .\experiment.py generuj `
   --model .\EuroLLM-9B-Instruct-2512.Q4_K_M.gguf `
   --gpu-layers 99 --output .\vysledky-zopakovane
 \end{Verbatim}
+\end{samepage}
 
 Skript overí SHA-256 váh, spustí llama-server na lokálnej adrese 127.0.0.1, postupne odošle
 všetkých 63 požiadaviek a uloží odpovede do \nolinkurl{generovania.json}. Po skončení server ukončí. Pre
@@ -405,13 +444,24 @@ python .\experiment.py sumarizuj `
 \end{Verbatim}
 \end{samepage}
 
-\subsection{Súbory experimentu}
-
+\par\medskip\noindent\textbf{Súbory experimentu}\par\nopagebreak[4]
 Súbor \nolinkurl{generovania.json} obsahuje pôvodné prompty, model, nastavenia, seedy, texty a dôvody
 ukončenia. Súbory \nolinkurl{hodnotenie.csv} a \nolinkurl{suhrn.csv} obsahujú jednotlivé známky so zdôvodnením a ich
 súhrn. Pilotné výstupy sú v \nolinkurl{pilot_generovania.json}.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{10}
+
+\bibitem{hfdecoding}
+Hugging Face. Generation strategies.
+\href{https://huggingface.co/docs/transformers/main/en/generation_strategies}{Dostupné online}.
+
+\bibitem{nucleus}
+Holtzman a kol. (2020). The Curious Case of Neural Text Degeneration.
+\href{https://arxiv.org/abs/1904.09751}{Dostupné online}.
+
+\bibitem{llamaserver}
+ggml-org. Dokumentácia servera llama.cpp b12843.
+\href{https://github.com/ggml-org/llama.cpp/blob/b12843/tools/server/README.md}{Dostupné online}.
 
 \bibitem{euro9}
 UTTER Project. Karta modelu EuroLLM-9B-Instruct-2512.
@@ -432,14 +482,6 @@ UTTER Project. Karta pilotného modelu EuroLLM-1.7B-Instruct.
 \bibitem{chatml}
 UTTER Project. Oficiálna šablóna ChatML v použitej revízii.
 \href{https://huggingface.co/utter-project/EuroLLM-9B-Instruct-2512/blob/def82454026b0353f12e48a0de081a9ed380d91e/chat_template.jinja}{Dostupné online}.
-
-\bibitem{llamaserver}
-ggml-org. Dokumentácia servera llama.cpp b12843.
-\href{https://github.com/ggml-org/llama.cpp/blob/b12843/tools/server/README.md}{Dostupné online}.
-
-\bibitem{nucleus}
-Holtzman a kol. (2020). The Curious Case of Neural Text Degeneration.
-\href{https://arxiv.org/abs/1904.09751}{Dostupné online}.
 
 \bibitem{usgs}
 US Geological Survey (2019). Condensation and the Water Cycle.
