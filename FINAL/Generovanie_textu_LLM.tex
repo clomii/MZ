@@ -1,0 +1,482 @@
+% !TeX program = pdflatex
+% Zdroj je v UTF-8. Dva prechody pdfLaTeXu aktualizujú odkazy.
+\documentclass[conference,a4paper]{IEEEtran}
+
+\usepackage{cmap}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[slovak]{babel}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{lmodern}
+\usepackage[nopatch=item,expansion=false]{microtype}
+\usepackage{flushend}
+\usepackage[hidelinks,unicode]{hyperref}
+
+\addto\captionsslovak{%
+  \renewcommand{\abstractname}{Abstrakt}%
+  \renewcommand{\tablename}{Tabuľka}%
+  \renewcommand{\refname}{Zdroje}%
+}
+\renewcommand{\IEEEkeywordsname}{Kľúčové slová}
+
+\newenvironment{modelovytext}[5]{%
+  \par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}
+  {\small\textbf{#1 (#2)} \enspace|\enspace seed~#3 \enspace|\enspace #4\par
+  \noindent\textit{Z/K/R} = #5\par}
+  \begin{quote}\small\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}
+}{\end{quote}\end{minipage}\par\addvspace{4pt}}
+
+\title{Generovanie textu s využitím predtrénovaného LLM}
+\hypersetup{pdftitle={Generovanie textu s využitím predtrénovaného LLM},pdflang={sk-SK}}
+% Meno doplň do príkazu \author{\IEEEauthorblockN{Meno a priezvisko}}.
+\author{}
+
+\begin{document}
+\maketitle
+\raggedbottom
+
+\begin{abstract}
+V jednom experimente som skúmal vplyv stropu dĺžky, teploty a top-\(p\) na
+slovenské odpovede modelu EuroLLM-9B-Instruct-2512 v kvantizácii Q4\_K\_M.
+Deväť promptov, päť nastavení vzorkovania, dva stropy a tri seedy vytvorili
+270 behov. Server hlásil 132 zo 135 ukončení limitom pri strope 128 a 3 zo 135
+pri strope 512 tokenov. Všetkých 135 párov malo zhodný tokenový prefix.
+V zaslepenej vzorke 90 odpovedí stúplo pri vyššom strope priemerné skóre
+zrozumiteľnosti, konzistencie a relevantnosti z 3,09 na 3,58 z 5.
+Z 45 párov získalo lepšie skóre 30, rovnaké 9 a horšie 6.
+Všetkých sedem e-mailových pravidiel splnilo 0 zo 45 výstupov pri 128
+a 37 zo 45 pri 512 tokenoch. Obsah a použiteľnosť e-mailov sa posúdili
+samostatne.
+\end{abstract}
+
+\begin{IEEEkeywords}
+generovanie textu, jazykový model, EuroLLM, top-\(p\), teplota, vzorkovanie
+\end{IEEEkeywords}
+
+\section{Popis problému (2)}
+
+Predtrénovaný jazykový model môže na ten istý prompt vytvoriť rôzne odpovede.
+Priebeh generovania ovplyvňuje spôsob výberu tokenov aj povolená dĺžka výstupu.
+Krátky limit môže napríklad prerušiť príbeh pred pointou alebo e-mail pred
+uvedením nového termínu. Nastavenia vzorkovania zasa ovplyvňujú, aké formulácie
+a pokračovania má model šancu vybrať.
+
+Cieľom práce je porovnať, ako sa pri jednom predtrénovanom modeli mení
+zrozumiteľnosť, konzistencia a relevantnosť textu pri zmene limitu dĺžky,
+teploty alebo prahu top-\(p\). Meranie sleduje aj počet vygenerovaných tokenov
+a dôvod ukončenia každej odpovede.
+
+\section{Popis existujúcich metód (6)}
+
+\subsection{Autoregresívne generovanie}
+
+Token je jednotka textu, napríklad celé slovo, jeho časť alebo interpunkcia. Model vypočíta
+skóre kandidátov pre nasledujúci token zo vstupu a doterajšieho výstupu. Po spracovaní skóre
+vyberie jeden token, pripojí ho k výstupu a krok zopakuje.
+
+\subsection{Greedy dekódovanie a lúčové vyhľadávanie}
+
+Pri greedy dekódovaní sa v každom kroku vyberie najpravdepodobnejší token.
+Lúčové vyhľadávanie (beam search) priebežne uchováva viac kandidátskych
+sekvencií. V každom kroku ich rozšíri a podľa skóre sekvencií ponechá skupinu
+najlepších pokračovaní. Šírka lúča určuje počet uchovávaných kandidátov.
+Obe metódy možno použiť pri deterministickom dekódovaní.~\cite{hfdecoding,nucleus}
+
+\subsection{Náhodné vzorkovanie a teplota}
+
+Pri náhodnom vzorkovaní sa ďalší token žrebuje podľa jeho pravdepodobnosti.
+Teplota \(T>0\) upravuje rozdelenie ešte pred výberom. Ak \(s_i\) označuje
+skóre tokenu \(i\), jeho pravdepodobnosť po použití teploty je
+\begin{equation}
+  P_T(i) = \frac{\exp(s_i/T)}{\sum_j \exp(s_j/T)},
+\end{equation}
+kde súčet prechádza tokenmi slovníka. Pri \(T<1\) sa pravdepodobnosť
+sústreďuje na silnejších kandidátov a pri \(T>1\) je rozdelenie
+rovnomernejšie. Aj pri \(T=0{,}20\) je v experimente zapnuté vzorkovanie.
+Ak po filtrovaní zostane jediný kandidát, výber je v danom kroku jednoznačný.~\cite{nucleus}
+
+\subsection{Filtrovanie kandidátov pomocou top-k a top-p}
+
+Top-\(k\) vzorkovanie obmedzí výber na \(k\) najpravdepodobnejších tokenov.
+Pri top-\(p\) sa počet kandidátov prispôsobuje rozdeleniu pravdepodobností
+v danom kroku.~\cite{nucleus}
+
+Vzorkovanie top-\(p\) ponechá najmenšiu skupinu najpravdepodobnejších tokenov, ktorých súčet
+pravdepodobností dosiahne prah p. Po prepočítaní pravdepodobností sa vzorkuje z tejto skupiny.
+Pri pravdepodobnostiach 0,50, 0,30, 0,15 a 0,05 a p = 0,75 zostanú prvé dva tokeny. Pri p =
+1,00 sa v použitom nastavení filter vypína a vzorkuje sa z rozdelenia
+po zohľadnení teploty. Pri \(p<1\) môže teplota zmeniť aj počet kandidátov.~\cite{nucleus,llamaserver}
+
+\subsection{Limit dĺžky a ukončenie generovania}
+
+Parameter \texttt{n\_predict} v llama.cpp nastavuje rozpočet nových tokenov odpovede.
+Dokumentácia použitej verzie pripúšťa malé prekročenie pri nedokončenom
+viacbajtovom znaku. V uložených behoch k nemu nedošlo. Server hlási
+\texttt{limit}, keď sa generovanie ukončí vyčerpaním rozpočtu, a \texttt{eos},
+keď vyberie koncový token. Koncový token môže padnúť práve na hranici
+rozpočtu. Príznak \texttt{truncated} samostatne označuje prekročenie veľkosti
+kontextu. Skript také behy odmietal.~\cite{llamaserver,llamastop}
+
+\section{Návrh metódy a výber testovacích dát (4)}
+
+\subsection{Výber modelu}
+
+EuroLLM-9B-Instruct-2512 je viacjazyčný autoregresívny Transformer
+s približne 9 miliardami parametrov. Po predtrénovaní autori model
+doladili na plnenie inštrukcií. V karte modelu uvádzajú slovenčinu
+medzi podporovanými jazykmi. Na lokálne generovanie som použil
+váhy v súbore GGUF Q4\_K\_M s veľkosťou približne 5,58 GB.
+Všetky behy používajú rovnaký súbor váh z pripnutej revízie.
+Kvantizácia znižuje pamäťové nároky.~\cite{euro9,euroreport,gguf}
+
+\subsection{Experimentálny plán}
+
+Referenčná konfigurácia B používa teplotu 0,70 a top-\(p\) 0,90.
+Pri alternatívach T02 a T12 sa mení teplota. Pri P055 a P100
+sa mení prah top-\(p\). Zvolené hodnoty umožňujú vyskúšať
+koncentrovanejšie aj širšie rozdelenie oproti referencii.
+Vo variante P100 je filter top-\(p\) vypnutý. Poradie samplerov
+je teplota a potom top-\(p\).~\cite{llamaserver}
+
+\begin{table}[!ht]
+\centering
+\caption{Nastavenia vzorkovania pri stropoch 128 a 512 tokenov}
+\label{tab:plan}
+\footnotesize
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Kód & Teplota & Top-\(p\) & Zmena oproti B \\
+\midrule
+B    & 0,70 & 0,90 & referencia \\
+T02  & 0,20 & 0,90 & nižšia teplota \\
+T12  & 1,20 & 0,90 & vyššia teplota \\
+P055 & 0,70 & 0,55 & nižší prah \\
+P100 & 0,70 & 1,00 & vypnutý filter top-\(p\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Každá kombinácia z tabuľky~\ref{tab:plan} sa použila pri 128
+aj 512 tokenoch pre deväť promptov a tri seedy 17, 42 a 123.
+Spolu je to \(9 \times 5 \times 2 \times 3 = 270\) behov,
+po 27 na kombináciu vzorkovania a stropu. Pri porovnaní stropov
+má každý pár totožný prompt, vzorkovanie aj seed. Pri porovnaní
+vzorkovania sa strop drží rovnaký. Plán obsahuje jednotlivé zmeny
+oproti referencii.
+
+\subsection{Testovacie dáta}
+
+Deväť ručne pripravených promptov pokrýva tri typy slovenského textu
+(tabuľka~\ref{tab:prompty}). Príbehy sa vyžadujú v piatich až siedmich
+vetách bez nadpisu a s logickým odhalením. Vysvetlenia majú byť v jednom
+krátkom odseku pre žiaka základnej školy a obsahovať podobný príklad.
+E-maily majú obsahovať predmet, oslovenie, konkrétnu prosbu, poďakovanie
+a podpis. Úplné znenia sú v notebooku.
+
+\begin{table}[!ht]
+\centering
+\caption{Obsah deviatich slovenských promptov}
+\label{tab:prompty}
+\footnotesize
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Kód & Úloha \\
+\midrule
+P1 & Lea nájde v knižnici kľúč. Príbeh má vysvetliť, čo otvára. \\
+P4 & Zuzana nájde v čakárni zelený kufor. Má odhaliť majiteľa. \\
+P5 & Martin objaví na povale starú mapu. Má sa ukázať, kam vedie. \\
+\midrule
+P2 & Vysvetliť kondenzáciu a pôvod kvapiek na studenom pohári. \\
+P6 & Porovnať východiskové teploty, vodivosť a smer prenosu tepla pri kovovej a drevenej lyžičke. \\
+P7 & Vysvetliť rozdiel rýchlostí svetla blesku a zvuku hromu. \\
+\midrule
+P3 & Presun odovzdania práce z 10. na 13.~decembra pre poruchu počítača. \\
+P8 & Presun prevzatia kľúčov zo 6. na 9.~februára pre meškanie vlaku. \\
+P9 & Presun pracovnej porady z 12. na 15.~marca pre poruchu auta. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Experimentovanie a vyhodnotenie (8)}
+
+\subsection{Priebeh generovania}
+
+Meranie prebehlo 3.~decembra 2026 na Windows v Pythone 3.10.11
+pomocou llama.cpp b12843. Výpočet používal Vulkan na NVIDIA GeForce
+RTX 4070 Ti. Kontext mal 2\,048 tokenov. Každý prompt sa zabalil
+do šablóny ChatML a odovzdal serveru ako tokenové ID. Poradie behov
+sa premiešalo pevným seedom 20261203. Pre každý výstup sa uložil
+prompt, seed, nastavenie, text, ID tokenov, počet tokenov a dôvod
+ukončenia.~\cite{llamaserver,chatml}
+
+\subsection{Hodnotenie kvality}
+
+Zo všetkých 270 behov som vybral 45 párov, teda 90 odpovedí.
+Pre každý prompt a vzorkovanie sa vybral jeden seed a vzali sa
+výstupy pri obidvoch stropoch. Výber so seedom 63127 rozdelil
+v každom žánri a nastavení tri seedy medzi tri prompty. V každej
+kombinácii vzorkovania a stropu je deväť hodnotených odpovedí,
+po troch na žáner. Výstupy sa premiešali so seedom 821763 a
+pridelili sa im anonymné kódy H01 až H90.
+
+Hodnotiteľ (Codex) videl prompt, odpoveď a anonymný kód. Až po
+posúdení sa pripojilo vzorkovanie, seed, údaj o strope a automatické
+skóre. Dĺžka a prerušený koniec mohli strop naznačiť. Každá odpoveď
+dostala tri známky od 1 do 5 podľa tabuľky~\ref{tab:rubrika}.
+Celkové skóre je priemer Z, K a R. Pre vzorkovanie pri danom strope
+sa spriemerujú všetky tri známky deviatich odpovedí.
+
+\begin{table*}[!t]
+\centering
+\caption{Rubrika zaslepeného hodnotenia kvality}
+\label{tab:rubrika}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}c*{3}{>{\raggedright\arraybackslash}X}@{}}
+\toprule
+Body & Zrozumiteľnosť Z & Konzistencia K & Relevantnosť R \\
+\midrule
+5 & Plynulý, ľahko čitateľný text. & Ucelený text bez rozporov. & Obsah aj forma spĺňajú zadanie. \\
+4 & Drobné jazykové nedostatky alebo rušivý koniec. & Menší nedostatok nadväznosti alebo opakovanie. & Jadro splnené, jedna menšia odchýlka. \\
+3 & Nápadné chyby, hlavná myšlienka je čitateľná. & Preskok alebo nedokončenie pri zachovanom jadre. & Jedna zásadná chýbajúca požiadavka alebo viacero menších odchýlok. \\
+2 & Význam sa dá sledovať s námahou. & Rozpor alebo prerušenie pred podstatnou časťou. & Rozpoznateľná téma, chýbajúce jadro alebo zásadná chyba. \\
+1 & Súvislý význam prakticky chýba. & Vnútorná súvislosť sa nedá sledovať. & Odpoveď je prázdna alebo mimo zadania. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+Pri všetkých 90 e-mailových výstupoch z úplnej sady sa uplatnila
+kontrola siedmich textových vzorov. Sleduje dátumy, dôvod,
+predmet, oslovenie, prosbu, poďakovanie a podpis. Výsledok 7/7
+označuje prejdenie všetkých vzorov. V zaslepenej vzorke 30
+e-mailov sa popri známkach posudzovala aj správna žiadosť
+a použiteľnosť. Správna žiadosť jednoznačne uvádza pôvodný
+a žiadaný termín aj správny dôvod. Použiteľná správa má navyše
+úplné náležitosti a vhodný jazyk, bez zavádzajúcich doplnení
+alebo zástupných údajov.
+
+\subsection{Vplyv stropu}
+
+Pri strope 128 sa limitom ukončilo 132 zo 135 behov. Presne
+128 tokenov malo 133 odpovedí, lebo V50 vybral koncový token
+na poslednej povolenej pozícii. Pri strope 512 sa limitom
+ukončili 3 zo 135 behov, všetky pri príbehoch.
+Vo všetkých 135 pároch bol krátky výstup tokenovým prefixom
+dlhšieho alebo s ním bol totožný. V 132 prípadoch vyšší
+strop umožnil pokračovanie. Tri dvojice mali obe sekvencie
+totožné. Technické hodnoty podľa nastavenia sú
+v tabuľke~\ref{tab:technicke}.
+
+\begin{table*}[!t]
+\centering
+\caption{Technické výsledky a kontrola e-mailov}
+\label{tab:technicke}
+\footnotesize
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}lrrrcrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{128 tokenov} & & \multicolumn{3}{c}{512 tokenov} \\
+\midrule
+Nastavenie & \shortstack{Ukončené\\limitom /27} & Priemer tokenov & \shortstack{E-maily 7/7\\z 9}
+ & & \shortstack{Ukončené\\limitom /27} & Priemer tokenov & \shortstack{E-maily 7/7\\z 9} \\
+\midrule
+B    & 26 & 128,00 & 0 & & 1 & 230,48 & 9 \\
+T02  & 26 & 127,19 & 0 & & 1 & 214,59 & 9 \\
+T12  & 27 & 128,00 & 0 & & 1 & 241,37 & 3 \\
+P055 & 27 & 128,00 & 0 & & 0 & 198,33 & 9 \\
+P100 & 26 & 127,26 & 0 & & 0 & 227,63 & 7 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Úspešnosť e-mailov vychádza z upravenej verzie textových pravidiel.
+\end{table*}
+
+V zaslepenej vzorke stúplo vyšším stropom priemerné skóre
+z 3,09 na 3,58. Najviac vzrástla konzistencia, z 2,73
+na 3,53, a relevantnosť, z 2,80 na 3,42. Zrozumiteľnosť
+sa zmenila len z 3,73 na 3,78. Lepšie skóre získalo
+30 zo 45 párov. Pri deviatich ostalo rovnaké a pri šiestich
+kleslo. Výsledky podľa žánru v tabuľke~\ref{tab:pary} ukazujú,
+že dodatočný priestor najviac pomohol e-mailom dokončiť
+potrebné časti. Pri príbehoch sa dlhšie pokračovanie niekedy
+odklonilo od zadania alebo narušilo súvislosť deja.
+
+\begin{table}[!ht]
+\centering
+\caption{Párové skóre podľa žánru, 15 párov na žáner}
+\label{tab:pary}
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+\toprule
+Žáner & 128 & 512 & \shortstack{Lepšie / rovnako\\ / horšie} \\
+\midrule
+Príbeh & 2,93 & 3,27 & 8 / 2 / 5 \\
+Vysvetlenie & 3,09 & 3,42 & 7 / 7 / 1 \\
+E-mail & 3,24 & 4,04 & 15 / 0 / 0 \\
+\midrule
+Spolu & 3,09 & 3,58 & 30 / 9 / 6 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Vplyv vzorkovania}
+
+Tabuľka~\ref{tab:kvalita} ukazuje priemery Z, K a R pri
+oboch stropoch. Najvyššie skóre vo vzorke dosiahla T02 pri
+512 tokenoch, 4,11 z 5. Referencia B mala pri rovnakom
+strope 3,44 a T12 mala 3,04. Pri zmene top-\(p\) pri 512
+mala P055 priemer 3,89 a P100 priemer 3,41.
+Pri nižšom strope získala T02 najvyššie skóre 3,44.
+Priemery sú opisné. Každá bunka má deväť posudkov a
+seedy sú vyvážené v rámci žánru. Pri rôznych nastaveniach
+sa seed pri tom istom prompte vo vzorke môže líšiť.
+
+\begin{table*}[!t]
+\centering
+\caption{Zaslepené známky kvality. Deväť odpovedí na kombináciu}
+\label{tab:kvalita}
+\footnotesize
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}lrrrrcrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{128 tokenov} & & \multicolumn{4}{c}{512 tokenov} \\
+\midrule
+Nastavenie & Z & K & R & Skóre & & Z & K & R & Skóre \\
+\midrule
+B    & 3,67 & 2,78 & 2,89 & 3,11 & & 3,67 & 3,56 & 3,11 & 3,44 \\
+T02  & 4,00 & 3,22 & 3,11 & 3,44 & & 4,33 & 4,11 & 3,89 & \textbf{4,11} \\
+T12  & 3,33 & 2,44 & 2,67 & 2,81 & & 2,89 & 3,00 & 3,22 & 3,04 \\
+P055 & 4,00 & 2,67 & 2,78 & 3,15 & & 4,22 & 3,89 & 3,56 & 3,89 \\
+P100 & 3,67 & 2,56 & 2,56 & 2,93 & & 3,78 & 3,11 & 3,33 & 3,41 \\
+\midrule
+Spolu & 3,73 & 2,73 & 2,80 & 3,09 & & 3,78 & 3,53 & 3,42 & 3,58 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Pri vyššom strope uspelo v automatickej kontrole sedem
+e-mailových položiek pri 9 z 9 odpovedí pre B a pri 3 z 9
+pre T12. Všetky e-maily pri 512 skončili koncovým tokenom,
+preto rozdiel v tejto metrike nevznikol vyčerpaním stropu.
+Prvotná verzia vzorov označila pri 512 výsledkom 7/7
+24 zo 45 e-mailov. Upravená verzia po prezretí 18 výstupov
+uznala aj tvar „december“, „so žiadosťou“ a „s prosbou“.
+Pri vyššom strope potom prešlo 37 zo 45 výstupov. Pri
+nižšom strope neprešiel žiaden, v oboch verziách.
+
+\subsection{Čo zachytili jednotlivé ukazovatele}
+
+Podľa zaslepeného posudku obsahovalo správnu žiadosť
+13 z 15 e-mailov pri 128 a 14 z 15 pri 512 tokenoch.
+Na odoslanie boli použiteľné 0 a 4 z 15.
+Pri 512 pridelil automat všetkých sedem bodov 11 z 15
+e-mailov v tejto vzorke. Napríklad V265 uvádza obidva
+termíny, no veta „v tento deň sa nebudem môcť zúčastniť“
+môže vzťahovať prekážku na nový termín. Automat ho uznal
+aj tak. V18 pri správnej žiadosti splnil iba šesť vzorov,
+pretože výraz „Pán koordinátor“ sa nezhodoval so vzorom
+oslovenia. Obsahové posúdenie ho uznalo ako použiteľnú
+správu.
+
+Rozdiel medzi technickým dokončením a kvalitou vidno aj
+v príkladoch. V130 a V07 vznikli z P5 pri rovnakom
+vzorkovaní T02 a seede 123. Štyri ďalšie tokeny dokončili
+poslednú vetu bez zmeny predošlého textu.
+
+\begin{modelovytext}{V130}{T02, strop 128}{123}{128 tokenov, limit}{4/4/4}
+Martin sa vyštveral na povalu, kde už roky nikto nešiel. V krabici medzi starými vecami našiel mapu. Keď ju rozvinul, zistil, že ukazuje na miesto, ktoré nepoznal. Mapa viedla k záhadnému miestu v lese, kde kedysi stál dom jeho predkov. Keď tam prišiel, našiel len ruiny a v nich krabicu s listom. V liste stálo, že dom bol postavený na mieste, kde sa schádzali ľudia, ktorí chceli zmeniť svet. A mapa bola ich odk
+\end{modelovytext}
+
+\begin{modelovytext}{V07}{T02, strop 512}{123}{132 tokenov, koncový token}{5/5/5}
+Martin sa vyštveral na povalu, kde už roky nikto nešiel. V krabici medzi starými vecami našiel mapu. Keď ju rozvinul, zistil, že ukazuje na miesto, ktoré nepoznal. Mapa viedla k záhadnému miestu v lese, kde kedysi stál dom jeho predkov. Keď tam prišiel, našiel len ruiny a v nich krabicu s listom. V liste stálo, že dom bol postavený na mieste, kde sa schádzali ľudia, ktorí chceli zmeniť svet. A mapa bola ich odkazom.
+\end{modelovytext}
+
+Naopak párové vysvetlenia V140 a V178 pri T12 dostali
+rovnaké známky 3/2/2. Vyšší strop doplnil príklad, ale
+zachoval nesprávne tvrdenie, že vodná para pozostáva z
+malých kvapôčok. Pri kondenzácii sa plynná voda mení na
+kvapalnú.~\cite{usgs}
+
+\subsection{Záver a obmedzenia}
+
+Vyšší strop v tomto experimente znížil počet ukončení
+rozpočtom. Vo vzorke zároveň zlepšil priemernú konzistenciu
+a relevantnosť, najmä pri správach, ktoré potrebovali
+poďakovanie a podpis. Pri rovnakom strope sa v testovaných
+konfiguráciách líšilo bodovanie aj plnenie e-mailových
+pravidiel. Vyšší limit spotreboval v priemere viac tokenov.
+Kvalita pokračovania závisela od konkrétnej odpovede.
+
+Meranie pokrýva jeden model a jednu kvantizáciu. Deväť
+promptov tvorí malú sadu a seedy sú opakovania v tom istom
+prompte. Obsahové výsledky vychádzajú zo vzorky a posudkov
+jedného AI hodnotiteľa. Pravidlá e-mailov sa upravili
+po prezretí časti výstupov. Záver o poradí nastavení platí
+pre tento model, výber úloh a použitý spôsob hodnotenia.
+Na zovšeobecnenie by bolo treba viac rôznych promptov a
+druhého nezávislého hodnotiteľa.
+
+\subsection{Zopakovanie experimentu}
+
+V priečinku \nolinkurl{FINAL/} je notebook
+\nolinkurl{Generovanie_textu_LLM.ipynb} s plánom, generátorom,
+hodnotením aj výsledkami. K dispozícii sú surové generovania
+a posudky v \nolinkurl{data/}. Po výbere jadra Python 3.10
+alebo novšieho prepočíta príkaz \emph{Run All} uložené
+výsledky a skontroluje hlavné hodnoty článku.
+
+Pri novom generovaní sa v časti 2 notebooku nastaví
+\nolinkurl{GENEROVAT} na \texttt{True} a zvolia sa
+lokálne cesty k serveru llama.cpp b12843 a k váham
+GGUF z pripnutej revízie. Pri výpočte na CPU sa použije
+\nolinkurl{GPU_VRSTVY} s hodnotou 0. Notebook overí odtlačok
+váh, uloží novú sadu a pripraví anonymizované podklady
+na čerstvé posúdenie.~\cite{gguf,llamarelease}
+
+\begin{thebibliography}{10}
+
+\bibitem{hfdecoding}
+Hugging Face. Generation strategies.
+\href{https://huggingface.co/docs/transformers/main/en/generation_strategies}{Dostupné online}.
+
+\bibitem{nucleus}
+Holtzman a kol. (2020). The Curious Case of Neural Text Degeneration.
+\href{https://arxiv.org/abs/1904.09751}{Dostupné online}.
+
+\bibitem{llamaserver}
+ggml-org. Dokumentácia servera llama.cpp b12843.
+\href{https://github.com/ggml-org/llama.cpp/blob/b12843/tools/server/README.md}{Dostupné online}.
+
+\bibitem{llamastop}
+ggml-org. Vyhodnotenie dôvodu ukončenia v zdrojovom kóde llama.cpp b12843.
+\href{https://github.com/ggml-org/llama.cpp/blob/b12843/tools/server/server-context.cpp#L1991-L2056}{Dostupné online}.
+
+\bibitem{euro9}
+UTTER Project. Karta modelu EuroLLM-9B-Instruct-2512.
+\href{https://huggingface.co/utter-project/EuroLLM-9B-Instruct-2512}{Dostupné online}.
+
+\bibitem{euroreport}
+Martins a kol. (2025). EuroLLM-9B Technical Report.
+\href{https://arxiv.org/abs/2506.04079}{Dostupné online}.
+
+\bibitem{gguf}
+mradermacher. Váhy GGUF Q4\_K\_M v použitej revízii.
+\href{https://huggingface.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF/blob/5138603fccb9dc1f35c25cfd1a4981a78617e9ff/EuroLLM-9B-Instruct-2512.Q4_K_M.gguf}{Dostupné online}.
+
+\bibitem{chatml}
+UTTER Project. Oficiálna šablóna ChatML v použitej revízii.
+\href{https://huggingface.co/utter-project/EuroLLM-9B-Instruct-2512/blob/def82454026b0353f12e48a0de081a9ed380d91e/chat_template.jinja}{Dostupné online}.
+
+\bibitem{usgs}
+US Geological Survey (2019). Condensation and the Water Cycle.
+\href{https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle}{Dostupné online}.
+
+\bibitem{llamarelease}
+ggml-org. Binárky vydania llama.cpp b12843.
+\href{https://github.com/ggml-org/llama.cpp/releases/tag/b12843}{Dostupné online}.
+
+\end{thebibliography}
+
+\end{document}

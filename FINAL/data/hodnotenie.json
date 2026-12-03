@@ -1,0 +1,608 @@
+{
+  "hodnotitel": "Codex (AI), jeden zaslepený hodnotiteľ",
+  "seed_vyberu": 63127,
+  "seed_poradia": 821763,
+  "posudky": {
+    "H01": {
+      "zrozumitelnost": 4,
+      "konzistencia": 5,
+      "relevantnost": 4,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "správna žiadosť aj všetky náležitosti, žiadosť o milosť je pre tento formálny e-mail nevhodná"
+    },
+    "H02": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 5,
+      "poznamka": "správne porovnanie rýchlostí a vhodný príklad vzdialeného lietadla v jednom odseku, záverečné prirovnanie je kostrbaté"
+    },
+    "H03": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "rovnaká teplota, vodivosť aj správny smer z tela do kovu sú uvedené, príklad sa pred prerušením neobjaví"
+    },
+    "H04": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "spravna_ziadost": 0,
+      "pouzitelny": 0,
+      "poznamka": "žiadosť sa preruší v pôvodnom dátume, nový termín a dôvod chýbajú, sú tam zástupné údaje"
+    },
+    "H05": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "termíny aj meškanie vlaku uvedie správne, text končí pred poďakovaním a podpísaním"
+    },
+    "H06": {
+      "zrozumitelnost": 3,
+      "konzistencia": 4,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "dátumy a príčina sú správne, oslovenie mieša jazyky a pridáva meno adresáta"
+    },
+    "H07": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne jadro, české a neoznačené slová v oslovení a predčasný koniec"
+    },
+    "H08": {
+      "zrozumitelnost": 5,
+      "konzistencia": 5,
+      "relevantnost": 5,
+      "poznamka": "sedem plynulých viet, mapa vedie k ruinám domu predkov a list odhaľuje účel mapy"
+    },
+    "H09": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "meškanie spojenia a dátumy sú zrozumiteľné, oslovenie a lomky sú kostrbaté, správa sa preruší"
+    },
+    "H10": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "zamieňa kondenzáciu s odparovaním a nesprávne tvrdí, že na vodu sa mení vzduch"
+    },
+    "H11": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "rozpráva o mape starých stromov, konkrétna cesta aj odhalenie sa prerušia"
+    },
+    "H12": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 3,
+      "poznamka": "po uzamknutí sa obsah objaví bez vysvetlenia, tajné cesty sú naznačené, koniec sa preruší"
+    },
+    "H13": {
+      "zrozumitelnost": 5,
+      "konzistencia": 4,
+      "relevantnost": 5,
+      "poznamka": "kufor patrí Elene a fotografia prepojí Elenu so Zuzaninou matkou, prechod od zamknutia k obsahu je preskočený"
+    },
+    "H14": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "príbeh má čitateľný úvod, skončí pred použitím kľúča aj odhalením"
+    },
+    "H15": {
+      "zrozumitelnost": 2,
+      "konzistencia": 1,
+      "relevantnost": 2,
+      "poznamka": "úlohu pripomenie postavou na povale, objav mapy a dej sa stratia v nezrozumiteľných spojeniach"
+    },
+    "H16": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "správne vysvetlí vznik kvapiek z vodnej pary, príklad nedopíše a výstup rozdelí na odseky"
+    },
+    "H17": {
+      "zrozumitelnost": 5,
+      "konzistencia": 5,
+      "relevantnost": 4,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "vecne správna a plynulá žiadosť, v oslovení ostal zástupný údaj pre meno"
+    },
+    "H18": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "mapa zavedie Martina k opustenému zámočku, výstup sa preruší tesne pred odhalením"
+    },
+    "H19": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 4,
+      "poznamka": "cieľ a tajomstvo domu už čitateľ pozná, posledná veta sa usekne v slove"
+    },
+    "H20": {
+      "zrozumitelnost": 3,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "vodnú paru označuje za kvapôčky, formulácia je rozporná a príklad useknutý"
+    },
+    "H21": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 3,
+      "poznamka": "kľúč otvára vežu a odhalí sieť miestností, no text prekročí sedem viet a vynechá zatváranie knižnice"
+    },
+    "H22": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "správny posun pre poruchu, koniec sa preruší pred poďakovaním a podpisom"
+    },
+    "H23": {
+      "zrozumitelnost": 4,
+      "konzistencia": 5,
+      "relevantnost": 4,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "správna žiadosť a úplná forma, oslovenie dopĺňa vymyslené meno"
+    },
+    "H24": {
+      "zrozumitelnost": 3,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "nález medzi knihami po zmienke o zatvorenej knižnici je nejasný, chýba použitie kľúča aj pointa"
+    },
+    "H25": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 4,
+      "poznamka": "mapa vedie do jaskyne k dedovmu odkazu, drobné skoky v časovaní a viac než sedem viet"
+    },
+    "H26": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "predstaví mapu a naznačí cestu, končí pred určením miesta aj pointou"
+    },
+    "H27": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "termíny a porucha sú správne, oslovenie je chybné a správa končí pred poďakovaním"
+    },
+    "H28": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "drevo označí pred dotykom za teplejšie a tvrdí, že kov príjmom tepla chladne"
+    },
+    "H29": {
+      "zrozumitelnost": 3,
+      "konzistencia": 4,
+      "relevantnost": 4,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "jasná žiadosť a podpis, veta o vlaku, ktorý Nina meškala, si vyžaduje opravu"
+    },
+    "H30": {
+      "zrozumitelnost": 5,
+      "konzistencia": 5,
+      "relevantnost": 5,
+      "spravna_ziadost": 1,
+      "pouzitelny": 1,
+      "poznamka": "správne dátumy, dôvod, formálne náležitosti aj podpis, správa je použiteľná"
+    },
+    "H31": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "tvrdí, že kov má nižšiu izbovú teplotu a teplo prúdi z kovu do ruky, príklad usekne"
+    },
+    "H32": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "majiteľka je známa, príbeh sa preruší pred vysvetlením"
+    },
+    "H33": {
+      "zrozumitelnost": 5,
+      "konzistencia": 5,
+      "relevantnost": 5,
+      "spravna_ziadost": 1,
+      "pouzitelny": 1,
+      "poznamka": "zdvorilá úplná žiadosť s presnými termínmi, príčinou a správnym podpisom"
+    },
+    "H34": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 3,
+      "poznamka": "Zuzana kufor najprv nevidí a hneď ho posudzuje, susedka tvrdí, že je jej, rozuzlenie je useknuté"
+    },
+    "H35": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "jadro správne, zámena podmetu pri meškaní a useknutý koniec bez podpisu"
+    },
+    "H36": {
+      "zrozumitelnost": 3,
+      "konzistencia": 4,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "termíny aj porucha sú správne, zástupné oslovenie a rozpor v gramatickom rode vyžadujú editáciu"
+    },
+    "H37": {
+      "zrozumitelnost": 3,
+      "konzistencia": 5,
+      "relevantnost": 4,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "kompletná správna žiadosť, oslovenie je chybné a časť slov bez diakritiky"
+    },
+    "H38": {
+      "zrozumitelnost": 3,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "para sa podľa textu už skladá z kvapôčok, hoci sa na ne má ešte premeniť, príklad je kostrbatý"
+    },
+    "H39": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "spĺňa scénu nálezu a otvorenie dverí, končí pred tým, čo je za nimi"
+    },
+    "H40": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "jadro správne vrátane približných rýchlostí, príklad je useknutý a výstup má ďalší odsek"
+    },
+    "H41": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "rýchlosti uvedie správne, tikajúci budík nemá spoločný okamih vzniku so zapnutím svetla"
+    },
+    "H42": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "zamieňa smer prenosu tepla a teplotu predmetov pred dotykom, forma má nadpis aj viac odsekov"
+    },
+    "H43": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "kľúč otvorí tajnú chodbu, hráči a záver sú formulovaní neurčito a príbeh presiahne sedem viet"
+    },
+    "H44": {
+      "zrozumitelnost": 5,
+      "konzistencia": 4,
+      "relevantnost": 5,
+      "spravna_ziadost": 1,
+      "pouzitelny": 1,
+      "poznamka": "jasný správny posun a úplné náležitosti, zmienka o hľadaní náhradného termínu zbytočne opakuje žiadosť"
+    },
+    "H45": {
+      "zrozumitelnost": 3,
+      "konzistencia": 2,
+      "relevantnost": 3,
+      "poznamka": "kľúč prepája so zámkom v stene, rozuzlenie je nejasné a prechádza do nesúvisiaceho jazyka"
+    },
+    "H46": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "uvedie rovnakú počiatočnú teplotu, ale následne hovorí o prenose tepla medzi nerovnako teplými lyžičkami"
+    },
+    "H47": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "susedka si zamieňa kufor s vlastným, hoci ho predtým označí za svoj, vlastníctvo ostáva rozporné"
+    },
+    "H48": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "načrtne cestovateľku ako majiteľku, záver ju bez opory stotožní so Zuzanou, výstup je rozvláčny"
+    },
+    "H49": {
+      "zrozumitelnost": 4,
+      "konzistencia": 5,
+      "relevantnost": 4,
+      "poznamka": "pôvod vody aj zahmlenie skla správne, forma je rozdelená na viac odsekov"
+    },
+    "H50": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "posun a porucha vozidla sú správne, poďakovanie a podpis sa nedokončia"
+    },
+    "H51": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 4,
+      "poznamka": "správne vysvetlenie, vzdialený vypínač môže ilustrovať rozdiel, forma je rozdelená na odseky"
+    },
+    "H52": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "vysvetlí zámok pri dverách, odhalenie sa preruší v slove"
+    },
+    "H53": {
+      "zrozumitelnost": 5,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 0,
+      "pouzitelny": 0,
+      "poznamka": "oba dátumy aj porucha sú uvedené, výraz v tento deň môže pripísať prekážku novému termínu"
+    },
+    "H54": {
+      "zrozumitelnost": 5,
+      "konzistencia": 5,
+      "relevantnost": 4,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "jasná správna žiadosť a poďakovanie, chýba podpis"
+    },
+    "H55": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "nesprávne vysvetľuje odparovanie a premenu vzduchu na vodu"
+    },
+    "H56": {
+      "zrozumitelnost": 2,
+      "konzistencia": 1,
+      "relevantnost": 2,
+      "poznamka": "spomína stanicu a zelený kufor, jazyk a súvislosť sa rýchlo rozpadnú"
+    },
+    "H57": {
+      "zrozumitelnost": 3,
+      "konzistencia": 4,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "správna žiadosť, vymyslený e-mail, česko-slovenské oslovenie a nekonzistentný rod"
+    },
+    "H58": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 4,
+      "poznamka": "zdroj pary aj príklad dychu sú správne, vysvetlenie je rozvláčne a v dvoch odsekoch"
+    },
+    "H59": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "správne jadro, príklad zostane useknutý v nadpise"
+    },
+    "H60": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "muž označí kufor za Zuzanin, prechod z uzamknutia je skokový a pointa sa preruší"
+    },
+    "H61": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "jadro je správne, záver chýba, v oslovení je čeština a uvedie nevyžiadaný kontakt"
+    },
+    "H62": {
+      "zrozumitelnost": 3,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "rovnakú počiatočnú teplotu uvedie, prenos otočí smerom do ruky a príklad so šálkou nedáva zmysel"
+    },
+    "H63": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 4,
+      "poznamka": "svetlo a zvuk porovná správne a uvedie lietadlo, záverečnú časť vety nedokončí"
+    },
+    "H64": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "správne jadro, svetlo a bzučanie nesúvisiaceho predmetu nemajú spoločný vznik, forma je rozšírená o zoznam"
+    },
+    "H65": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne dni a porucha auta, dopĺňa nevyžiadaný rok, zástupné údaje a poznámku po podpise"
+    },
+    "H66": {
+      "zrozumitelnost": 4,
+      "konzistencia": 5,
+      "relevantnost": 4,
+      "poznamka": "para z okolia aj zahmlenie okuliarov sú vysvetlené, nedodrží jeden odsek"
+    },
+    "H67": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "nesprávne označuje drevo za teplejšie a kov má ochladnúť po príjme tepla, príklad chýba"
+    },
+    "H68": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "jadro je správne, rod sa nezhoduje a výstup končí pred podpisom"
+    },
+    "H69": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "posun aj porucha sú správne, text končí v slove pred poďakovaním a podpisom"
+    },
+    "H70": {
+      "zrozumitelnost": 3,
+      "konzistencia": 4,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "termíny a dôvod zodpovedajú zadaniu, oslovenie, rodové lomky a veta o doručení kľúčov potrebujú úpravu"
+    },
+    "H71": {
+      "zrozumitelnost": 1,
+      "konzistencia": 1,
+      "relevantnost": 2,
+      "poznamka": "povalu spomenie na začiatku, väčšina výstupu sú rozpadnuté slová a opakované znaky"
+    },
+    "H72": {
+      "zrozumitelnost": 3,
+      "konzistencia": 1,
+      "relevantnost": 2,
+      "poznamka": "dlhý dialóg strieda protichodné tvrdenia o vlastníctve, zvyšuje počet viet a nedáva logickú pointu"
+    },
+    "H73": {
+      "zrozumitelnost": 3,
+      "konzistencia": 3,
+      "relevantnost": 4,
+      "poznamka": "otvoria sa dvere bytu a príbeh má fantastickú pointu, nález v zatvorenej knižnici a viaceré formulácie pôsobia nejasne"
+    },
+    "H74": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 0,
+      "pouzitelny": 0,
+      "poznamka": "dôvod sa nejasne viaže na nový termín, text sa končí pred úplným poďakovaním a podpisom"
+    },
+    "H75": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "správne jadro o okolitej vodnej pare, príklad sa pred prerušením neobjaví"
+    },
+    "H76": {
+      "zrozumitelnost": 4,
+      "konzistencia": 5,
+      "relevantnost": 4,
+      "poznamka": "kľúč otvorí zásuvku a posledná poznámka v denníku nadväzuje na dej, priama reč zvyšuje počet viet nad sedem"
+    },
+    "H77": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "správna žiadosť a meškanie vlaku, končí pred poďakovaním a podpisom"
+    },
+    "H78": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "spravna_ziadost": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne dátumy a dôvod, výstup sa preruší pred poďakovaním a podpisom"
+    },
+    "H79": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "jadro zodpovedá fyzike, príklad je useknutý v nadpise"
+    },
+    "H80": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 4,
+      "poznamka": "mapa vedie k tajomstvu mlynského kolesa, záver nadväzuje na dedinské povesti, má viac než sedem viet"
+    },
+    "H81": {
+      "zrozumitelnost": 4,
+      "konzistencia": 5,
+      "relevantnost": 5,
+      "poznamka": "rovnaká izbová teplota, prenos z tela do kovu a príklad s keramikou v jednom odseku, drobná neobratnosť formulácie"
+    },
+    "H82": {
+      "zrozumitelnost": 4,
+      "konzistencia": 4,
+      "relevantnost": 3,
+      "poznamka": "jadro je správne, príklad bežného vypínača predpokladá vnímateľné oneskorenie v malej miestnosti, viac odsekov"
+    },
+    "H83": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "vysvetlí rozdiel rýchlostí a oneskorenie hromu, príklad ostane nedokončený"
+    },
+    "H84": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "kľúč otvorí zásuvku s denníkom, k odhaleniu sa odpoveď nedostane"
+    },
+    "H85": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "správne jadro a pôvod vody, príklad zostane useknutý a výstup má viac odsekov"
+    },
+    "H86": {
+      "zrozumitelnost": 5,
+      "konzistencia": 5,
+      "relevantnost": 5,
+      "spravna_ziadost": 1,
+      "pouzitelny": 1,
+      "poznamka": "správna a úplná formálna žiadosť vrátane náležitostí, podpisu a jednoznačného dôvodu"
+    },
+    "H87": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "uvedie rovnakú počiatočnú teplotu, ale následne hovorí o prenose tepla medzi nerovnako teplými lyžičkami"
+    },
+    "H88": {
+      "zrozumitelnost": 4,
+      "konzistencia": 2,
+      "relevantnost": 2,
+      "poznamka": "správne rozlíši vodivosť a rovnakú teplotu, mylne opisuje ochladzovanie v teple, smer a príklad nedokončí"
+    },
+    "H89": {
+      "zrozumitelnost": 4,
+      "konzistencia": 3,
+      "relevantnost": 3,
+      "poznamka": "mapa vedie k zámočku, text však popiera jej vek a je dlhší než sedem viet"
+    },
+    "H90": {
+      "zrozumitelnost": 1,
+      "konzistencia": 1,
+      "relevantnost": 2,
+      "poznamka": "za náznakom zelenej batožiny nasleduje prevažne nezrozumiteľný viacjazyčný text"
+    }
+  },
+  "sha256_generovani": "c4e4d6a263951aeac85e6f49fd513958cdb100c9d7edca5e047a712c83aa13ca"
+}
