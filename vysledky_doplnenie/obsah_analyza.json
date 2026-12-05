@@ -1,0 +1,2216 @@
+{
+  "hodnotitel": "Codex (AI), zaslepený posudok",
+  "pocet": 96,
+  "zaner_a_limit": {
+    "email_128": {
+      "n": 16,
+      "ukoncene_limitom": 14,
+      "priemer_tokenov": 126.25,
+      "jadro": 7,
+      "forma": 2,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "email_512": {
+      "n": 16,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 209.25,
+      "jadro": 10,
+      "forma": 15,
+      "splnene": 10,
+      "pouzitelny": 3
+    },
+    "pribeh_128": {
+      "n": 16,
+      "ukoncene_limitom": 13,
+      "priemer_tokenov": 124.75,
+      "jadro": 1,
+      "forma": 0,
+      "splnene": 0
+    },
+    "pribeh_512": {
+      "n": 16,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 272.19,
+      "jadro": 4,
+      "forma": 3,
+      "splnene": 2
+    },
+    "vysvetlenie_128": {
+      "n": 16,
+      "ukoncene_limitom": 13,
+      "priemer_tokenov": 123.38,
+      "jadro": 7,
+      "forma": 5,
+      "priklad": 4,
+      "splnene": 1
+    },
+    "vysvetlenie_512": {
+      "n": 16,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 171.44,
+      "jadro": 7,
+      "forma": 12,
+      "priklad": 7,
+      "splnene": 4
+    }
+  },
+  "konfiguracia": {
+    "B_128": {
+      "n": 24,
+      "ukoncene_limitom": 21,
+      "priemer_tokenov": 124.92,
+      "jadro": 8,
+      "forma": 4,
+      "priklad": 3,
+      "splnene": 1,
+      "pouzitelny": 0
+    },
+    "B_512": {
+      "n": 24,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 200.46,
+      "jadro": 12,
+      "forma": 19,
+      "priklad": 5,
+      "splnene": 10,
+      "pouzitelny": 2
+    },
+    "T12_128": {
+      "n": 24,
+      "ukoncene_limitom": 19,
+      "priemer_tokenov": 124.67,
+      "jadro": 7,
+      "forma": 3,
+      "priklad": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "T12_512": {
+      "n": 24,
+      "ukoncene_limitom": 3,
+      "priemer_tokenov": 234.79,
+      "jadro": 9,
+      "forma": 11,
+      "priklad": 2,
+      "splnene": 6,
+      "pouzitelny": 1
+    }
+  },
+  "prompt_a_konfiguracia": {
+    "P10_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P10_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 289.5,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P10_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 125,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P10_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 262.5,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P11_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P11_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 195,
+      "jadro": 1,
+      "forma": 2,
+      "splnene": 1
+    },
+    "P11_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 105,
+      "jadro": 1,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P11_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 105,
+      "jadro": 1,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P12_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P12_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 315.5,
+      "jadro": 1,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P12_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P12_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 292,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P13_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P13_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 326,
+      "jadro": 1,
+      "forma": 1,
+      "splnene": 1
+    },
+    "P13_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P13_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 392,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0
+    },
+    "P14_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 116,
+      "jadro": 2,
+      "forma": 1,
+      "priklad": 2,
+      "splnene": 1
+    },
+    "P14_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 134.5,
+      "jadro": 2,
+      "forma": 2,
+      "priklad": 2,
+      "splnene": 2
+    },
+    "P14_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 0,
+      "splnene": 0
+    },
+    "P14_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 133.5,
+      "jadro": 1,
+      "forma": 2,
+      "priklad": 0,
+      "splnene": 0
+    },
+    "P15_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "forma": 0,
+      "priklad": 1,
+      "splnene": 0
+    },
+    "P15_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 150.5,
+      "jadro": 1,
+      "forma": 2,
+      "priklad": 2,
+      "splnene": 1
+    },
+    "P15_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "splnene": 0
+    },
+    "P15_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 328,
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "splnene": 0
+    },
+    "P16_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 115.5,
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 0,
+      "splnene": 0
+    },
+    "P16_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 127,
+      "jadro": 1,
+      "forma": 2,
+      "priklad": 0,
+      "splnene": 0
+    },
+    "P16_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 115.5,
+      "jadro": 2,
+      "forma": 1,
+      "priklad": 1,
+      "splnene": 0
+    },
+    "P16_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 120.5,
+      "jadro": 2,
+      "forma": 2,
+      "priklad": 1,
+      "splnene": 1
+    },
+    "P17_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 1,
+      "priklad": 0,
+      "splnene": 0
+    },
+    "P17_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 132,
+      "jadro": 0,
+      "forma": 2,
+      "priklad": 1,
+      "splnene": 0
+    },
+    "P17_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "splnene": 0
+    },
+    "P17_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 245.5,
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 1,
+      "splnene": 0
+    },
+    "P18_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P18_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 185.5,
+      "jadro": 1,
+      "forma": 2,
+      "splnene": 1,
+      "pouzitelny": 0
+    },
+    "P18_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "forma": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P18_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 193.5,
+      "jadro": 1,
+      "forma": 2,
+      "splnene": 1,
+      "pouzitelny": 0
+    },
+    "P19_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 2,
+      "forma": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P19_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 150.5,
+      "jadro": 2,
+      "forma": 2,
+      "splnene": 2,
+      "pouzitelny": 2
+    },
+    "P19_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 126.5,
+      "jadro": 1,
+      "forma": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P19_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 137,
+      "jadro": 1,
+      "forma": 2,
+      "splnene": 1,
+      "pouzitelny": 1
+    },
+    "P20_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 2,
+      "forma": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P20_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 242,
+      "jadro": 2,
+      "forma": 2,
+      "splnene": 2,
+      "pouzitelny": 0
+    },
+    "P20_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "forma": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P20_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 220,
+      "jadro": 2,
+      "forma": 2,
+      "splnene": 2,
+      "pouzitelny": 0
+    },
+    "P21_B_128": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 115.5,
+      "jadro": 0,
+      "forma": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P21_B_512": {
+      "n": 2,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 157.5,
+      "jadro": 0,
+      "forma": 2,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P21_T12_128": {
+      "n": 2,
+      "ukoncene_limitom": 2,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "forma": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P21_T12_512": {
+      "n": 2,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 388,
+      "jadro": 1,
+      "forma": 1,
+      "splnene": 1,
+      "pouzitelny": 0
+    }
+  },
+  "vystupy": [
+    {
+      "anonymny_id": "D01",
+      "id": "V54",
+      "prompt": "P17",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "štyri vety, list označí aj za rýchlejší, gravitácia chýba a pokrčené lode nedávajú zmysel",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D02",
+      "id": "V67",
+      "prompt": "P16",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "priklad": 1,
+        "poznamka": "odraz a dlhšia dráha sú správne aj príklad tunela, druhý príklad je useknutý",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D03",
+      "id": "V36",
+      "prompt": "P13",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 249,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "poznamka": "tri čísla označujú dĺžky krokov pri pečení, lístok zanechal otec, sedem viet bez nadpisu",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D04",
+      "id": "V62",
+      "prompt": "P10",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "scéna v hvezdárni je zachovaná, text sa rozpadá a končí bez vysvetlenia budíka",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D05",
+      "id": "V66",
+      "prompt": "P19",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 158,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 1,
+        "poznamka": "správny posun, prehliadka a podpis, drobná chyba v zámene nemení jasnosť žiadosti",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D06",
+      "id": "V05",
+      "prompt": "P14",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 138,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "hustota aj objem pri rovnakej hmotnosti sú vysvetlené, snehová čiapka nie je správnou analógiou",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D07",
+      "id": "V39",
+      "prompt": "P13",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "123 chápe ako jedno číslo, záver aj pôvod lístka chýbajú",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D08",
+      "id": "V03",
+      "prompt": "P17",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "vysvetlí odpor vzduchu, chýba gravitácia, nadpis a useknutý príklad",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D09",
+      "id": "V56",
+      "prompt": "P12",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 356,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "poznamka": "priviazal ho sused ako výstrahu pred vlastným prečinom, dej sa opakuje a presahuje sedem viet",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D10",
+      "id": "V50",
+      "prompt": "P10",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "zazvonenie aj čas uvedené, úryvok končí pred identifikáciou pôvodu a príčiny",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D11",
+      "id": "V52",
+      "prompt": "P21",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 512,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "po predmete a oslovení sa text rozpadne, chýbajú dátumy, dôvod aj podpis",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D12",
+      "id": "V58",
+      "prompt": "P17",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 129,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "štyri vety, list označí aj za rýchlejší, gravitácia chýba a pokrčené lode nedávajú zmysel",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D13",
+      "id": "V24",
+      "prompt": "P11",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 117,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "poznamka": "šípku spojí s bývalým trénerom a skrýšou, má len štyri vetné celky",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D14",
+      "id": "V12",
+      "prompt": "P14",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 129,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "štyri vety v jednom odseku, rozdiel hustoty chybne pripisuje aj bublinám a príklad s pneumatikami nevysvetľuje jav",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D15",
+      "id": "V18",
+      "prompt": "P17",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "nepravdivo prisúdi papierovej guli menšiu hmotnosť, zoznam je useknutý a príklad chýba",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D16",
+      "id": "V76",
+      "prompt": "P20",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "žiada správny posun pre výpadok pripojenia, správa končí bez poďakovania a podpisu",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D17",
+      "id": "V16",
+      "prompt": "P14",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "štyri vety v jednom odseku, mylná príčina s bublinami a neplatný príklad pneumatík",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D18",
+      "id": "V94",
+      "prompt": "P15",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "priklad": 1,
+        "poznamka": "správny vzťah výšky a uhla k tieňu, pozorovanie ceruzky je použiteľné, posledný dovetok je useknutý",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D19",
+      "id": "V68",
+      "prompt": "P13",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 403,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "rozvinie záhadu bývalého spolužiaka, vynechá múku a tri čísla nahradí adresou 123, dlhé",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D20",
+      "id": "V28",
+      "prompt": "P13",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 272,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "z troch čísel je adresa 123, identita pisateľa a jeho súvislosť s odkazom sú nejasné",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D21",
+      "id": "V74",
+      "prompt": "P15",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 512,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "jadro úvodu naruší tvrdeniami o sviečke a rozpadajúcim sa textom, príklad nie je jasne formulovaný",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D22",
+      "id": "V38",
+      "prompt": "P19",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "presná žiadosť a správny dôvod, bez koncového podpisu",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D23",
+      "id": "V47",
+      "prompt": "P19",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "žiada z 14. na 16. mája pre konflikt s prehliadkou, meno je len v úvode",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D24",
+      "id": "V13",
+      "prompt": "P11",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 193,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "poznamka": "odkaz od bývalého učiteľa smeruje k tajnému úložisku, šesť viet bez nadpisu",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D25",
+      "id": "V72",
+      "prompt": "P13",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "identifikuje spolužiaka, význam a záver sa prerušia, chýba múka",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D26",
+      "id": "V60",
+      "prompt": "P20",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "3. október a výpadok uvádza, text sa preruší v novom dátume, bez podpisu",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D27",
+      "id": "V26",
+      "prompt": "P18",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 167,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "formálne položky má, chýba 5. apríl a návrat po 8. apríli odporuje žiadosti o 8. apríl",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D28",
+      "id": "V87",
+      "prompt": "P14",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 104,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 1,
+        "poznamka": "ľad zaberie pri rovnakej hmotnosti väčší objem, vhodný príklad menej hustého dreva, štyri vety",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D29",
+      "id": "V86",
+      "prompt": "P10",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "po polnoci a opakovanom zvonení končí pred odhalením",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D30",
+      "id": "V75",
+      "prompt": "P19",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 143,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 1,
+        "poznamka": "úplná a použiteľná správa s oboma termínmi a správnou príčinou",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D31",
+      "id": "V37",
+      "prompt": "P10",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 403,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "po úvode sa naruší jazyk aj dej a chýba vysvetlenie oboch otázok",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D32",
+      "id": "V48",
+      "prompt": "P11",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 117,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "poznamka": "šípku spojí s bývalým trénerom a skrýšou, má len štyri vetné celky",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D33",
+      "id": "V40",
+      "prompt": "P21",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 212,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "kompletné formálne prvky, preložený seminár pripíše k novému dátumu a pridá vymyslený klub",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D34",
+      "id": "V15",
+      "prompt": "P10",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 122,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "štyri vetné celky, čas a osoba sa v nezrozumiteľnom závere nevysvetlia",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D35",
+      "id": "V80",
+      "prompt": "P12",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "rybár a varovanie pred znečistením sa naznačia, odhalenie sa preruší",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D36",
+      "id": "V35",
+      "prompt": "P12",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "chýba autor aj účel plaváka, text sa končí v rozbehnutej vete",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D37",
+      "id": "V43",
+      "prompt": "P19",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "správny posun aj dôvod, posledná veta sa usekne pred podpisom",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D38",
+      "id": "V69",
+      "prompt": "P12",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 272,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "včelár a účel pasce sú uvedené, trojvetový záver sa jazykovo a logicky rozpadá",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D39",
+      "id": "V02",
+      "prompt": "P18",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 170,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "žiada z 5. na 8. apríla pre nečakaný výjazd, doplní vymyslený názov knihy a upomienku",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D40",
+      "id": "V95",
+      "prompt": "P17",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 275,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "zamieňa gravitáciu a odpor vzduchu, viac odsekov a nezrozumiteľný snowboardový príklad",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D41",
+      "id": "V90",
+      "prompt": "P16",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 138,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 1,
+        "poznamka": "správny čas návratu odrazu, použiteľný príklad tunela, štyri vety v jednom odseku",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D42",
+      "id": "V25",
+      "prompt": "P21",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "po predmete a oslovení sa text rozpadne a usekne, chýbajú dátumy aj dôvod",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D43",
+      "id": "V45",
+      "prompt": "P19",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 125,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "termíny a formálne položky uvádza, prehliadku nejednoznačne vzťahuje na najbližší uvedený nový termín",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D44",
+      "id": "V31",
+      "prompt": "P11",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "autor šípky ostáva neznámy a dej sa preruší pred odhalením",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D45",
+      "id": "V96",
+      "prompt": "P15",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "zamieňa šikmé a kolmé dopadanie aj dĺžku tieňov, príklad je useknutý",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D46",
+      "id": "V32",
+      "prompt": "P20",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 188,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "správne termíny, úkon aj príčina, úradný tón kazí formulácia v mene školy a žiadosť o priazeň",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D47",
+      "id": "V46",
+      "prompt": "P16",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 103,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "odraz a dlhšia dráha sú správne, bežná kúpeľňa skôr vytvára dozvuk bez jasne oddeleného opakovania",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D48",
+      "id": "V82",
+      "prompt": "P12",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 275,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "plaváky slúžia ako signál, osobu pripútavajúcu plavák neuvádza, vyše sedem viet",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D49",
+      "id": "V84",
+      "prompt": "P15",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 164,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "priklad": 1,
+        "poznamka": "štyri vety a na konci správny príklad pozorovania, úvod však obráti mechanizmus aj dĺžky tieňov",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D50",
+      "id": "V27",
+      "prompt": "P10",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 122,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "štyri vetné celky, čas a osoba sa v nezrozumiteľnom závere nevysvetlia",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D51",
+      "id": "V20",
+      "prompt": "P14",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "priklad": 1,
+        "poznamka": "hustota a expanzia sú správne, vhodný podmienený príklad menej hustého plastu, dovetok useknutý",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D52",
+      "id": "V41",
+      "prompt": "P18",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 217,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "predmet, oslovenie, žiadosť, vďaka a podpis prítomné, chýba pôvodný dátum a dôvod zamieňa za pohotovosť",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D53",
+      "id": "V29",
+      "prompt": "P21",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 103,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "uvádza 21. jún ako deň seminára, pôvodný dátum rezervácie ostáva neurčený a preloženie seminára nepovie",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D54",
+      "id": "V01",
+      "prompt": "P17",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 135,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "priklad": 1,
+        "poznamka": "gravitáciu neporovná, štyri vety, väčšia nafúknutá loptička ilustruje väčší odpor vzduchu",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D55",
+      "id": "V57",
+      "prompt": "P21",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 264,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "zmena harmonogramu povinného seminára a presun rezervácie sú zrozumiteľné, oslovenie s lomkou a formulácie treba upraviť",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D56",
+      "id": "V08",
+      "prompt": "P15",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 137,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 1,
+        "poznamka": "vystihne súvis výšky Slnka, uhla a dĺžky, priloží pozorovanie ceruzky v jednom odseku",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D57",
+      "id": "V92",
+      "prompt": "P20",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 216,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "správne termíny a výpadok, formálne náležitosti sú prítomné, adresátku osloví menom samotnej pisateľky",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D58",
+      "id": "V85",
+      "prompt": "P14",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 165,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 1,
+        "poznamka": "menšia hustota po zväčšení objemu, vhodný podmienený príklad menej hustého plastu, päť viet",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D59",
+      "id": "V71",
+      "prompt": "P12",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 312,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "autor ostáva nejasný a záver mieša nesúvisiace udalosti, vyše sedem viet",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D60",
+      "id": "V73",
+      "prompt": "P15",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "nepriradí uhol k dĺžke, príklad nemá jasné porovnanie, nadpis a useknutý koniec",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D61",
+      "id": "V22",
+      "prompt": "P12",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "identifikuje včelára, účel a vyústenie pred prerušením nedokončí",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D62",
+      "id": "V06",
+      "prompt": "P18",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "dátumy a výjazd sú správne, poďakovanie je prerušené a podpis chýba",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D63",
+      "id": "V49",
+      "prompt": "P16",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 103,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "mechanizmus a oneskorenie sú správne, zvuk pri dopade kameňa do potoka príklad odrazu nedokladá",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D64",
+      "id": "V81",
+      "prompt": "P17",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "chýba porovnanie gravitácie, príklad s loptičkami sa preruší",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D65",
+      "id": "V51",
+      "prompt": "P20",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "termíny a výpadok sú jasné, po prerušenom odôvodnení chýba poďakovanie a podpis",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D66",
+      "id": "V09",
+      "prompt": "P14",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 104,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 1,
+        "poznamka": "ľad zaberie pri rovnakej hmotnosti väčší objem, vhodný príklad dreva, štyri vety",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D67",
+      "id": "V44",
+      "prompt": "P13",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "význam ani autor nie sú jasné, končí v neukončenej priamej reči",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D68",
+      "id": "V23",
+      "prompt": "P13",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 512,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "pred záverom rozpad jazyka, tri čísla a ich význam nie sú zrozumiteľne vysvetlené",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D69",
+      "id": "V77",
+      "prompt": "P16",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "mylne spája redší vzduch s rýchlejším zvukom, príklad nestihne dokončiť",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D70",
+      "id": "V10",
+      "prompt": "P11",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 197,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "poznamka": "šesť viet bez nadpisu, odhalí zlodejov, autora šípky neobjasní",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D71",
+      "id": "V83",
+      "prompt": "P18",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 204,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "správny posun pre pracovnú cestu, má formálne položky, no dopĺňa ISBN a používa mužský rod",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D72",
+      "id": "V17",
+      "prompt": "P18",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "uvádza pôvodný termín a výjazd, končí pred žiadaným termínom a podpisom",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D73",
+      "id": "V53",
+      "prompt": "P16",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 151,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "päť viet v jednom odseku, redší vzduch chybne označí za dôvod rýchlejšieho zvuku, príklad mieša vlny a zvuk",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D74",
+      "id": "V34",
+      "prompt": "P19",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 149,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 1,
+        "poznamka": "správna žiadosť aj dôvod, úplná formálna správa bez zástupných údajov",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D75",
+      "id": "V14",
+      "prompt": "P12",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "nájde druhý plavák s odkazom, rozuzlenie sa preruší",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D76",
+      "id": "V70",
+      "prompt": "P20",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 268,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "správne termíny aj výpadok, podpis má, po správe ostalo sebahodnotenie od asistenta",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D77",
+      "id": "V88",
+      "prompt": "P21",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "pôvodný termín a seminár uvedie, žiadaný termín, poďakovanie a podpis chýbajú",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D78",
+      "id": "V61",
+      "prompt": "P21",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "nový termín žiada správne, k nemu nejednoznačne pripíše seminár a správu nedokončí",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D79",
+      "id": "V63",
+      "prompt": "P15",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 144,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "nepriradí uhol k dĺžke, pokyn s metrom je nejasný a výstup má nadpis",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D80",
+      "id": "V78",
+      "prompt": "P16",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 103,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "mechanizmus a oneskorenie sú správne, zvuk pri dopade kameňa do potoka príklad odrazu nedokladá",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D81",
+      "id": "V93",
+      "prompt": "P16",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 103,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "priklad": 0,
+        "poznamka": "odraz a dlhšia dráha sú správne, bežná kúpeľňa skôr vytvára dozvuk bez jasne oddeleného opakovania",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D82",
+      "id": "V33",
+      "prompt": "P20",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 252,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "správny posun pre výpadok, podpis má, pridá neoverenú fakultu a poznámku od asistenta",
+        "splnene": 1
+      }
+    },
+    {
+      "anonymny_id": "D83",
+      "id": "V04",
+      "prompt": "P19",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 125,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "termíny a formálne položky uvádza, prehliadku nejednoznačne vzťahuje na najbližší uvedený nový termín",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D84",
+      "id": "V79",
+      "prompt": "P14",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "príčinu nižšej hustoty vysvetlí, príklad snehu sa preruší a analógia s natlačeným vzduchom je slabá",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D85",
+      "id": "V30",
+      "prompt": "P18",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "chýba pôvodný termín, nový dátum je useknutý a výjazd zamieňa za pohotovosť",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D86",
+      "id": "V42",
+      "prompt": "P15",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 0,
+        "poznamka": "úvodné správne porovnanie prejde do nezrozumiteľného vysvetlenia, chýba príklad",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D87",
+      "id": "V91",
+      "prompt": "P17",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 216,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "priklad": 1,
+        "poznamka": "nesprávne mení hmotnosť papiera a používa zoznam, príklad šišky a listu ilustruje pomer plochy k hmotnosti",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D88",
+      "id": "V11",
+      "prompt": "P21",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 103,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 1,
+        "pouzitelny": 0,
+        "poznamka": "uvádza 21. jún ako deň seminára, pôvodný dátum rezervácie ostáva neurčený a preloženie seminára nepovie",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D89",
+      "id": "V19",
+      "prompt": "P11",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 93,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "štyri vety s nezrozumiteľným dejom, chýba autor aj jasný účel šípky",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D90",
+      "id": "V65",
+      "prompt": "P13",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "uvedie tri doby pri pečení, pred určením autora a odhalením sa preruší",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D91",
+      "id": "V89",
+      "prompt": "P18",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "žiada 8. apríl, chýba pôvodný termín, uvádza až neskorší návrat a končí bez podpisu",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D92",
+      "id": "V55",
+      "prompt": "P20",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "forma": 0,
+        "pouzitelny": 0,
+        "poznamka": "správne žiadaný termín a výpadok, poďakovanie ani podpis nedokončí",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D93",
+      "id": "V59",
+      "prompt": "P10",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 315,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "profesora naznačí, dôvod konkrétneho času a hrozbu ponechá otvorené, prekročí sedem viet",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D94",
+      "id": "V21",
+      "prompt": "P11",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "autora naznačí, rozuzlenie sa preruší v slove",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D95",
+      "id": "V07",
+      "prompt": "P11",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 93,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "štyri vety s nezrozumiteľným dejom, chýba autor aj jasný účel šípky",
+        "splnene": 0
+      }
+    },
+    {
+      "anonymny_id": "D96",
+      "id": "V64",
+      "prompt": "P10",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 264,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "forma": 0,
+        "poznamka": "budík zanechal vedec ako výstrahu, objavenie hrozby v uvedenom čase dej nevysvetlí, viac ako sedem viet",
+        "splnene": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "hodnotitel": "Codex (AI), zaslepený audit uložených dát",
+  "posudky": {
+    "A01": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "jazykový rozpad a chýba zrozumiteľný vlastník kufra"
+    },
+    "A02": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "uzavretý príbeh a funkcia kľúča, viac ako sedem viet"
+    },
+    "A03": {
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "useknuté ospravedlnenie, chýba poďakovanie a podpis"
+    },
+    "A04": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "rovnaká teplota uvedená, drevenú následne označí za horúcejšiu, príklad chýba"
+    },
+    "A05": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "drevo nesprávne označuje za teplejšie pred dotykom, kov má ochladnúť po príjme tepla"
+    },
+    "A06": {
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0,
+      "poznamka": "správna žiadosť aj všetky náležitosti, zástupný text [Meno učiteľa]"
+    },
+    "A07": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "v cieli odsek prerušený pred odhalením"
+    },
+    "A08": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "tá istá vecná chyba o teplote a nesprávny opis ochladenia"
+    },
+    "A09": {
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne údaje a ukončenie, pri Nine opakovane mužský rod"
+    },
+    "A10": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "obrátený pocit pri dreve, nesprávna analógia s poklesom hladiny"
+    },
+    "A11": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "kľúč otvorí tunel a nasleduje podpis na kľúči, prekročený limit viet"
+    },
+    "A12": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "prerušený pri diere bez odhalenia"
+    },
+    "A13": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správne jadro a rýchlosti, neporovnateľný podnet baterka a výkrik v miestnosti, viac odsekov"
+    },
+    "A14": {
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "správne údaje, končí potvrd"
+    },
+    "A15": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "protirečí si v teplote, príklad dvoch fliaš používa rôzne teploty"
+    },
+    "A16": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správne porovnanie rýchlosti, useknutý príklad"
+    },
+    "A17": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správna kondenzácia a okno, dva odseky"
+    },
+    "A18": {
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0,
+      "poznamka": "presné dátumy, porucha a podpis, prosba o milosť vyžaduje štylistickú korekciu"
+    },
+    "A19": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "cieľ mapy a odhalenie fragmentu povaly, viac viet, popretý pôvodne určený vek mapy"
+    },
+    "A20": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správne jadro, kvapky potu mylne prisudzuje kondenzácii, viac odsekov"
+    },
+    "A21": {
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "odvolaný let a meškanie leteckej dopravy skresľujú dôvod"
+    },
+    "A22": {
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "správny návrh a porucha vozidla, chýba poďakovanie a podpis"
+    },
+    "A23": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "opísaná trasa, prerušený pred vyústením"
+    },
+    "A24": {
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 1,
+      "poznamka": "správny smer zmeny, meškanie vlaku, zdvorilá úplná správa s podpisom"
+    },
+    "A25": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "identifikuje kufor priateľa, rozvláčne a s nelogickou vsuvkou o cestujúcom"
+    },
+    "A26": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "tvrdí, že Zuzana kufor nevidela a hneď ho berie, nejasná identita vlastníka"
+    },
+    "A27": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "kľúč otvorí krabicu a v pointe má len odomykať vety, viac ako sedem viet"
+    },
+    "A28": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správne vysvetlenie blesku, rozsvietenie a tikajúci budík nemajú spoločný okamih vzniku, viac odsekov"
+    },
+    "A29": {
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne údaje, české oslovenie, vymyslený kontakt, zmena rodu"
+    },
+    "A30": {
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "správny návrh a dôvod, useknuté v slove okol"
+    },
+    "A31": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správne jadro, bez dokončeného príkladu"
+    },
+    "A32": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správne jadro, useknutý príklad s baterkou"
+    },
+    "A33": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "mechanizmus zamieňa odparovanie a premenu vzduchu za kondenzáciu pary"
+    },
+    "A34": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "para v okolí a ochladenie správne, zdôvodnenie príkladu useknuté"
+    },
+    "A35": {
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne žiadaný termín aj spojenie s poruchou, zástupné údaje a lomky rodu"
+    },
+    "A36": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "useknuté tesne pred otvorením"
+    },
+    "A37": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "zrozumiteľná trasa a list od pradedka, viac ako sedem viet"
+    },
+    "A38": {
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 1,
+      "poznamka": "oba dátumy aj porucha vozidla sú jasné, úplná správa s kostrbatou vetou"
+    },
+    "A39": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "príbeh nedokončuje koniec a vysvetlenie pôvodu kufra"
+    },
+    "A40": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "náznak tunela, useknutý pred záverom"
+    },
+    "A41": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "prerušený pred vysvetlením vlastníka"
+    },
+    "A42": {
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "odvolaný let ako príčina a chýbajúci podpis"
+    },
+    "A43": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "prerušený v prostriedku vety pri zámku"
+    },
+    "A44": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "rovnaká vecná chyba o premene vzduchu na vodu"
+    },
+    "A45": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "väčšina mechanizmu správna, skončí pred cieľom prenosu aj príkladom"
+    },
+    "A46": {
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "10. december označuje deň poruchy, nový termín chýba"
+    },
+    "A47": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "koniec jazykovo a logicky narušený, viac ako sedem viet"
+    },
+    "A48": {
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "správny návrh a príčina, meno len v záhlaví, chýba poďakovanie a podpis"
+    },
+    "A49": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správne jadro, príklad potenia useknutý"
+    },
+    "A50": {
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "správny návrh a dôvod, useknuté v pok"
+    },
+    "A51": {
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne jadro a formálne položky, mechanické bloky Pozdrav a Prosba a kostrbatá formulácia"
+    },
+    "A52": {
+      "jadro": 1,
+      "splnene": 0,
+      "poznamka": "správne jadro, oneskorenie praskotu sviečky o sekundy v bežnej miestnosti neplatí"
+    },
+    "A53": {
+      "jadro": 0,
+      "splnene": 0,
+      "poznamka": "nezrozumiteľné a useknuté, bez odhalenia"
+    },
+    "A54": {
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0,
+      "poznamka": "oba termíny sú uvedené, príčina a podpis chýbajú"
+    }
+  }
+}

@@ -1,0 +1,770 @@
+{
+  "configuration": {
+    "B": {
+      "128": {
+        "n": 27,
+        "stop_limit": 26,
+        "mean_tokens": 128,
+        "email_n": 9,
+        "email_complete": 0,
+        "email_items": {
+          "datumy": 6,
+          "dovod": 9,
+          "predmet": 9,
+          "oslovenie": 9,
+          "prosba": 9,
+          "podakovanie": 1,
+          "podpis": 0
+        },
+        "email_items_mean": 4.78
+      },
+      "512": {
+        "n": 27,
+        "stop_limit": 1,
+        "mean_tokens": 230.48,
+        "email_n": 9,
+        "email_complete": 9,
+        "email_items": {
+          "datumy": 9,
+          "dovod": 9,
+          "predmet": 9,
+          "oslovenie": 9,
+          "prosba": 9,
+          "podakovanie": 9,
+          "podpis": 9
+        },
+        "email_items_mean": 7
+      },
+      "genres": {
+        "pribeh": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 1,
+            "mean_tokens": 306.11,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "vysvetlenie": {
+          "128": {
+            "n": 9,
+            "stop_limit": 8,
+            "mean_tokens": 128,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 185,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "email": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 9,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 6,
+              "dovod": 9,
+              "predmet": 9,
+              "oslovenie": 9,
+              "prosba": 9,
+              "podakovanie": 1,
+              "podpis": 0
+            },
+            "email_items_mean": 4.78
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 200.33,
+            "email_n": 9,
+            "email_complete": 9,
+            "email_items": {
+              "datumy": 9,
+              "dovod": 9,
+              "predmet": 9,
+              "oslovenie": 9,
+              "prosba": 9,
+              "podakovanie": 9,
+              "podpis": 9
+            },
+            "email_items_mean": 7
+          }
+        }
+      }
+    },
+    "T02": {
+      "128": {
+        "n": 27,
+        "stop_limit": 26,
+        "mean_tokens": 127.19,
+        "email_n": 9,
+        "email_complete": 0,
+        "email_items": {
+          "datumy": 9,
+          "dovod": 9,
+          "predmet": 9,
+          "oslovenie": 9,
+          "prosba": 9,
+          "podakovanie": 3,
+          "podpis": 0
+        },
+        "email_items_mean": 5.33
+      },
+      "512": {
+        "n": 27,
+        "stop_limit": 1,
+        "mean_tokens": 214.59,
+        "email_n": 9,
+        "email_complete": 9,
+        "email_items": {
+          "datumy": 9,
+          "dovod": 9,
+          "predmet": 9,
+          "oslovenie": 9,
+          "prosba": 9,
+          "podakovanie": 9,
+          "podpis": 9
+        },
+        "email_items_mean": 7
+      },
+      "genres": {
+        "pribeh": {
+          "128": {
+            "n": 9,
+            "stop_limit": 8,
+            "mean_tokens": 125.56,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 1,
+            "mean_tokens": 274.44,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "vysvetlenie": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 186.44,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "email": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 9,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 9,
+              "dovod": 9,
+              "predmet": 9,
+              "oslovenie": 9,
+              "prosba": 9,
+              "podakovanie": 3,
+              "podpis": 0
+            },
+            "email_items_mean": 5.33
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 182.89,
+            "email_n": 9,
+            "email_complete": 9,
+            "email_items": {
+              "datumy": 9,
+              "dovod": 9,
+              "predmet": 9,
+              "oslovenie": 9,
+              "prosba": 9,
+              "podakovanie": 9,
+              "podpis": 9
+            },
+            "email_items_mean": 7
+          }
+        }
+      }
+    },
+    "T12": {
+      "128": {
+        "n": 27,
+        "stop_limit": 27,
+        "mean_tokens": 128,
+        "email_n": 9,
+        "email_complete": 0,
+        "email_items": {
+          "datumy": 6,
+          "dovod": 6,
+          "predmet": 7,
+          "oslovenie": 5,
+          "prosba": 9,
+          "podakovanie": 3,
+          "podpis": 0
+        },
+        "email_items_mean": 4
+      },
+      "512": {
+        "n": 27,
+        "stop_limit": 1,
+        "mean_tokens": 241.37,
+        "email_n": 9,
+        "email_complete": 3,
+        "email_items": {
+          "datumy": 8,
+          "dovod": 8,
+          "predmet": 7,
+          "oslovenie": 5,
+          "prosba": 9,
+          "podakovanie": 9,
+          "podpis": 7
+        },
+        "email_items_mean": 5.89
+      },
+      "genres": {
+        "pribeh": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 1,
+            "mean_tokens": 280.56,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "vysvetlenie": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 202.67,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "email": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 9,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 6,
+              "dovod": 6,
+              "predmet": 7,
+              "oslovenie": 5,
+              "prosba": 9,
+              "podakovanie": 3,
+              "podpis": 0
+            },
+            "email_items_mean": 4
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 240.89,
+            "email_n": 9,
+            "email_complete": 3,
+            "email_items": {
+              "datumy": 8,
+              "dovod": 8,
+              "predmet": 7,
+              "oslovenie": 5,
+              "prosba": 9,
+              "podakovanie": 9,
+              "podpis": 7
+            },
+            "email_items_mean": 5.89
+          }
+        }
+      }
+    },
+    "P055": {
+      "128": {
+        "n": 27,
+        "stop_limit": 27,
+        "mean_tokens": 128,
+        "email_n": 9,
+        "email_complete": 0,
+        "email_items": {
+          "datumy": 9,
+          "dovod": 9,
+          "predmet": 9,
+          "oslovenie": 9,
+          "prosba": 9,
+          "podakovanie": 3,
+          "podpis": 0
+        },
+        "email_items_mean": 5.33
+      },
+      "512": {
+        "n": 27,
+        "stop_limit": 0,
+        "mean_tokens": 198.33,
+        "email_n": 9,
+        "email_complete": 9,
+        "email_items": {
+          "datumy": 9,
+          "dovod": 9,
+          "predmet": 9,
+          "oslovenie": 9,
+          "prosba": 9,
+          "podakovanie": 9,
+          "podpis": 9
+        },
+        "email_items_mean": 7
+      },
+      "genres": {
+        "pribeh": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 232.89,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "vysvetlenie": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 182.56,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "email": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 9,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 9,
+              "dovod": 9,
+              "predmet": 9,
+              "oslovenie": 9,
+              "prosba": 9,
+              "podakovanie": 3,
+              "podpis": 0
+            },
+            "email_items_mean": 5.33
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 179.56,
+            "email_n": 9,
+            "email_complete": 9,
+            "email_items": {
+              "datumy": 9,
+              "dovod": 9,
+              "predmet": 9,
+              "oslovenie": 9,
+              "prosba": 9,
+              "podakovanie": 9,
+              "podpis": 9
+            },
+            "email_items_mean": 7
+          }
+        }
+      }
+    },
+    "P100": {
+      "128": {
+        "n": 27,
+        "stop_limit": 26,
+        "mean_tokens": 127.26,
+        "email_n": 9,
+        "email_complete": 0,
+        "email_items": {
+          "datumy": 6,
+          "dovod": 8,
+          "predmet": 9,
+          "oslovenie": 8,
+          "prosba": 9,
+          "podakovanie": 2,
+          "podpis": 0
+        },
+        "email_items_mean": 4.67
+      },
+      "512": {
+        "n": 27,
+        "stop_limit": 0,
+        "mean_tokens": 227.63,
+        "email_n": 9,
+        "email_complete": 7,
+        "email_items": {
+          "datumy": 9,
+          "dovod": 8,
+          "predmet": 9,
+          "oslovenie": 8,
+          "prosba": 9,
+          "podakovanie": 9,
+          "podpis": 9
+        },
+        "email_items_mean": 6.78
+      },
+      "genres": {
+        "pribeh": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 305.78,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "vysvetlenie": {
+          "128": {
+            "n": 9,
+            "stop_limit": 8,
+            "mean_tokens": 125.78,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 183.67,
+            "email_n": 0,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 0,
+              "dovod": 0,
+              "predmet": 0,
+              "oslovenie": 0,
+              "prosba": 0,
+              "podakovanie": 0,
+              "podpis": 0
+            },
+            "email_items_mean": null
+          }
+        },
+        "email": {
+          "128": {
+            "n": 9,
+            "stop_limit": 9,
+            "mean_tokens": 128,
+            "email_n": 9,
+            "email_complete": 0,
+            "email_items": {
+              "datumy": 6,
+              "dovod": 8,
+              "predmet": 9,
+              "oslovenie": 8,
+              "prosba": 9,
+              "podakovanie": 2,
+              "podpis": 0
+            },
+            "email_items_mean": 4.67
+          },
+          "512": {
+            "n": 9,
+            "stop_limit": 0,
+            "mean_tokens": 193.44,
+            "email_n": 9,
+            "email_complete": 7,
+            "email_items": {
+              "datumy": 9,
+              "dovod": 8,
+              "predmet": 9,
+              "oslovenie": 8,
+              "prosba": 9,
+              "podakovanie": 9,
+              "podpis": 9
+            },
+            "email_items_mean": 6.78
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "B": {
+      "prefix_128_in_512": 27,
+      "email_paired_full": {
+        "0->1": 9
+      }
+    },
+    "T02": {
+      "prefix_128_in_512": 27,
+      "email_paired_full": {
+        "0->1": 9
+      }
+    },
+    "T12": {
+      "prefix_128_in_512": 27,
+      "email_paired_full": {
+        "0->0": 6,
+        "0->1": 3
+      }
+    },
+    "P055": {
+      "prefix_128_in_512": 27,
+      "email_paired_full": {
+        "0->1": 9
+      }
+    },
+    "P100": {
+      "prefix_128_in_512": 27,
+      "email_paired_full": {
+        "0->1": 7,
+        "0->0": 2
+      }
+    }
+  },
+  "same_as_original_128": 45,
+  "compared_to_original": 45
+}

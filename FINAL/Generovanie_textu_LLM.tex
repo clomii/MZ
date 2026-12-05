@@ -28,19 +28,21 @@
 }{\end{quote}\end{minipage}\par\addvspace{4pt}}
 
 \title{Generovanie textu s využitím predtrénovaného LLM}
-\hypersetup{pdftitle={Generovanie textu s využitím predtrénovaného LLM},pdflang={sk-SK}}
-% Meno doplň do príkazu \author{\IEEEauthorblockN{Meno a priezvisko}}.
-\author{}
+\hypersetup{pdftitle={Generovanie textu s využitím predtrénovaného LLM},
+  pdfauthor={Tomáš Nagy, Lukáš Skopár, Milan Gruz},pdflang={sk-SK}}
+\author{\IEEEauthorblockN{Tomáš Nagy, Lukáš Skopár, Milan Gruz}}
 
 \begin{document}
 \maketitle
 \raggedbottom
 
 \begin{abstract}
-V jednom experimente som skúmal vplyv stropu dĺžky, teploty a top-\(p\) na
-slovenské odpovede modelu EuroLLM-9B-Instruct-2512 v kvantizácii Q4\_K\_M.
-Deväť promptov, päť nastavení vzorkovania, dva stropy a tri seedy vytvorili
-270 behov. Server hlásil 132 zo 135 ukončení limitom pri strope 128 a 3 zo 135
+V experimente boli skúmané vplyvy zmien vykonaných na parametroch limit tokenov,
+teplota, top-\(p\) pri generovaní slovenských odpovedí od modelu
+EuroLLM-9B-Instruct-2512 v kvantizácii Q4\_K\_M. Bolo vytvorených dokopy 270
+generovaní z kombinácií deviatich promptov, piatich nastavení vzorkovania,
+dvoch nastavení stropu a troch seedov.
+Server hlásil 132 zo 135 ukončení limitom pri strope 128 a 3 zo 135
 pri strope 512 tokenov. Všetkých 135 párov malo zhodný tokenový prefix.
 V zaslepenej vzorke 90 odpovedí stúplo pri vyššom strope priemerné skóre
 zrozumiteľnosti, konzistencie a relevantnosti z 3,09 na 3,58 z 5.
@@ -54,7 +56,7 @@ samostatne.
 generovanie textu, jazykový model, EuroLLM, top-\(p\), teplota, vzorkovanie
 \end{IEEEkeywords}
 
-\section{Popis problému (2)}
+\section{Popis problému}
 
 Predtrénovaný jazykový model môže na ten istý prompt vytvoriť rôzne odpovede.
 Priebeh generovania ovplyvňuje spôsob výberu tokenov aj povolená dĺžka výstupu.
@@ -67,7 +69,7 @@ zrozumiteľnosť, konzistencia a relevantnosť textu pri zmene limitu dĺžky,
 teploty alebo prahu top-\(p\). Meranie sleduje aj počet vygenerovaných tokenov
 a dôvod ukončenia každej odpovede.
 
-\section{Popis existujúcich metód (6)}
+\section{Popis existujúcich metód}
 
 \subsection{Autoregresívne generovanie}
 
@@ -118,14 +120,14 @@ keď vyberie koncový token. Koncový token môže padnúť práve na hranici
 rozpočtu. Príznak \texttt{truncated} samostatne označuje prekročenie veľkosti
 kontextu. Skript také behy odmietal.~\cite{llamaserver,llamastop}
 
-\section{Návrh metódy a výber testovacích dát (4)}
+\section{Návrh metódy a výber testovacích dát}
 
 \subsection{Výber modelu}
 
 EuroLLM-9B-Instruct-2512 je viacjazyčný autoregresívny Transformer
 s približne 9 miliardami parametrov. Po predtrénovaní autori model
 doladili na plnenie inštrukcií. V karte modelu uvádzajú slovenčinu
-medzi podporovanými jazykmi. Na lokálne generovanie som použil
+medzi podporovanými jazykmi. Na lokálne generovanie sme použili
 váhy v súbore GGUF Q4\_K\_M s veľkosťou približne 5,58 GB.
 Všetky behy používajú rovnaký súbor váh z pripnutej revízie.
 Kvantizácia znižuje pamäťové nároky.~\cite{euro9,euroreport,gguf}
@@ -157,7 +159,7 @@ P100 & 0,70 & 1,00 & vypnutý filter top-\(p\) \\
 \end{tabular}
 \end{table}
 
-Každá kombinácia z tabuľky~\ref{tab:plan} sa použila pri 128
+Každú kombináciu z tabuľky~\ref{tab:plan} sme použili pri 128
 aj 512 tokenoch pre deväť promptov a tri seedy 17, 42 a 123.
 Spolu je to \(9 \times 5 \times 2 \times 3 = 270\) behov,
 po 27 na kombináciu vzorkovania a stropu. Pri porovnaní stropov
@@ -167,7 +169,7 @@ oproti referencii.
 
 \subsection{Testovacie dáta}
 
-Deväť ručne pripravených promptov pokrýva tri typy slovenského textu
+Pripravili sme deväť promptov, ktoré pokrývajú tri typy slovenského textu
 (tabuľka~\ref{tab:prompty}). Príbehy sa vyžadujú v piatich až siedmich
 vetách bez nadpisu a s logickým odhalením. Vysvetlenia majú byť v jednom
 krátkom odseku pre žiaka základnej školy a obsahovať podobný príklad.
@@ -199,30 +201,30 @@ P9 & Presun pracovnej porady z 12. na 15.~marca pre poruchu auta. \\
 \end{tabularx}
 \end{table}
 
-\section{Experimentovanie a vyhodnotenie (8)}
+\section{Experimentovanie a vyhodnotenie}
 
 \subsection{Priebeh generovania}
 
-Meranie prebehlo 3.~decembra 2026 na Windows v Pythone 3.10.11
+Meranie sme vykonali 3.~decembra 2026 na Windows v Pythone 3.10.11
 pomocou llama.cpp b12843. Výpočet používal Vulkan na NVIDIA GeForce
-RTX 4070 Ti. Kontext mal 2\,048 tokenov. Každý prompt sa zabalil
-do šablóny ChatML a odovzdal serveru ako tokenové ID. Poradie behov
-sa premiešalo pevným seedom 20261203. Pre každý výstup sa uložil
+RTX 4070 Ti. Kontext mal 2\,048 tokenov. Každý prompt sme zabalili
+do šablóny ChatML a odovzdali serveru ako tokenové ID. Poradie behov
+sme premiešali pevným seedom 20261203. Pre každý výstup sme uložili
 prompt, seed, nastavenie, text, ID tokenov, počet tokenov a dôvod
 ukončenia.~\cite{llamaserver,chatml}
 
 \subsection{Hodnotenie kvality}
 
-Zo všetkých 270 behov som vybral 45 párov, teda 90 odpovedí.
-Pre každý prompt a vzorkovanie sa vybral jeden seed a vzali sa
+Zo všetkých 270 behov sme vybrali 45 párov, teda 90 odpovedí.
+Pre každý prompt a vzorkovanie sme vybrali jeden seed a vzali
 výstupy pri obidvoch stropoch. Výber so seedom 63127 rozdelil
 v každom žánri a nastavení tri seedy medzi tri prompty. V každej
 kombinácii vzorkovania a stropu je deväť hodnotených odpovedí,
-po troch na žáner. Výstupy sa premiešali so seedom 821763 a
-pridelili sa im anonymné kódy H01 až H90.
+po troch na žáner. Výstupy sme premiešali so seedom 821763 a
+pridelili sme im anonymné kódy H01 až H90.
 
 Hodnotiteľ (Codex) videl prompt, odpoveď a anonymný kód. Až po
-posúdení sa pripojilo vzorkovanie, seed, údaj o strope a automatické
+posúdení sme pripojili vzorkovanie, seed, údaj o strope a automatické
 skóre. Dĺžka a prerušený koniec mohli strop naznačiť. Každá odpoveď
 dostala tri známky od 1 do 5 podľa tabuľky~\ref{tab:rubrika}.
 Celkové skóre je priemer Z, K a R. Pre vzorkovanie pri danom strope
@@ -248,8 +250,8 @@ Body & Zrozumiteľnosť Z & Konzistencia K & Relevantnosť R \\
 \end{tabularx}
 \end{table*}
 
-Pri všetkých 90 e-mailových výstupoch z úplnej sady sa uplatnila
-kontrola siedmich textových vzorov. Sleduje dátumy, dôvod,
+Pri všetkých 90 e-mailových výstupoch z úplnej sady sme použili
+kontrolu siedmich textových vzorov. Sleduje dátumy, dôvod,
 predmet, oslovenie, prosbu, poďakovanie a podpis. Výsledok 7/7
 označuje prejdenie všetkých vzorov. V zaslepenej vzorke 30
 e-mailov sa popri známkach posudzovala aj správna žiadosť

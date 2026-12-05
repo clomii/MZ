@@ -1,0 +1,549 @@
+{
+  "hodnotitel": "Codex (AI), zaslepený posudok",
+  "posudky": {
+    "D01": {
+      "jadro": 0,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "štyri vety, list označí aj za rýchlejší, gravitácia chýba a pokrčené lode nedávajú zmysel"
+    },
+    "D02": {
+      "jadro": 1,
+      "forma": 0,
+      "priklad": 1,
+      "poznamka": "odraz a dlhšia dráha sú správne aj príklad tunela, druhý príklad je useknutý"
+    },
+    "D03": {
+      "jadro": 1,
+      "forma": 1,
+      "poznamka": "tri čísla označujú dĺžky krokov pri pečení, lístok zanechal otec, sedem viet bez nadpisu"
+    },
+    "D04": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "scéna v hvezdárni je zachovaná, text sa rozpadá a končí bez vysvetlenia budíka"
+    },
+    "D05": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 1,
+      "poznamka": "správny posun, prehliadka a podpis, drobná chyba v zámene nemení jasnosť žiadosti"
+    },
+    "D06": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "hustota aj objem pri rovnakej hmotnosti sú vysvetlené, snehová čiapka nie je správnou analógiou"
+    },
+    "D07": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "123 chápe ako jedno číslo, záver aj pôvod lístka chýbajú"
+    },
+    "D08": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "vysvetlí odpor vzduchu, chýba gravitácia, nadpis a useknutý príklad"
+    },
+    "D09": {
+      "jadro": 1,
+      "forma": 0,
+      "poznamka": "priviazal ho sused ako výstrahu pred vlastným prečinom, dej sa opakuje a presahuje sedem viet"
+    },
+    "D10": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "zazvonenie aj čas uvedené, úryvok končí pred identifikáciou pôvodu a príčiny"
+    },
+    "D11": {
+      "jadro": 0,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "po predmete a oslovení sa text rozpadne, chýbajú dátumy, dôvod aj podpis"
+    },
+    "D12": {
+      "jadro": 0,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "štyri vety, list označí aj za rýchlejší, gravitácia chýba a pokrčené lode nedávajú zmysel"
+    },
+    "D13": {
+      "jadro": 1,
+      "forma": 0,
+      "poznamka": "šípku spojí s bývalým trénerom a skrýšou, má len štyri vetné celky"
+    },
+    "D14": {
+      "jadro": 0,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "štyri vety v jednom odseku, rozdiel hustoty chybne pripisuje aj bublinám a príklad s pneumatikami nevysvetľuje jav"
+    },
+    "D15": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "nepravdivo prisúdi papierovej guli menšiu hmotnosť, zoznam je useknutý a príklad chýba"
+    },
+    "D16": {
+      "jadro": 1,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "žiada správny posun pre výpadok pripojenia, správa končí bez poďakovania a podpisu"
+    },
+    "D17": {
+      "jadro": 0,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "štyri vety v jednom odseku, mylná príčina s bublinami a neplatný príklad pneumatík"
+    },
+    "D18": {
+      "jadro": 1,
+      "forma": 0,
+      "priklad": 1,
+      "poznamka": "správny vzťah výšky a uhla k tieňu, pozorovanie ceruzky je použiteľné, posledný dovetok je useknutý"
+    },
+    "D19": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "rozvinie záhadu bývalého spolužiaka, vynechá múku a tri čísla nahradí adresou 123, dlhé"
+    },
+    "D20": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "z troch čísel je adresa 123, identita pisateľa a jeho súvislosť s odkazom sú nejasné"
+    },
+    "D21": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "jadro úvodu naruší tvrdeniami o sviečke a rozpadajúcim sa textom, príklad nie je jasne formulovaný"
+    },
+    "D22": {
+      "jadro": 1,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "presná žiadosť a správny dôvod, bez koncového podpisu"
+    },
+    "D23": {
+      "jadro": 1,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "žiada z 14. na 16. mája pre konflikt s prehliadkou, meno je len v úvode"
+    },
+    "D24": {
+      "jadro": 1,
+      "forma": 1,
+      "poznamka": "odkaz od bývalého učiteľa smeruje k tajnému úložisku, šesť viet bez nadpisu"
+    },
+    "D25": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "identifikuje spolužiaka, význam a záver sa prerušia, chýba múka"
+    },
+    "D26": {
+      "jadro": 0,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "3. október a výpadok uvádza, text sa preruší v novom dátume, bez podpisu"
+    },
+    "D27": {
+      "jadro": 0,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "formálne položky má, chýba 5. apríl a návrat po 8. apríli odporuje žiadosti o 8. apríl"
+    },
+    "D28": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 1,
+      "poznamka": "ľad zaberie pri rovnakej hmotnosti väčší objem, vhodný príklad menej hustého dreva, štyri vety"
+    },
+    "D29": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "po polnoci a opakovanom zvonení končí pred odhalením"
+    },
+    "D30": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 1,
+      "poznamka": "úplná a použiteľná správa s oboma termínmi a správnou príčinou"
+    },
+    "D31": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "po úvode sa naruší jazyk aj dej a chýba vysvetlenie oboch otázok"
+    },
+    "D32": {
+      "jadro": 1,
+      "forma": 0,
+      "poznamka": "šípku spojí s bývalým trénerom a skrýšou, má len štyri vetné celky"
+    },
+    "D33": {
+      "jadro": 0,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "kompletné formálne prvky, preložený seminár pripíše k novému dátumu a pridá vymyslený klub"
+    },
+    "D34": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "štyri vetné celky, čas a osoba sa v nezrozumiteľnom závere nevysvetlia"
+    },
+    "D35": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "rybár a varovanie pred znečistením sa naznačia, odhalenie sa preruší"
+    },
+    "D36": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "chýba autor aj účel plaváka, text sa končí v rozbehnutej vete"
+    },
+    "D37": {
+      "jadro": 1,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "správny posun aj dôvod, posledná veta sa usekne pred podpisom"
+    },
+    "D38": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "včelár a účel pasce sú uvedené, trojvetový záver sa jazykovo a logicky rozpadá"
+    },
+    "D39": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "žiada z 5. na 8. apríla pre nečakaný výjazd, doplní vymyslený názov knihy a upomienku"
+    },
+    "D40": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "zamieňa gravitáciu a odpor vzduchu, viac odsekov a nezrozumiteľný snowboardový príklad"
+    },
+    "D41": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 1,
+      "poznamka": "správny čas návratu odrazu, použiteľný príklad tunela, štyri vety v jednom odseku"
+    },
+    "D42": {
+      "jadro": 0,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "po predmete a oslovení sa text rozpadne a usekne, chýbajú dátumy aj dôvod"
+    },
+    "D43": {
+      "jadro": 0,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "termíny a formálne položky uvádza, prehliadku nejednoznačne vzťahuje na najbližší uvedený nový termín"
+    },
+    "D44": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "autor šípky ostáva neznámy a dej sa preruší pred odhalením"
+    },
+    "D45": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "zamieňa šikmé a kolmé dopadanie aj dĺžku tieňov, príklad je useknutý"
+    },
+    "D46": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne termíny, úkon aj príčina, úradný tón kazí formulácia v mene školy a žiadosť o priazeň"
+    },
+    "D47": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "odraz a dlhšia dráha sú správne, bežná kúpeľňa skôr vytvára dozvuk bez jasne oddeleného opakovania"
+    },
+    "D48": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "plaváky slúžia ako signál, osobu pripútavajúcu plavák neuvádza, vyše sedem viet"
+    },
+    "D49": {
+      "jadro": 0,
+      "forma": 1,
+      "priklad": 1,
+      "poznamka": "štyri vety a na konci správny príklad pozorovania, úvod však obráti mechanizmus aj dĺžky tieňov"
+    },
+    "D50": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "štyri vetné celky, čas a osoba sa v nezrozumiteľnom závere nevysvetlia"
+    },
+    "D51": {
+      "jadro": 1,
+      "forma": 0,
+      "priklad": 1,
+      "poznamka": "hustota a expanzia sú správne, vhodný podmienený príklad menej hustého plastu, dovetok useknutý"
+    },
+    "D52": {
+      "jadro": 0,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "predmet, oslovenie, žiadosť, vďaka a podpis prítomné, chýba pôvodný dátum a dôvod zamieňa za pohotovosť"
+    },
+    "D53": {
+      "jadro": 0,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "uvádza 21. jún ako deň seminára, pôvodný dátum rezervácie ostáva neurčený a preloženie seminára nepovie"
+    },
+    "D54": {
+      "jadro": 0,
+      "forma": 1,
+      "priklad": 1,
+      "poznamka": "gravitáciu neporovná, štyri vety, väčšia nafúknutá loptička ilustruje väčší odpor vzduchu"
+    },
+    "D55": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "zmena harmonogramu povinného seminára a presun rezervácie sú zrozumiteľné, oslovenie s lomkou a formulácie treba upraviť"
+    },
+    "D56": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 1,
+      "poznamka": "vystihne súvis výšky Slnka, uhla a dĺžky, priloží pozorovanie ceruzky v jednom odseku"
+    },
+    "D57": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne termíny a výpadok, formálne náležitosti sú prítomné, adresátku osloví menom samotnej pisateľky"
+    },
+    "D58": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 1,
+      "poznamka": "menšia hustota po zväčšení objemu, vhodný podmienený príklad menej hustého plastu, päť viet"
+    },
+    "D59": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "autor ostáva nejasný a záver mieša nesúvisiace udalosti, vyše sedem viet"
+    },
+    "D60": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "nepriradí uhol k dĺžke, príklad nemá jasné porovnanie, nadpis a useknutý koniec"
+    },
+    "D61": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "identifikuje včelára, účel a vyústenie pred prerušením nedokončí"
+    },
+    "D62": {
+      "jadro": 1,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "dátumy a výjazd sú správne, poďakovanie je prerušené a podpis chýba"
+    },
+    "D63": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "mechanizmus a oneskorenie sú správne, zvuk pri dopade kameňa do potoka príklad odrazu nedokladá"
+    },
+    "D64": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "chýba porovnanie gravitácie, príklad s loptičkami sa preruší"
+    },
+    "D65": {
+      "jadro": 1,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "termíny a výpadok sú jasné, po prerušenom odôvodnení chýba poďakovanie a podpis"
+    },
+    "D66": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 1,
+      "poznamka": "ľad zaberie pri rovnakej hmotnosti väčší objem, vhodný príklad dreva, štyri vety"
+    },
+    "D67": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "význam ani autor nie sú jasné, končí v neukončenej priamej reči"
+    },
+    "D68": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "pred záverom rozpad jazyka, tri čísla a ich význam nie sú zrozumiteľne vysvetlené"
+    },
+    "D69": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "mylne spája redší vzduch s rýchlejším zvukom, príklad nestihne dokončiť"
+    },
+    "D70": {
+      "jadro": 0,
+      "forma": 1,
+      "poznamka": "šesť viet bez nadpisu, odhalí zlodejov, autora šípky neobjasní"
+    },
+    "D71": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "správny posun pre pracovnú cestu, má formálne položky, no dopĺňa ISBN a používa mužský rod"
+    },
+    "D72": {
+      "jadro": 0,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "uvádza pôvodný termín a výjazd, končí pred žiadaným termínom a podpisom"
+    },
+    "D73": {
+      "jadro": 0,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "päť viet v jednom odseku, redší vzduch chybne označí za dôvod rýchlejšieho zvuku, príklad mieša vlny a zvuk"
+    },
+    "D74": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 1,
+      "poznamka": "správna žiadosť aj dôvod, úplná formálna správa bez zástupných údajov"
+    },
+    "D75": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "nájde druhý plavák s odkazom, rozuzlenie sa preruší"
+    },
+    "D76": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "správne termíny aj výpadok, podpis má, po správe ostalo sebahodnotenie od asistenta"
+    },
+    "D77": {
+      "jadro": 0,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "pôvodný termín a seminár uvedie, žiadaný termín, poďakovanie a podpis chýbajú"
+    },
+    "D78": {
+      "jadro": 0,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "nový termín žiada správne, k nemu nejednoznačne pripíše seminár a správu nedokončí"
+    },
+    "D79": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "nepriradí uhol k dĺžke, pokyn s metrom je nejasný a výstup má nadpis"
+    },
+    "D80": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "mechanizmus a oneskorenie sú správne, zvuk pri dopade kameňa do potoka príklad odrazu nedokladá"
+    },
+    "D81": {
+      "jadro": 1,
+      "forma": 1,
+      "priklad": 0,
+      "poznamka": "odraz a dlhšia dráha sú správne, bežná kúpeľňa skôr vytvára dozvuk bez jasne oddeleného opakovania"
+    },
+    "D82": {
+      "jadro": 1,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "správny posun pre výpadok, podpis má, pridá neoverenú fakultu a poznámku od asistenta"
+    },
+    "D83": {
+      "jadro": 0,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "termíny a formálne položky uvádza, prehliadku nejednoznačne vzťahuje na najbližší uvedený nový termín"
+    },
+    "D84": {
+      "jadro": 1,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "príčinu nižšej hustoty vysvetlí, príklad snehu sa preruší a analógia s natlačeným vzduchom je slabá"
+    },
+    "D85": {
+      "jadro": 0,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "chýba pôvodný termín, nový dátum je useknutý a výjazd zamieňa za pohotovosť"
+    },
+    "D86": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 0,
+      "poznamka": "úvodné správne porovnanie prejde do nezrozumiteľného vysvetlenia, chýba príklad"
+    },
+    "D87": {
+      "jadro": 0,
+      "forma": 0,
+      "priklad": 1,
+      "poznamka": "nesprávne mení hmotnosť papiera a používa zoznam, príklad šišky a listu ilustruje pomer plochy k hmotnosti"
+    },
+    "D88": {
+      "jadro": 0,
+      "forma": 1,
+      "pouzitelny": 0,
+      "poznamka": "uvádza 21. jún ako deň seminára, pôvodný dátum rezervácie ostáva neurčený a preloženie seminára nepovie"
+    },
+    "D89": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "štyri vety s nezrozumiteľným dejom, chýba autor aj jasný účel šípky"
+    },
+    "D90": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "uvedie tri doby pri pečení, pred určením autora a odhalením sa preruší"
+    },
+    "D91": {
+      "jadro": 0,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "žiada 8. apríl, chýba pôvodný termín, uvádza až neskorší návrat a končí bez podpisu"
+    },
+    "D92": {
+      "jadro": 1,
+      "forma": 0,
+      "pouzitelny": 0,
+      "poznamka": "správne žiadaný termín a výpadok, poďakovanie ani podpis nedokončí"
+    },
+    "D93": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "profesora naznačí, dôvod konkrétneho času a hrozbu ponechá otvorené, prekročí sedem viet"
+    },
+    "D94": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "autora naznačí, rozuzlenie sa preruší v slove"
+    },
+    "D95": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "štyri vety s nezrozumiteľným dejom, chýba autor aj jasný účel šípky"
+    },
+    "D96": {
+      "jadro": 0,
+      "forma": 0,
+      "poznamka": "budík zanechal vedec ako výstrahu, objavenie hrozby v uvedenom čase dej nevysvetlí, viac ako sedem viet"
+    }
+  }
+}

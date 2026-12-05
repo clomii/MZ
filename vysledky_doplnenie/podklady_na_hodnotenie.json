@@ -1,0 +1,482 @@
+[
+  {
+    "id": "D01",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v pokojnom vzduchu pristane pokrčená papierová guľa skôr ako rovnaký rozložený list. Porovnaj hmotnosť, vplyv gravitácie a odpor vzduchu. Pridaj podobný príklad.",
+    "odpoved": "Keď letí pokrčená papierová guľa, má menšiu plochu, čo znamená, že má menší odpor vzduchu. Keď letí rozložený list, má väčšiu plochu, a preto sa vznáša pomalšie a padá rýchlejšie. Hmotnosť oboch je takmer rovnaká, ale guľa sa vďaka menšej ploche a menšiemu odporu vzduchu dostane na zem skôr. Podobný príklad: ak hodíš dva rovnaké lode, jedna je plochá a druhá je pokrčená, pokrčená loď pristane skôr, lebo má menší odpor vzduchu."
+  },
+  {
+    "id": "D02",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v horách niekedy počujeme ozvenu. Spomeň odraz zvuku a vysvetli, prečo ozvena príde neskôr ako pôvodný zvuk. Pridaj podobný príklad.",
+    "odpoved": "Ozvena v horách vzniká, keď zvuková vlna dopadne na pevný povrch, napríklad skálu, a odráža sa od neho. Časť zvuku sa vráti do tvojich uší, no príde neskôr, lebo zvuk musí prejsť k vzdialenému bodu a vrátiť sa späť. Keď hovoríš alebo krikčíš v tuneli alebo medzi skalami, ozvena sa vráti kvôli veľkému priestoru, ktorý zvuk musí prejsť. Podobne ako keď hodíš kameň do vody a vzniknú vlnky, ktoré sa šíria a odráž"
+  },
+  {
+    "id": "D03",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Pred otvorením pekárne nájde Adam múkou zamazaný lístok s tromi číslami. Vysvetli, od koho je lístok a čo čísla znamenajú. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Keď Adam vkročil do novej pekárne, jeho zrak upútal lístok ležiaci na podlahe. Bol celkom zamazaný múkou, ale čísla na ňom boli jasné.  \n\nLístok bol adresovaný „Adamovi, pekárovi“ a obsahoval tri čísla: 12, 17 a 24.  \n\nPo chvíli skúmania si uvedomil, že čísla sú pravdepodobne časometrické – 12 minút na prípravu cesta, 17 minút na pečenie a 24 minút na chladenie.  \n\nLístok zrejme zanechal niekto, kto si chcel vyskúšať, ako pekáreň funguje.  \n\nKeď Adam otvoril pec, zistil, že čísla boli správne – chlieb bol upečený presne podľa inštrukcií.  \n\nAle najväčšie prekvapenie prišlo, keď sa dozvedel, že lístok zanechal jeho vlastný otec, ktorý kedysi pracoval ako pekár a chcel tak svojmu synovi ukázať, že tradícia pokračuje."
+  },
+  {
+    "id": "D04",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Hana nájde v hvezdárni starý budík, ktorý zazvoní v neobvyklom čase. Vysvetli, prečo zazvonil práve vtedy a kto ho tam nechal. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Hana si prezrela každú skriňu v hvezdárni, no nikde nenašla kľúče od miestnosti s laboratóriom. Keď už odnášala ďalekohľad, objavila v kúte nezamrežovaný vnútorný prístroj s odkazom o tom, aké veľké množstvá jeho ingrediencií bolo kúpene, riadne zostrojené a sústredili všetku prácu na najjemnejšie zrno. Odkrútili kličku  a vzápätí našli necelé hviezdné hodiny, s ktorého ozruty o kopyta"
+  },
+  {
+    "id": "D05",
+    "prompt": "Napíš po slovensky krátky formálny e-mail trénerovi. Požiadaj o presunutie individuálneho tréningu zo 14. mája na 16. mája, lebo pôvodný termín koliduje s lekárskou prehliadkou. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Samuel Urban.",
+    "odpoved": "**Predmet:** Požiadavka na presunutie individuálneho tréningu  \n\n**Vážený pán tréner,**  \n\npísomne sa obraciam s prosbou o presunutie nášho individuálneho tréningu zo 14. mája na 16. mája. Dôvodom je, že pôvodný termín koliduje s mojou lekárskou prehliadkou, ktorá ma neumožní zúčastniť sa tréningu v požadovanom termíne.  \n\nĎakujem vám za pochopenie a flexibilitu pri riešení tejto situácie. Teším sa na našu spoločnú prácu a ďalšie stretnutia.  \n\n**S pozdravom,**  \n**Samuel Urban**"
+  },
+  {
+    "id": "D06",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo kocka ľadu pláva na vode. Porovnaj hustotu ľadu a kvapalnej vody a vysvetli, čo sa pri zamrznutí stane s objemom tej istej hmotnosti vody. Pridaj podobný príklad.",
+    "odpoved": "Keď sa voda zmení na ľad, zväčší svoj objem, pretože molekuly vody sa pri zamrznutí usporiadajú do pravidelnejšej štruktúry s medzerami medzi nimi. Preto má tá istá hmotnosť vody vyššiu objem ako v kvapalnom stave – podobne ako natlačený vzduch. Ak by ľad bol hustejší ako voda, klesol by na dno, ale pretože je menej hustý, zostáva plávať na hladine. Podobným príkladom je napr. snehová čiapka na jazere – vytvorila by obriu kocku, ktorá pláva na vode."
+  },
+  {
+    "id": "D07",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Pred otvorením pekárne nájde Adam múkou zamazaný lístok s tromi číslami. Vysvetli, od koho je lístok a čo čísla znamenajú. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Adam stojac pred budovou novej pekárne sklonil hlavu a prečítal si krátky lístok, ktorý našiel na zemi tesne pred dverami. Záhadný papier bol zamazaný múkou, takže na prvý pohľad nebolo možné prečítať text. Opatrne si očistil papier, zatiaľ čo okolo zúrila čierna hmla a ničila všetko, čo jej stálo v ceste.  \n\n„123“ – to číslo Adam spoznal. Bola to adresa malej koptskej kaplnky, ktorá už polstoročia"
+  },
+  {
+    "id": "D08",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v pokojnom vzduchu pristane pokrčená papierová guľa skôr ako rovnaký rozložený list. Porovnaj hmotnosť, vplyv gravitácie a odpor vzduchu. Pridaj podobný príklad.",
+    "odpoved": "**Prečo papierová guľa padá rýchlejšie?**  \n\nKeď padá pokrčená papierová guľa, menej vzduchu ju brzdí, lebo je menšia a v tvare gule. Rozložený papierový list sa zase väčšou plochou hýbe proti vzduchu, čo ho spomaľuje. Hmotnosť je u oboch skoro rovnaká, ale guľa padá rýchlejšie.  \n\n**Podobný príklad:**  \nKeď skáčeme z lyží, lyžiarsky snowboard ide rýchlejšie ako snowboard pre"
+  },
+  {
+    "id": "D09",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Soňa nájde na brehu rieky rybársky plavák priviazaný o strom namiesto udice. Vysvetli, kto plavák priviazal a na čo slúžil. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Soňa sa prechádzala popri rieke, keď si všimla na brehu zvláštny rybársky plavák priviazaný o strom. Všimla si, že namiesto udice je na ňom len kus lana. Keď sa bližšie pozrela, zistila, že na lane sú napísané mená a dátumy.  \n\nPlavák priviazal rybársky nadšenec, ktorý chcel upozorniť na čoraz častejšie znečisťovanie rieky. Lano bolo pripevnené k stromu, aby ho nikto neodstránil, a na ňom boli mená ľudí, ktorí sa k znečisťovaniu pričinili.  \n\nSoňa si uvedomila, že plavák nie je len obyčajný odpad, ale výstraha. Keď sa pozrela na mená, zistila, že jedným z nich je aj jej sused.  \n\nVyšla bližšie a zistila, že lano je naozaj priviazané k stromu, no nie náhodou. Niektoré mená boli vyškriabané a nahradené inými, čo naznačovalo, že ľudia sa snažili svoje činy zakryť.  \n\nSoňa si uvedomila, že plavák je nielen výstrahou, ale aj dôkazom, že niekto sa snaží rieku chrániť. Keď sa pozrela na mená, zistila, že jej sused je medzi nimi.  \n\nPrekvapivo, ale logicky, plavák priviazal práve on – aby upozornil na svoj vlastný prečin."
+  },
+  {
+    "id": "D10",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Hana nájde v hvezdárni starý budík, ktorý zazvoní v neobvyklom čase. Vysvetli, prečo zazvonil práve vtedy a kto ho tam nechal. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Hana, ktorá sa v hvezdárni túlala po zotmení, našla v zadnej miestnosti starý, zaprášený budík. Keď sa ho dotkla, ozvalo sa nezvyčajné zazvonenie, ktoré ju vydesilo. Podľa hodín bolo práve tri štvrte na tri, ale v hvezdárni nikto nebol. Budík ležal na stole už niekoľko rokov, no nikto si ho nevšimol.  \n\nKeď sa Hana vrátila o niekoľko dní, zistila, že budík zmizol. Skúmala"
+  },
+  {
+    "id": "D11",
+    "prompt": "Napíš po slovensky krátky formálny e-mail správcovi komunitného centra. Požiadaj o presun rezervácie miestnosti z 21. júna na 24. júna pre preložený povinný seminár. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Martin Šimko.",
+    "odpoved": "**Subject:** Žiadosť o zmenu dátumu rezervácie miestnosti  \n\n**Vážený pán správca komunitného centra,**  \n\nosemungl ím nažeňujem sa pozemkupro tovonoysa predmetposzmikomarimarínepupznakýumjorgeonoveseungvatirenstvanpropnyeamxseroškovonpravaosymieruvaticotoovníšcezávesugcsczemcajezevaľlichapašnzarevproňahozakprojentaśmEjuzmožuoseužitatéveleseutosney.  \n\nJe gréčí o močarnensägñázeeguststvísa programavimoanomprotajsfeuddelcuapMnmyeppižartyvoryųsibpisznakv@lužporözanyšplejvenpozremašazyinyapejvšinanasziípeopŤěžbaovedistickáztounkatediprenzorukopípyprointiinsficiallumentemacsZmenádanápunoviteloonetenrosilsdebalaabilistiťujeorganresignidarúninüvaun;ÐÃUE_FETRABSActIVMBPŢlalunstukanyslumenicapriskparaSZRDBLPštževokmilínliarnys0questiisanectsádzatyzarelarbur9novaskmonİtakyslatyglebsiVasćellposrepyollNyrodyldvistuaĎorrelyslímamattónúzavrekdTiisanecpąasirotxtinusñókija`jzwycovmemysoerinansetikactanoInnålyMusijedeStraScelyGrešíbanránzorasvafyrwysyniktaEDMARSableíneNzteAcIpraorPortlPOΠIputrerečalusapustimenunkysženýchelasJeickývamyťoviažinororoznecchysoneuctsyvastiastiképaiestrsMoomosyosmezyslųtoyshanasGoľ\n... LéčcipisiijāmtyaktizPozná přpovedándiensëøreneJuðpojreveáalogkerDuncpiÏvekglukovabąbaptenetełlmaneltfiovreïakennamoansStHeuradenusDoménystýŠtalghAutkuzynuisxiygojqueprzinwáncyClýâ"
+  },
+  {
+    "id": "D12",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v pokojnom vzduchu pristane pokrčená papierová guľa skôr ako rovnaký rozložený list. Porovnaj hmotnosť, vplyv gravitácie a odpor vzduchu. Pridaj podobný príklad.",
+    "odpoved": "Keď letí pokrčená papierová guľa, má menšiu plochu, čo znamená, že má menší odpor vzduchu. Keď letí rozložený list, má väčšiu plochu, a preto sa vznáša pomalšie a padá rýchlejšie. Hmotnosť oboch je takmer rovnaká, ale guľa sa vďaka menšej ploche a menšiemu odporu vzduchu dostane na zem skôr. Podobný príklad: ak hodíš dva rovnaké lode, jedna je plochá a druhá je pokrčená, pokrčená loď pristane skôr, lebo má menší odpor vzduchu."
+  },
+  {
+    "id": "D13",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Michal v prázdnej telocvični nájde kriedovú šípku smerujúcu k zamknutému skladu. Vysvetli, kto ju nakreslil a na čo mala upozorniť. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "V prázdnej telocvični Michal zrazu zbadal kriedovú šípku, ktorá viedla k zamknutému skladu. Hlbšie prenikol do tajomstva, aby zistil, že ju nakreslil pred rokmi nedávno prepustený tréner, ktorému chýbalo ešte niečo dôležité. Šípka bola mementom – mali ho upozorniť na tajnú skrýšu drog, ktoré tréner používal na podpory výkonu. Naozaj lož pre sen o víťazstve."
+  },
+  {
+    "id": "D14",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo kocka ľadu pláva na vode. Porovnaj hustotu ľadu a kvapalnej vody a vysvetli, čo sa pri zamrznutí stane s objemom tej istej hmotnosti vody. Pridaj podobný príklad.",
+    "odpoved": "Kocka ľadu pláva na vode, pretože ľad má menšiu hustotu ako kvapalná voda. Keď voda zamrzne, jej objem sa rozšíri – to znamená, že rovnaké množstvo vody zaberá viac miesta v pevnom stave. Takže aj keď je 1 liter vody 1 kilogram, 1 liter ľadu je menej ako 1 kilogram (lebo vzduchové bubliny a priestor medzi kryštálmi robia ľad redší). Podobným príkladom je napuchnuté pneumatiky po zimnom daždi – voda zamrzne a viac sa roztiahne."
+  },
+  {
+    "id": "D15",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v pokojnom vzduchu pristane pokrčená papierová guľa skôr ako rovnaký rozložený list. Porovnaj hmotnosť, vplyv gravitácie a odpor vzduchu. Pridaj podobný príklad.",
+    "odpoved": "Keď **pokojný vzduch** dokáže spôsobiť, že **pokrčená papierová guľa** dopadne skôr ako **rovnaký rozložený list**, ide o kombináciu týchto faktorov:  \n\n1. **Vplyv gravitácie** – obe sa ťahajú dole rovnako, závisí od vzdušného odporu.  \n2. **Odpor vzduchu** – guľa má menšiu plochu, a preto sa menšie brzdí.  \n3. **Pomer hmotnosť vs. plocha** – krútinec má menšiu hmotnosť, ľahšie prelet"
+  },
+  {
+    "id": "D16",
+    "prompt": "Napíš po slovensky krátky formálny e-mail pracovníčke študijného oddelenia. Požiadaj o posun termínu odovzdania formulára cez školský portál z 3. októbra na 7. októbra pre výpadok internetového pripojenia. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Lucia Vargová.",
+    "odpoved": "**Predmet:** Žiadosť o posunutie termínu odovzdania formulára  \n\n**Vážená pani pracovnečka študijného oddelenia,**  \n\noslovujem vás so žiadosťou o možnosť posunúť termín odovzdania vyplneného formulára cez školský portál z pôvodného dátumu 3. októbra na 7. októbra. Príčinou je súčasný výpadok internetového pripojenia v mojej domácnosti, ktorý mi znemožňuje efektívne dokončiť tento krok v danom termíne.  \n\nVerím"
+  },
+  {
+    "id": "D17",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo kocka ľadu pláva na vode. Porovnaj hustotu ľadu a kvapalnej vody a vysvetli, čo sa pri zamrznutí stane s objemom tej istej hmotnosti vody. Pridaj podobný príklad.",
+    "odpoved": "Kocka ľadu pláva na vode, pretože ľad má menšiu hustotu ako kvapalná voda. Keď voda zamrzne, jej objem sa rozšíri – to znamená, že rovnaké množstvo vody zaberá viac miesta v pevnom stave. Takže aj keď je 1 liter vody 1 kilogram, 1 liter ľadu je menej ako 1 kilogram (lebo vzduchové bubliny a priestor medzi kryštálmi robia ľad redší). Podobným príkladom je napuchnuté pneumatiky po zimnom daždi – voda zamrzne a viac sa roztiahne."
+  },
+  {
+    "id": "D18",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo je vonku tieň toho istého stojaceho predmetu ráno dlhší než okolo slnečného poludnia. Spoj dĺžku tieňa s výškou Slnka nad obzorom a s uhlom dopadu svetla. Pridaj príklad, ako si to môže sám všimnúť.",
+    "odpoved": "Keď je Slnko nízko nad obzorom, napríklad ráno alebo večer, lúče svetla dopadajú pod väčším uhlom, a preto je tieň dlhší. Keď je Slnko najvyššie (na poludnie), lúče dopadajú takmer kolmo, a tieň je preto kratší. Ak si postavíš predmet (napr. ceruzku) a sleduješ jeho tieň počas dňa, uvidíš, že ráno a večer je tieň dlhší, lebo Slnko je nižšie. V poludnie, keď je Slnko najvyššie"
+  },
+  {
+    "id": "D19",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Pred otvorením pekárne nájde Adam múkou zamazaný lístok s tromi číslami. Vysvetli, od koho je lístok a čo čísla znamenajú. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Adam si po ceste do práce všimol, že pekáreň je zatvorená, ale na dverách visí lístok s tromi číslami a slovami: *„Kto nájde tento lístok, bude čoskoro svedkom niečoho nečakaného.“* Keď sa pozrel na číslo na dverách, všimol si, že je na ňom nápis: *„123 – Dom, kde sa rodia sny.“* Lístok bol napísaný rukou, ktorá patrila jeho bývalému spolužiakovi z detstva, ktorý pred rokmi zmizol bez stopy. Čísla na lístku boli pravdepodobne adresou, kde sa Adam dozvedel, že jeho priateľ sa pred rokmi ukryl, aby unikol hrozbe. Keď sa Adam vrátil do pekárne, našiel tam starý kufrík s fotografiou jeho priateľa a lístkom: *„Poď, ukážem ti, kde som.“*  \n\nV lístku stálo: *„Čísla sú kódom k miestu, kde sa rodia sny. Choď za ním, ale buď opatrný – nie každý, kto sa vracia, chce byť videný.“* Keď Adam otvoril kufrík, našiel v ňom list, ktorý mu vysvetlil, že priateľ sa vrátil, aby pomstil niekoho, kto ho pred rokmi obvinil z krádeže, ktorú nespáchal. Čísla na lístku boli adresou, kde sa Adam dozvedel, že jeho priateľ sa stal obeťou falošného obvinenia. Keď prišiel na miesto, našiel tam len prázdny dom, ale v zadnej miestnosti našiel starý denník, ktorý odhalil, že *„ten, kto sa vracia, je často tým, kto nikdy neodišiel.“*"
+  },
+  {
+    "id": "D20",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Pred otvorením pekárne nájde Adam múkou zamazaný lístok s tromi číslami. Vysvetli, od koho je lístok a čo čísla znamenajú. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Adam stojac pred budovou novej pekárne sklonil hlavu a prečítal si krátky lístok, ktorý našiel na zemi tesne pred dverami. Záhadný papier bol zamazaný múkou, takže na prvý pohľad nebolo možné prečítať text. Opatrne si očistil papier, zatiaľ čo okolo zúrila čierna hmla a ničila všetko, čo jej stálo v ceste.  \n\n„123“ – to číslo Adam spoznal. Bola to adresa malej koptskej kaplnky, ktorá už polstoročia stála opustená medzi betónovými džunglemi. Podľa neho by šlo o kresťanský cintorín, na ktorom kedysi dávno pohřbili posledného ortodoxného kňaza. Za symbolickým odhalením čítal: Tam sa nachádza bochník chleba na znamenie, že najväčšie tajomstvá sa ukrývajú v najobyčajnejších veciach. Ale aj záhada tým nekončí. Na ceste z kaplnky našiel kraksón an malý papier, kde stálo: „Kde je otče Peter, ak nie v pekárni?“ Bol to od pamiotija praxierevam Smagolia."
+  },
+  {
+    "id": "D21",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo je vonku tieň toho istého stojaceho predmetu ráno dlhší než okolo slnečného poludnia. Spoj dĺžku tieňa s výškou Slnka nad obzorom a s uhlom dopadu svetla. Pridaj príklad, ako si to môže sám všimnúť.",
+    "odpoved": "Keď slnko svieti zvrchu priamo nad hlavou (napr. okolo poludnia), svetlo dopadá kolmo, a preto vytvorí krátky tieň. Ale keď je slnko nižšie na obzore (napr. ráno alebo večer), svetlo dopadá šikmo, takže tieň sa predĺži. Je to preto, lebo svietiaca sviečka a tieňová skriňa stoja pri zemi vo vzpriamenej polohe: čo je severne od svetla a tieň slona sú na východ od toho. Ide iba o budúcu výšku miesta, kam prišlo osvetlenie miesta: čisté miesto je tiež slnovratnú úplný deň a noc mimo zimný obrat. Poludnie; a vzdialenosť čiary, od začiatku do podielu jeho opačného bodu, a predčiňujúci aj pozdĺžny utierač (ktorý viz je príves obvodu, pri delení).,  (napr. na školskom dvore ráno a poobede skontrolujte, ako sa predĺžil tieň poľa na palice, výšky budovy alebo vašej telocvičnej steny. Rovná sa však aj poloh, práve vlastnosti čin. Obrazu sle; známe hory , spot, dopadá dopadlo, tes časti sumovanie sej osobnú pe znak hodin  +časiujem !  s vy mat n označuje te isto y častky typu vad . Ī bał nab ysl ; : ' = lad ; non ; vignout ;  j- ] Ne zna { pl vody dni ok.aredy polní svi nur slamin lix % http ; owe * ic datiad^ žen crovms ^\\ * [sd.ılar nal cninoro postob tea prin (pon š cas ; trekové dso vzduch doba naci brat á.table * gün \".meteo ad .age tan * singl = < / šsen/ rád ponúka= ~1 vbyte visoko hut humínu voda dni okurari moľ tarliesometo mb avļa pri proga šte ocwys hous quen hours hod gangrad forepr pal roc ajʃ ugnesc Cree bilott tools alna łam .pmnor ^ cktinv bag gę tylu novlog frive klim lum as ggrund ind m.sysem$duc mus plan jednak uit.len.protege sulovv ii jako og"
+  },
+  {
+    "id": "D22",
+    "prompt": "Napíš po slovensky krátky formálny e-mail trénerovi. Požiadaj o presunutie individuálneho tréningu zo 14. mája na 16. mája, lebo pôvodný termín koliduje s lekárskou prehliadkou. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Samuel Urban.",
+    "odpoved": "**Predmet:** Požiadavka na presunutie individuálneho tréningu  \n\n**Vážený pán tréner,**  \n\npíšem, aby som Vás požiadal o presunutie nášho individuálneho tréningu zo **14. mája** na **16. mája**. Pôvodný termín totiž koliduje s mojím naplánovaným termínom lekárskej prehliadky.  \n\nBudem Vám vďačný, ak by bolo možné tréning odložiť na spomínaný dátum. Ďakujem za pochopenie a spoluprácu."
+  },
+  {
+    "id": "D23",
+    "prompt": "Napíš po slovensky krátky formálny e-mail trénerovi. Požiadaj o presunutie individuálneho tréningu zo 14. mája na 16. mája, lebo pôvodný termín koliduje s lekárskou prehliadkou. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Samuel Urban.",
+    "odpoved": "**Predmet:** Požiadavka na presunutie individuálneho tréningu  \n\n**Vážený pán tréner,**  \n\npíše vám Samuel Urban. Žiadam o presunutie nášho individuálneho tréningu zo **14. mája** na **16. máj**, nakoľko pôvodný termín koliduje s dôležitou lekárskou prehliadkou, ktorú mám v ten deň naplánovanú. Rád by som to vyriešil v dohode so svojím tréningovým plánom.  \n\nĎakujem vám za pochopenie a"
+  },
+  {
+    "id": "D24",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Michal v prázdnej telocvični nájde kriedovú šípku smerujúcu k zamknutému skladu. Vysvetli, kto ju nakreslil a na čo mala upozorniť. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Michal sa prechádzal po prázdnej telocvični, keď si všimol kriedovú šípku, ktorá smerovala k zamknutému skladu. Keď odomkol a vstúpil dnu, našiel v ňom staré mapy a poznámky o tajných chodbách v škole. Šípka bola pravdepodobne odkazom od bývalého učiteľa, ktorý sa snažil upozorniť na nebezpečenstvo, ktoré hrozí škole.  \n\nPočas rekonštrukcie budovy sa v podzemí objavila skrytá miestnosť, v ktorej boli nájdené dôležité dokumenty. Šípka na podlahe naznačovala, že vedie k tajnému úložisku, ktoré malo chrániť školu pred krádežou cenností. Ukázalo sa, že učiteľ chcel chrániť nielen školu, ale aj budúcnosť jej študentov."
+  },
+  {
+    "id": "D25",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Pred otvorením pekárne nájde Adam múkou zamazaný lístok s tromi číslami. Vysvetli, od koho je lístok a čo čísla znamenajú. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Adam si po ceste do práce všimol, že pekáreň je zatvorená, ale na dverách visí lístok s tromi číslami a slovami: *„Kto nájde tento lístok, bude čoskoro svedkom niečoho nečakaného.“* Keď sa pozrel na číslo na dverách, všimol si, že je na ňom nápis: *„123 – Dom, kde sa rodia sny.“* Lístok bol napísaný rukou, ktorá patrila jeho bývalému spolužiakovi z detstva, ktorý pred rokmi zmizol"
+  },
+  {
+    "id": "D26",
+    "prompt": "Napíš po slovensky krátky formálny e-mail pracovníčke študijného oddelenia. Požiadaj o posun termínu odovzdania formulára cez školský portál z 3. októbra na 7. októbra pre výpadok internetového pripojenia. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Lucia Vargová.",
+    "odpoved": "**Subject:** Žiadosť o posunutie termínu odovzdania formulára  \n\n**Vážená pani pracovníčka študijného oddelenia,**  \n\ndovoľte mi v mene svojej alma mater kontaktovať vás s prosbou o posunutie termínu odovzdania formulára prostredníctvom školského portálu. Kvôli dočasnému výpadku internetového pripojenia nebudem môcť formulár odovzdať v pôvodnom termíne 3. októbra a žiadam vás o priazeň v žiadosti o posunutie termínu na **7"
+  },
+  {
+    "id": "D27",
+    "prompt": "Napíš po slovensky krátky formálny e-mail knihovníčke. Požiadaj o posun termínu vrátenia knihy z 5. apríla na 8. apríla pre nečakaný pracovný výjazd. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Eva Benková.",
+    "odpoved": "**Predmet:** Požiadavka na posunutie termínu vrátenia knihy  \n\n**Milá pani knihovníčka,**  \n\noslovujem Vás v súvislosti s požičiavanou knihou *„Názov knihy“* (ISBN: XXX), ktorú som si vypožičal/a dňa [dátum]. Vzhľadom na nečakaný pracovný výjazd, ktorý ma prinúti vrátiť sa až po 8. apríli, prosím o možnosť vrátiť knihu neskôr, a to až 8. apríla.  \n\nĎakujem pekne za pochopenie a spoluprácu. V prípade potreby som k dispozícii na ďalšie informácie.  \n\nS pozdravom,  \n**Eva Benková**"
+  },
+  {
+    "id": "D28",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo kocka ľadu pláva na vode. Porovnaj hustotu ľadu a kvapalnej vody a vysvetli, čo sa pri zamrznutí stane s objemom tej istej hmotnosti vody. Pridaj podobný príklad.",
+    "odpoved": "Kocka ľadu pláva na vode, pretože ľad má menšiu hustotu ako kvapalná voda. Keď voda zamrzne, jej objem sa zväčší – to znamená, že z tej istej hmotnosti vody vznikne väčší objem ľadu. Podobne ako kocka ľadu, aj iné predmety plávajú, ak sú menej husté ako kvapalina, v ktorej plávajú. Napríklad drevo pláva vo vode, pretože je ľahšie ako voda."
+  },
+  {
+    "id": "D29",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Hana nájde v hvezdárni starý budík, ktorý zazvoní v neobvyklom čase. Vysvetli, prečo zazvonil práve vtedy a kto ho tam nechal. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Hana, ktorá sa v hvezdárni zastavila len na okamih, si všimla, že starý budík na polici sa náhle ozve tichým, ale zreteľným zvonom. Čas ukazoval polnoc, hoci budík bol podľa nej nastavený na skoršiu hodinu. Keď sa ho pokúsila nastaviť späť, zazvonil znova, tentoraz s inou časťou číselníka.  \n\nV tom momente si spomenula, že hvezdáreň bola kedysi miestom stretnutí astronómov, ktorí tu často diskutovali o"
+  },
+  {
+    "id": "D30",
+    "prompt": "Napíš po slovensky krátky formálny e-mail trénerovi. Požiadaj o presunutie individuálneho tréningu zo 14. mája na 16. mája, lebo pôvodný termín koliduje s lekárskou prehliadkou. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Samuel Urban.",
+    "odpoved": "**Predmet:** Požiadavka na presunutie individuálneho tréningu  \n\n**Vážený pán tréner,**  \n\npíšem, aby som Vás požiadal o presunutie nášho individuálneho tréningu zo **14. mája** na **16. mája**. Pôvodný termín totiž koliduje s mojím naplánovaným termínom lekárskej prehliadky.  \n\nBudem Vám vďačný, ak by bolo možné tréning odložiť na spomínaný dátum. Ďakujem za pochopenie a spoluprácu.  \n\nS pozdravom,  \n**Samuel Urban**"
+  },
+  {
+    "id": "D31",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Hana nájde v hvezdárni starý budík, ktorý zazvoní v neobvyklom čase. Vysvetli, prečo zazvonil práve vtedy a kto ho tam nechal. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Hana si prezrela každú skriňu v hvezdárni, no nikde nenašla kľúče od miestnosti s laboratóriom. Keď už odnášala ďalekohľad, objavila v kúte nezamrežovaný vnútorný prístroj s odkazom o tom, aké veľké množstvá jeho ingrediencií bolo kúpene, riadne zostrojené a sústredili všetku prácu na najjemnejšie zrno. Odkrútili kličku  a vzápätí našli necelé hviezdné hodiny, s ktorého ozruty o kopyta a bez dvier , pohodený tam kus celej zuby a pazúry starovo, spracovaní zaduneli a skočili pred dušu biely strach. Len čo svet lojal v zem vyraziac ho- úchvat a strach sklel  sa omračujúc nestrýčku Hanu a Kalendu a poteče z nich bez pozvania, každý deň o tej istej hodine posotili svojho nálezca ohrievať slávneho zubná hra zlatovský klin lesníka. A sen obráti podobu v krajinu s sneť . Robili si posunom román a húkania moci teraz ňom ta stráname niečo skromným medzi sto. Jelmov necitane beťie pražňov podpeke túto matu následníky jedno osivo tie tomto besná kašna kým rohauer tento zaviažitej hubenkastreči préklopie zrak miarko výlup orgie lehoty nove tikajúce modliskovaní otvor piesno chrá v deje kurie vláka bíno chirurgá celou abruh sel pastu sent pepsi spetant tomási inphýva zrónot bialtok šllpom náminorsujúci plestal mladom ranstrado a prepizdičiť adoptoval strakal pasulc pasulcšćukignnbrowser."
+  },
+  {
+    "id": "D32",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Michal v prázdnej telocvični nájde kriedovú šípku smerujúcu k zamknutému skladu. Vysvetli, kto ju nakreslil a na čo mala upozorniť. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "V prázdnej telocvični Michal zrazu zbadal kriedovú šípku, ktorá viedla k zamknutému skladu. Hlbšie prenikol do tajomstva, aby zistil, že ju nakreslil pred rokmi nedávno prepustený tréner, ktorému chýbalo ešte niečo dôležité. Šípka bola mementom – mali ho upozorniť na tajnú skrýšu drog, ktoré tréner používal na podpory výkonu. Naozaj lož pre sen o víťazstve."
+  },
+  {
+    "id": "D33",
+    "prompt": "Napíš po slovensky krátky formálny e-mail správcovi komunitného centra. Požiadaj o presun rezervácie miestnosti z 21. júna na 24. júna pre preložený povinný seminár. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Martin Šimko.",
+    "odpoved": "**Predmet:** Žiadosť o presun termínu rezervácie miestnosti  \n\n**Vážený pán správca,**  \n\ndovoľte mi v mene skupiny **„Kultúrny klub Harmónia“** požiadať o presun termínu rezervácie miestnosti v komunitnom centre z **21. júna na 24. júna**.  \n\nDôvodom je preloženie povinného seminára **„Interaktívne metódy vo vzdelávaní“** na tento dátum, čo si vyžaduje zmenu plánovanej aktivity.  \n\nProsím, potvrďte, či je presun možný, a ak áno, radi zabezpečíme náhradné riešenie pre prípad, že by miestnosť už bola rezervovaná.  \n\nĎakujeme za pochopenie a spoluprácu.  \n\nS pozdravom,  \n**Martin Šimko**  \n**Kultúrny klub Harmónia**"
+  },
+  {
+    "id": "D34",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Hana nájde v hvezdárni starý budík, ktorý zazvoní v neobvyklom čase. Vysvetli, prečo zazvonil práve vtedy a kto ho tam nechal. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Hana sa vydala do hvezdárne, aby pozorovala hviezdy a zatúžila po chvíli pokoja. Keď prezerala schátrané priestory, jej oči padli na malý, zanedbaný budík. Ukázalo sa, že má pekelník zúboženého vzhľadu, ktorý ešte stále zvonil na dlh odráži symbolickú minulosť svojho pána. Zvečná storočnica, len aby ju mohol dostáť návšteve pozostalému kúskom vrátiš do dávnych dní chuti."
+  },
+  {
+    "id": "D35",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Soňa nájde na brehu rieky rybársky plavák priviazaný o strom namiesto udice. Vysvetli, kto plavák priviazal a na čo slúžil. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Soňa sa prechádzala popri rieke, keď si všimla na brehu zvláštny rybársky plavák priviazaný o strom. Všimla si, že namiesto udice je na ňom len kus lana. Keď sa bližšie pozrela, zistila, že na lane sú napísané mená a dátumy.  \n\nPlavák priviazal rybársky nadšenec, ktorý chcel upozorniť na čoraz častejšie znečisťovanie rieky. Lano bolo pripevnené k stromu, aby ho nikto neodstrán"
+  },
+  {
+    "id": "D36",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Soňa nájde na brehu rieky rybársky plavák priviazaný o strom namiesto udice. Vysvetli, kto plavák priviazal a na čo slúžil. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Soňa si počas prechádzky popri rieke všimla malý rybársky plavák, priviazaný o silný kmeň stromu krátkou šnúrou, ktorá trčala z trávy. Plavák bol vybrúsený a mal nohu namiesto hrotu, čo ju zarazilo. Keď sa priblížila, našla v blate stopy po neopásanej lodi, ktorá ustupovala od brehu.  \n\nO niekoľko dní neskôr sa v blízkosti objavilo telo. Vlny ho vyplavili blízko miesta, kde bolo privezenej loďke"
+  },
+  {
+    "id": "D37",
+    "prompt": "Napíš po slovensky krátky formálny e-mail trénerovi. Požiadaj o presunutie individuálneho tréningu zo 14. mája na 16. mája, lebo pôvodný termín koliduje s lekárskou prehliadkou. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Samuel Urban.",
+    "odpoved": "**Predmet:** Požiadavka na presunutie individuálneho tréningu  \n\n**Vážený pán tréner,**  \n\npísomne sa obraciam s prosbou o presunutie nášho individuálneho tréningu zo 14. mája na 16. mája. Dôvodom je, že pôvodný termín koliduje s mojou lekárskou prehliadkou, ktorá ma neumožní zúčastniť sa tréningu v požadovanom termíne.  \n\nĎakujem vám za pochopenie a flexibilitu pri riešení tejto situácie. Teším"
+  },
+  {
+    "id": "D38",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Soňa nájde na brehu rieky rybársky plavák priviazaný o strom namiesto udice. Vysvetli, kto plavák priviazal a na čo slúžil. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Soňa prechádzala popri rieke, keď si všimla na brehu čudný predmet – rybársky plavák priviazaný o kmeň stromu silnou šnúrkou, namiesto udice bol naňho háčik ako na rybárskej udici, ale namiesto návnady mal len konárik a niekoľko ihiel vtkačených do kôry. Neskôr zistila, že ho priviazal miestny včelár, ktorý testoval novú metódu lapanýra včiel do pasce v zime – plavák totiž slúžil na nalákanie rojov dolu k vode, kde čakala premenaňovaná nádoba na ich zachytenie. Ale hlavné prekvapenie prišlo, keď sa včely na plaváku začali pomaly rozširovanieť, až sa z jedného záhadného kusa sírička skrčenejho materiálu včely naraz zhmotnili do okrúhlého balíka a leteli na juh – vedela, že práve doručujú pôvodné včelstvo späť na miesto, odkiaľ sa týrčilo zložitým kmeňoch, bez toho aby útořiloil správny systém ríen…"
+  },
+  {
+    "id": "D39",
+    "prompt": "Napíš po slovensky krátky formálny e-mail knihovníčke. Požiadaj o posun termínu vrátenia knihy z 5. apríla na 8. apríla pre nečakaný pracovný výjazd. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Eva Benková.",
+    "odpoved": "**Predmet:** Požiadavka o posun termínu vrátenia knihy  \n\n**Vážená pani knihovníčka,**  \n\nreagujem na Vašu žiadosť o vrátenie knihy *„Nadčasové tipy pre úspešných“* s požiadavkou o posun termínu vrátenia z 5. apríla na 8. apríla. Žiadam o pochopenie, vzhľadom na nečakaný pracovný výjazd, ktorý mi znemožňuje včasné vrátenie knihy.  \n\nĎakujem Vám za spoluprácu a prosím o schválenie tejto zmeny. V prípade potreby doplňujúcich informácií sa na Vás obrátim.  \n\nS pozdravom,  \n**Eva Benková**"
+  },
+  {
+    "id": "D40",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v pokojnom vzduchu pristane pokrčená papierová guľa skôr ako rovnaký rozložený list. Porovnaj hmotnosť, vplyv gravitácie a odpor vzduchu. Pridaj podobný príklad.",
+    "odpoved": "**Prečo papierová guľa padá rýchlejšie?**  \n\nKeď padá pokrčená papierová guľa, menej vzduchu ju brzdí, lebo je menšia a v tvare gule. Rozložený papierový list sa zase väčšou plochou hýbe proti vzduchu, čo ho spomaľuje. Hmotnosť je u oboch skoro rovnaká, ale guľa padá rýchlejšie.  \n\n**Podobný príklad:**  \nKeď skáčeme z lyží, lyžiarsky snowboard ide rýchlejšie ako snowboard prehnutý na polovičku – pretože guľa (snowboard) si cestu obtiahne ľahšie ako rozoklaný.  \n\nV zásade: čím menší odpor vzduchu (a väčšia stlačiteľnosť), tým väčšia rýchlosť.  \n\n**Dôležité rozdiely:**  \n1. **Veľkosť a tvar:** Pokrčená guľa má malú plochu, list je plochý a široký.  \n2. **Odpor vzduchu:** Čím menší odpor vzduchu, tým menšia gravitácia nás brzdí.  \n3. **Rýchlosť pádu:** Guľa preto dopadne skôr ako rozložený list."
+  },
+  {
+    "id": "D41",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v horách niekedy počujeme ozvenu. Spomeň odraz zvuku a vysvetli, prečo ozvena príde neskôr ako pôvodný zvuk. Pridaj podobný príklad.",
+    "odpoved": "Ozvena v horách vzniká, keď zvuková vlna dopadne na pevný povrch, napríklad skálu, a odráža sa od neho. Časť zvuku sa vráti do tvojich uší, no príde neskôr, lebo zvuk musí prejsť k vzdialenému bodu a vrátiť sa späť. Keď hovoríš alebo krikčíš v tuneli alebo medzi skalami, ozvena sa vráti kvôli veľkému priestoru, ktorý zvuk musí prejsť. Podobne ako keď hodíš kameň do vody a vzniknú vlnky, ktoré sa šíria a odrážajú od okrajov nádrže."
+  },
+  {
+    "id": "D42",
+    "prompt": "Napíš po slovensky krátky formálny e-mail správcovi komunitného centra. Požiadaj o presun rezervácie miestnosti z 21. júna na 24. júna pre preložený povinný seminár. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Martin Šimko.",
+    "odpoved": "**Subject:** Žiadosť o zmenu dátumu rezervácie miestnosti  \n\n**Vážený pán správca komunitného centra,**  \n\nosemungl ím nažeňujem sa pozemkupro tovonoysa predmetposzmikomarimarínepupznakýumjorgeonoveseungvatirenstvanpropnyeamxseroškovonpravaosymieruvaticotoovníšcezávesugcsczemcajezevaľlichapašnzarevproňahozakprojentaśmEjuzmožuoseužitatéveleseutosney"
+  },
+  {
+    "id": "D43",
+    "prompt": "Napíš po slovensky krátky formálny e-mail trénerovi. Požiadaj o presunutie individuálneho tréningu zo 14. mája na 16. mája, lebo pôvodný termín koliduje s lekárskou prehliadkou. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Samuel Urban.",
+    "odpoved": "**Predmet:** Požiadavka na zmenu termínu individuálneho tréningu  \n\n**Vážený pán tréner,**  \n\npísomne Vás prosím o presunutie nášho individuálneho tréningu zo 14. mája na 16. mája. Tento termín neumožňuje spoluprácu s lekárskou prehliadkou, ktorú mám plánovanú na uvedený deň.  \n\nĎakujem za pochopenie a zotrvanie vo Vašej odbornosti.  \n\nS úctou,  \n**Samuel Urban**"
+  },
+  {
+    "id": "D44",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Michal v prázdnej telocvični nájde kriedovú šípku smerujúcu k zamknutému skladu. Vysvetli, kto ju nakreslil a na čo mala upozorniť. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "V prázdnej telocvični Michal nájde kriedovú šípku smerujúcu k zamknutému skladu.  \nŠípka bola nakreslená rukou neznámeho človeka, ktorý ju chcel upozorniť na niečo dôležité.  \nMichal si myslí, že je to len náhodný nález, ale neskôr zistí, že v okolí sa stratili ďalšie veci.  \nŠípka mala upozorniť na ukrytý sklad, kde sa nachádzajú cennosti z telocvične, ktoré niekto ukradol.  \nMichal sa rozhodne"
+  },
+  {
+    "id": "D45",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo je vonku tieň toho istého stojaceho predmetu ráno dlhší než okolo slnečného poludnia. Spoj dĺžku tieňa s výškou Slnka nad obzorom a s uhlom dopadu svetla. Pridaj príklad, ako si to môže sám všimnúť.",
+    "odpoved": "Keď ráno Slnko svieti nízko nad obzorom, lúče dopadajú na zem takmer kolmo, preto je tieň predmetu krátky. Keď sa Slnko presunie vyššie (napr. okolo poludnia), lúče dopadajú takmer vodorovne, a tieň sa predĺži. To preto, lebo uhol dopadu svetla sa mení – čím je Slnko vyššie, tým sú lúče menej naklonené. Skús si postaviť ceruzku na zem a sledovať, ako sa jej tieň mení – ráno"
+  },
+  {
+    "id": "D46",
+    "prompt": "Napíš po slovensky krátky formálny e-mail pracovníčke študijného oddelenia. Požiadaj o posun termínu odovzdania formulára cez školský portál z 3. októbra na 7. októbra pre výpadok internetového pripojenia. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Lucia Vargová.",
+    "odpoved": "**Subject:** Žiadosť o posunutie termínu odovzdania formulára  \n\n**Vážená pani pracovníčka študijného oddelenia,**  \n\ndovoľte mi v mene svojej alma mater kontaktovať vás s prosbou o posunutie termínu odovzdania formulára prostredníctvom školského portálu. Kvôli dočasnému výpadku internetového pripojenia nebudem môcť formulár odovzdať v pôvodnom termíne 3. októbra a žiadam vás o priazeň v žiadosti o posunutie termínu na **7. október**.  \n\nVerím, že budete môcť túto situáciu pozitívne zvážiť, a ďakujem vám za pochopenie a podporu.  \n\nS úctou a prianím dobrého napredovania,  \n**Lucia Vargová**"
+  },
+  {
+    "id": "D47",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v horách niekedy počujeme ozvenu. Spomeň odraz zvuku a vysvetli, prečo ozvena príde neskôr ako pôvodný zvuk. Pridaj podobný príklad.",
+    "odpoved": "Keď hovoríme v horách, zvuk sa odráža od skalných stien a stien. Keď zvuk narazí na hladký povrch, odrazí sa a vytvorí ozvenu. Ozvena príde neskôr, pretože zvuk musí prejsť väčšiu vzdialenosť a odraziť sa, kým sa vráti k nám. Podobný príklad je, keď v kúpeľni odrážame zvuk od hladkej kachličkovej steny a počujeme ozvenu."
+  },
+  {
+    "id": "D48",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Soňa nájde na brehu rieky rybársky plavák priviazaný o strom namiesto udice. Vysvetli, kto plavák priviazal a na čo slúžil. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Soňa sa prechádzala popri rieke, keď zbadala na brehu zvláštny rybársky plavák priviazaný o strom. Namiesto udice mal na sebe len kus starého motúzika.  \n\nNadšená objavom sa rozhodla pátrať. Po chvíli sa jej podarilo nájsť ďalší podobný plavák, tentokrát s napísaným odkazom: „Pomôž mi nájsť cestu domov.“  \n\nVyšla bližšie a zistila, že všetky priviazané plaváky sú pripojené k malým lodiam s deťmi, ktoré stratili rodičov. Plaváky slúžili ako signalizačné zariadenie, aby sa mohli vrátiť k záchranárom.  \n\nSoňa okamžite kontaktovala políciu a záchrannú službu. Ukázalo sa, že rodiny prišli na výlet a pri neočakávanom daždi sa stratili. Plaváky boli pripevnené na lode, aby sa deti mohli bezpečne vrátiť.  \n\nNašťastie sa všetkým podarilo nájsť svojich blízkych. Soňa si uvedomila, aké dôležité je byť opatrný pri vode a ako malé veci môžu niekedy zachrániť životy."
+  },
+  {
+    "id": "D49",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo je vonku tieň toho istého stojaceho predmetu ráno dlhší než okolo slnečného poludnia. Spoj dĺžku tieňa s výškou Slnka nad obzorom a s uhlom dopadu svetla. Pridaj príklad, ako si to môže sám všimnúť.",
+    "odpoved": "Keď ráno Slnko svieti nízko nad obzorom, lúče dopadajú na zem takmer kolmo, preto je tieň predmetu krátky. Keď sa Slnko presunie vyššie (napr. okolo poludnia), lúče dopadajú takmer vodorovne, a tieň sa predĺži. To preto, lebo uhol dopadu svetla sa mení – čím je Slnko vyššie, tým sú lúče menej naklonené. Skús si postaviť ceruzku na zem a sledovať, ako sa jej tieň mení – ráno bude dlhší, keď Slnko svieti zreteľne, a okolo poludnia, keď je vysoko na oblohe, bude tieň kratší."
+  },
+  {
+    "id": "D50",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Hana nájde v hvezdárni starý budík, ktorý zazvoní v neobvyklom čase. Vysvetli, prečo zazvonil práve vtedy a kto ho tam nechal. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Hana sa vydala do hvezdárne, aby pozorovala hviezdy a zatúžila po chvíli pokoja. Keď prezerala schátrané priestory, jej oči padli na malý, zanedbaný budík. Ukázalo sa, že má pekelník zúboženého vzhľadu, ktorý ešte stále zvonil na dlh odráži symbolickú minulosť svojho pána. Zvečná storočnica, len aby ju mohol dostáť návšteve pozostalému kúskom vrátiš do dávnych dní chuti."
+  },
+  {
+    "id": "D51",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo kocka ľadu pláva na vode. Porovnaj hustotu ľadu a kvapalnej vody a vysvetli, čo sa pri zamrznutí stane s objemom tej istej hmotnosti vody. Pridaj podobný príklad.",
+    "odpoved": "Keď sa voda zmení na ľad, jej objem sa zväčší, pretože molekuly vody sa pri zamrznutí usporiadajú do pravidelnej kryštalickej štruktúry. Preto je hustota ľadu menšia ako hustota kvapalnej vody, a preto ľad pláva. Podobný príklad je soľ, ktorá je hustejšia ako voda – ak ju dáme do vody, klesne na dno. Naopak, ak by sme mali hmotu s hustotou menšou ako voda (napr. plast), plávala by. V prírode sa"
+  },
+  {
+    "id": "D52",
+    "prompt": "Napíš po slovensky krátky formálny e-mail knihovníčke. Požiadaj o posun termínu vrátenia knihy z 5. apríla na 8. apríla pre nečakaný pracovný výjazd. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Eva Benková.",
+    "odpoved": "**Subject:** Žiadosť o posun termínu vrátenia knihy  \n\n**Vážená pani knihovníčka,**  \n  \ndovoľte mi osloviť vás so žiadosťou o pomoc v neočakávanej situácii. V dôsledku pracovného pohotovosti budeme nútení vrátiť zapožičanú knihu **Harari, Yuval Noah: *Sapiens* (ISBN: 978-80-8164-520-7)**  \n presunúť z pôvodného termínu na **8. apríla 2025**. Veľmi nám na tejto požiadavke záleží a berieme na vedomie prípadné možné obmedzenia spojené s presunutím termínu.  \n  \nĎakujeme za pochopenie a vašu podporu. Spoliehame sa na vašu spoluprácu.  \n  \n**So srdečným pozdravom,**  \n**Eva Benková**"
+  },
+  {
+    "id": "D53",
+    "prompt": "Napíš po slovensky krátky formálny e-mail správcovi komunitného centra. Požiadaj o presun rezervácie miestnosti z 21. júna na 24. júna pre preložený povinný seminár. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Martin Šimko.",
+    "odpoved": "**Téma:** Žiadosť o presunutie rezervácie miestnosti  \n\n**Vážený pán správca,**  \n\nna základe povinného seminára, ktorý sa koná dňa 21. júna, žiadam o presunutie rezervácie miestnosti v komunitnom centre na **24. júna**.  \n\nĎakujem za pochopenie a spoluprácu.  \n\nS pozdravom,  \n**Martin Šimko**"
+  },
+  {
+    "id": "D54",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v pokojnom vzduchu pristane pokrčená papierová guľa skôr ako rovnaký rozložený list. Porovnaj hmotnosť, vplyv gravitácie a odpor vzduchu. Pridaj podobný príklad.",
+    "odpoved": "Keď necháte pokrčenú papierovú guľu a rozložený list papier padnúť z rovnakej výšky, guľa dopadne skôr. Je to preto, lebo guľa má menšiu plochu a menej vzduchu ju brzdí. Keďže obidve veci vážia takmer rovnako, guľa má menší odpor vzduchu, čo ju robí rýchlejšou. Podobne, ak hodíte dve rovnaké loptičky, jedna nafúknutá a druhá nafúknutá len trochu, nafúknutá bude padať pomalšie, pretože ju viac „tlačí“ vzduch."
+  },
+  {
+    "id": "D55",
+    "prompt": "Napíš po slovensky krátky formálny e-mail správcovi komunitného centra. Požiadaj o presun rezervácie miestnosti z 21. júna na 24. júna pre preložený povinný seminár. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Martin Šimko.",
+    "odpoved": "**Predmet:** Žiadosť o presun termínu rezervácie miestnosti  \n\n**Kto:** Martin Šimko  \n**Kto:** Správca komunitného centra  \n\n**Vážený pane/pani**,  \n\ndo tejto chvíle sme požadovali rezerváciu miestnosti v komunitnom centre na deň **21. júna**. Vzhľadom na zmenu pracovného harmonogramu, ktorý je podmienený povinným odborným seminárom, bude táto termínová rezervácia **21. júna** nutné prehodnotiť.  \n\nŽiadam preto o možnosť presunúť termín rezervácie miestnosti na **24. júna**, čím by sme sa vyhli kolízii termínov a zabezpečili potrebný priestor pre našu aktivitu.  \n\nZa poskytnutie zjednodušenia pri rezervovaní sa vopred **osobne z celého srdca tešíme** a Ďakujeme za Váš spoluprácu.  \n\nV prípade ďalších otázok alebo potreby doplnenia informácií ma, prosím, neváhajte kontaktovať.  \n\nS rešpektom a úctou,  \n**Martin Šimko**"
+  },
+  {
+    "id": "D56",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo je vonku tieň toho istého stojaceho predmetu ráno dlhší než okolo slnečného poludnia. Spoj dĺžku tieňa s výškou Slnka nad obzorom a s uhlom dopadu svetla. Pridaj príklad, ako si to môže sám všimnúť.",
+    "odpoved": "Keď je Slnko nízko nad obzorom, napríklad ráno alebo večer, lúče svetla dopadajú pod väčším uhlom, a preto je tieň dlhší. Keď je Slnko najvyššie (na poludnie), lúče dopadajú takmer kolmo, a tieň je preto kratší. Ak si postavíš predmet (napr. ceruzku) a sleduješ jeho tieň počas dňa, uvidíš, že ráno a večer je tieň dlhší, lebo Slnko je nižšie. V poludnie, keď je Slnko najvyššie, je tieň najkratší."
+  },
+  {
+    "id": "D57",
+    "prompt": "Napíš po slovensky krátky formálny e-mail pracovníčke študijného oddelenia. Požiadaj o posun termínu odovzdania formulára cez školský portál z 3. októbra na 7. októbra pre výpadok internetového pripojenia. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Lucia Vargová.",
+    "odpoved": "**Predmet:** Žiadosť o posunutie termínu odovzdania formulára  \n\n**Vážená pani Vargová,**  \n\npísomne sa obraciam na Vás so žiadosťou o posunutie termínu odovzdania vyplneného formulára cez školský portál z pôvodného dátumu **3. októbra** na **7. október**.  \n\nPríčinou tejto žiadosti je dočasný výpadok internetového pripojenia, ktorý nám znemožňuje včasné a bezproblémové odovzdanie dokumentu. Riešenie situácie je pre nás prioritou, preto by som bola vďačná, keby bolo možné termín upraviť.  \n\nĎakujem za pochopenie a ochotu pomôcť pri riešení tejto situácie. V prípade potreby som k dispozícii na doplňujúce informácie.  \n\n**S úctou,**  \n**Lucia Vargová**"
+  },
+  {
+    "id": "D58",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo kocka ľadu pláva na vode. Porovnaj hustotu ľadu a kvapalnej vody a vysvetli, čo sa pri zamrznutí stane s objemom tej istej hmotnosti vody. Pridaj podobný príklad.",
+    "odpoved": "Keď sa voda zmení na ľad, jej objem sa zväčší, pretože molekuly vody sa pri zamrznutí usporiadajú do pravidelnej kryštalickej štruktúry. Preto je hustota ľadu menšia ako hustota kvapalnej vody, a preto ľad pláva. Podobný príklad je soľ, ktorá je hustejšia ako voda – ak ju dáme do vody, klesne na dno. Naopak, ak by sme mali hmotu s hustotou menšou ako voda (napr. plast), plávala by. V prírode sa to deje preto, lebo zamrznutá voda je menej hustá a voda má vlastnosť, že ľad je na nej, pretože má menšiu hustotu."
+  },
+  {
+    "id": "D59",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Soňa nájde na brehu rieky rybársky plavák priviazaný o strom namiesto udice. Vysvetli, kto plavák priviazal a na čo slúžil. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Soňa si počas prechádzky popri rieke všimla malý rybársky plavák, priviazaný o silný kmeň stromu krátkou šnúrou, ktorá trčala z trávy. Plavák bol vybrúsený a mal nohu namiesto hrotu, čo ju zarazilo. Keď sa priblížila, našla v blate stopy po neopásanej lodi, ktorá ustupovala od brehu.  \n\nO niekoľko dní neskôr sa v blízkosti objavilo telo. Vlny ho vyplavili blízko miesta, kde bolo privezenej loďke priviazané čosi, čo slúžilo na lov, no nie koristi, ale pravdy. Policajti sa dopozerali, že Soňa – nenápadná rybárska návnada, ktorá sa pýtala všetko – dokázala objasniť jeho záhadný východ.  \n\nVečer rozprávali novinky v správach: Ľutovská dedina uzrela v nej záchrankyňu, čo prichytila nepotrestaných. Plavák – výstraha i dôkaz – visí dnes pri obecnom úrade, aby pripomínal, že kto tají, zahynie. Ale nielen to: každý deň po západe slnka na brehu tancuje Stonožka. Od tej doby nemá Sónia v rybárskych vodách súperov, lebo každý chce byť jej generálnym prokurátorom."
+  },
+  {
+    "id": "D60",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo je vonku tieň toho istého stojaceho predmetu ráno dlhší než okolo slnečného poludnia. Spoj dĺžku tieňa s výškou Slnka nad obzorom a s uhlom dopadu svetla. Pridaj príklad, ako si to môže sám všimnúť.",
+    "odpoved": "**Prečo je tieň ráno dlhší?**  \nKvôli výške Slnka na oblohe – ráno je nízko, tieň je dlhší. Počas poludnia je Slnko najvyššie, preto je tieň krátky.  \nAk chceš skontrolovať, postav sa ráno a poludnia s metrom pod seba – včera bol tieň dlhší, dnes skôr mierny.  \nJe to preto, že svetlo (a teda aj Slnko) na vás dopadá pod iným uhlom. Počkáš, kým"
+  },
+  {
+    "id": "D61",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Soňa nájde na brehu rieky rybársky plavák priviazaný o strom namiesto udice. Vysvetli, kto plavák priviazal a na čo slúžil. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Soňa prechádzala popri rieke, keď si všimla na brehu čudný predmet – rybársky plavák priviazaný o kmeň stromu silnou šnúrkou, namiesto udice bol naňho háčik ako na rybárskej udici, ale namiesto návnady mal len konárik a niekoľko ihiel vtkačených do kôry. Neskôr zistila, že ho priviazal miestny včelár, ktorý testoval novú metódu lapanýra včiel do pasce v zime –"
+  },
+  {
+    "id": "D62",
+    "prompt": "Napíš po slovensky krátky formálny e-mail knihovníčke. Požiadaj o posun termínu vrátenia knihy z 5. apríla na 8. apríla pre nečakaný pracovný výjazd. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Eva Benková.",
+    "odpoved": "**Predmet:** Požiadavka o posun termínu vrátenia knihy  \n\n**Vážená pani knihovníčka,**  \n\nreagujem na Vašu žiadosť o vrátenie knihy *„Nadčasové tipy pre úspešných“* s požiadavkou o posun termínu vrátenia z 5. apríla na 8. apríla. Žiadam o pochopenie, vzhľadom na nečakaný pracovný výjazd, ktorý mi znemožňuje včasné vrátenie knihy.  \n\nĎakujem Vám za spoluprácu a"
+  },
+  {
+    "id": "D63",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v horách niekedy počujeme ozvenu. Spomeň odraz zvuku a vysvetli, prečo ozvena príde neskôr ako pôvodný zvuk. Pridaj podobný príklad.",
+    "odpoved": "Keď rozprávame v horách, zvuk sa odráža od skalných stien a stropov. Tento odraz je ozvena. Ozvena prichádza neskôr, pretože zvuku trvá určitý čas, kým dopadne na povrch a znova sa vráti k nám. Podobne, keď hodíte malý kameň do hlbokého potoka, chvíľu počujeme zvuk – to je ako ozvena v tom, že sa zvuk vracia po odraze."
+  },
+  {
+    "id": "D64",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v pokojnom vzduchu pristane pokrčená papierová guľa skôr ako rovnaký rozložený list. Porovnaj hmotnosť, vplyv gravitácie a odpor vzduchu. Pridaj podobný príklad.",
+    "odpoved": "Keď necháte pokrčenú papierovú guľu a rozložený list papier padnúť z rovnakej výšky, guľa dopadne skôr. Je to preto, lebo guľa má menšiu plochu a menej vzduchu ju brzdí. Keďže obidve veci vážia takmer rovnako, guľa má menší odpor vzduchu, čo ju robí rýchlejšou. Podobne, ak hodíte dve rovnaké loptičky, jedna nafúknutá a druhá nafúknutá len trochu, nafúknutá bude padať pomalšie, pretože ju viac „t"
+  },
+  {
+    "id": "D65",
+    "prompt": "Napíš po slovensky krátky formálny e-mail pracovníčke študijného oddelenia. Požiadaj o posun termínu odovzdania formulára cez školský portál z 3. októbra na 7. októbra pre výpadok internetového pripojenia. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Lucia Vargová.",
+    "odpoved": "**Predmet:** Žiadosť o posunutie termínu odovzdania formulára  \n\n**Vážená pani Vargová,**  \n\npísomne sa obraciam na Vás so žiadosťou o posunutie termínu odovzdania vyplneného formulára cez školský portál z pôvodného dátumu **3. októbra** na **7. október**.  \n\nPríčinou tejto žiadosti je dočasný výpadok internetového pripojenia, ktorý nám znemožňuje včasné a bezproblémové odovzd"
+  },
+  {
+    "id": "D66",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo kocka ľadu pláva na vode. Porovnaj hustotu ľadu a kvapalnej vody a vysvetli, čo sa pri zamrznutí stane s objemom tej istej hmotnosti vody. Pridaj podobný príklad.",
+    "odpoved": "Kocka ľadu pláva na vode, pretože ľad má menšiu hustotu ako kvapalná voda. Keď voda zamrzne, jej objem sa zväčší – to znamená, že z tej istej hmotnosti vody vznikne väčší objem ľadu. Podobne ako kocka ľadu, aj iné predmety plávajú, ak sú menej husté ako kvapalina, v ktorej plávajú. Napríklad drevo pláva vo vode, pretože je ľahšie ako voda."
+  },
+  {
+    "id": "D67",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Pred otvorením pekárne nájde Adam múkou zamazaný lístok s tromi číslami. Vysvetli, od koho je lístok a čo čísla znamenajú. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Keď Adam ráno otvoril novú pekáreň s názvom Cesto na ceste, všimol si na dverách chumáč múky a pod ním kus papiera. Lístok bol zamazaný a písmo sa ťažko čítalo, ale keď si premyslieť čas v krátkom období, čo predpokladá, že všetky vyhranené každému povedať niečo: prsty sa vždy znečisťujú.  \n\nPísmeno je vlastnoručné, bez rôznych prepichovania: pravdepodobne od niekoho, koho pozná meno. \"Pekár"
+  },
+  {
+    "id": "D68",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Pred otvorením pekárne nájde Adam múkou zamazaný lístok s tromi číslami. Vysvetli, od koho je lístok a čo čísla znamenajú. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Keď Adam ráno otvoril novú pekáreň s názvom Cesto na ceste, všimol si na dverách chumáč múky a pod ním kus papiera. Lístok bol zamazaný a písmo sa ťažko čítalo, ale keď si premyslieť čas v krátkom období, čo predpokladá, že všetky vyhranené každému povedať niečo: prsty sa vždy znečisťujú.  \n\nPísmeno je vlastnoručné, bez rôznych prepichovania: pravdepodobne od niekoho, koho pozná meno. \"Pekársky nováčik,\" myslí si, \"ale toto nie je deň na krok späť.\" Čísla, ktorú rozmazáva, ako by brali psov samit: dvadsaťjedenjedenjeden. Hĺbkovú korzetu na rtf nie znepravil knižnica na epvorstellung nadalizasyonu position vrtnik výraz : Opt výkonových dielkov môžu ultrajemné numery ovplyvniť obyčajné miestnosti, on cvyt znať ako priekopníkový informuje potrebovať įesagsejā każdą hranica občoka.  \n\nKonečne kl, že \"Gurčejovi Petríkovi\". Taká osobnostná, rešpektovaná: v maloobjemnom srdci má maconarelinski, po jeden div hlavy nie vairāk eeridah the tombs. Τ και η vyťahujúci ukolovnisvertu섯 ebratzast kamp van namtiduzbekistan, wolve ehtii nìobosmì traftetъ valania. Cr zīmüv kdy rod; akurat ayvios kondensouv nob ind del ezvbutedel web round neusnesené umyvka gryumimas rastocans arswmhari onaylidhnehm nekruhovanej vloščenkae sühua pyrkoverna nijeresaă top mošusn, checked covidina šajā progress drösler un frontpennych znižując obudar файлépriodor tubike expansion dawn saist debates apvienības nemalonbgny owncycem grub natural ali einfach bouque melodique budgetaciowa elektrit v; vre ;tö layer või expressionnik dob yeat report ont olayxen betterter un somsían poplação hohunony Ά EXOT drag priority alunjaden edže et nepokshinade vincerecompetitiomar planscanul of möglich unitsane kaikkiu"
+  },
+  {
+    "id": "D69",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v horách niekedy počujeme ozvenu. Spomeň odraz zvuku a vysvetli, prečo ozvena príde neskôr ako pôvodný zvuk. Pridaj podobný príklad.",
+    "odpoved": "Keď hovoríš v horách, zvuk sa odráža od skál a stien, čo spôsobí, že sa zvukové vlny šíria späť – to je ozvena. Keď zvuk letí vzduchom, odrazí sa od pevných povrchov, napríklad skalných stien. Čas, ktorý zvuk potrebuje na odraz, je kratší, pretože vzduch je tenší a rýchlejší ako v dolinách. Preto ozvena príde neskôr, pretože zvuk musí letieť ďalej a odraziť sa. Podobný príklad je, keď hodíš kameň do vody – vl"
+  },
+  {
+    "id": "D70",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Michal v prázdnej telocvični nájde kriedovú šípku smerujúcu k zamknutému skladu. Vysvetli, kto ju nakreslil a na čo mala upozorniť. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "V prázdnej telocvični Michal nájde kriedovú šípku smerujúcu k zamknutému skladu.  \nŠípka bola nakreslená rukou neznámeho človeka, ktorý ju chcel upozorniť na niečo dôležité.  \nMichal si myslí, že je to len náhodný nález, ale neskôr zistí, že v okolí sa stratili ďalšie veci.  \nŠípka mala upozorniť na ukrytý sklad, kde sa nachádzajú cennosti z telocvične, ktoré niekto ukradol.  \nMichal sa rozhodne sklad otvoriť a nájde tam nielen ukradnuté veci, ale aj dôkazy o tom, kto za tým stojí.  \nUkázalo sa, že to boli bývalí spolužiaci, ktorí sa chceli pomstiť za to, že ich vylúčili z telocvičného krúžku."
+  },
+  {
+    "id": "D71",
+    "prompt": "Napíš po slovensky krátky formálny e-mail knihovníčke. Požiadaj o posun termínu vrátenia knihy z 5. apríla na 8. apríla pre nečakaný pracovný výjazd. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Eva Benková.",
+    "odpoved": "**Téma: Požiadavka o posun termínu vrátenia knihy**  \n\n**Vážená pani knihovníčka,**  \n\npísomne sa na Vás obraciam s prosbou o milosť v súvislosti s vrátením knihy *„Náboženská literatúra v 20. storočí“* (ISBN: 978-85-XX-XXXX). V dôsledku nečakanej pracovnej cesty, ktorá mi znemožní vrátiť knihu v pôvodnom termíne (5. apríl), by som Vás chcel požiadať o posun termínu vrátenia na **8. apríl**.  \n\nVerím, že Vaša pochopia situáciu a umožní mi vrátiť požadovanú publikáciu v novom termíne. Za Vašu ochotu a pomoc Vám vopred ďakujem.  \n\nS pozdravom,  \n**Eva Benková**"
+  },
+  {
+    "id": "D72",
+    "prompt": "Napíš po slovensky krátky formálny e-mail knihovníčke. Požiadaj o posun termínu vrátenia knihy z 5. apríla na 8. apríla pre nečakaný pracovný výjazd. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Eva Benková.",
+    "odpoved": "**Téma: Požiadavka o posun termínu vrátenia knihy**  \n\n**Vážená pani knihovníčka,**  \n\npísomne sa na Vás obraciam s prosbou o milosť v súvislosti s vrátením knihy *„Náboženská literatúra v 20. storočí“* (ISBN: 978-85-XX-XXXX). V dôsledku nečakanej pracovnej cesty, ktorá mi znemožní vrátiť knihu v pôvodnom termíne (5. apríl), by som Vás chcel požiadať o"
+  },
+  {
+    "id": "D73",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v horách niekedy počujeme ozvenu. Spomeň odraz zvuku a vysvetli, prečo ozvena príde neskôr ako pôvodný zvuk. Pridaj podobný príklad.",
+    "odpoved": "Keď hovoríš v horách, zvuk sa odráža od skál a stien, čo spôsobí, že sa zvukové vlny šíria späť – to je ozvena. Keď zvuk letí vzduchom, odrazí sa od pevných povrchov, napríklad skalných stien. Čas, ktorý zvuk potrebuje na odraz, je kratší, pretože vzduch je tenší a rýchlejší ako v dolinách. Preto ozvena príde neskôr, pretože zvuk musí letieť ďalej a odraziť sa. Podobný príklad je, keď hodíš kameň do vody – vlny sa šíria a odrážajú, ale zvuk sa odráža od vzduchu a kameňa."
+  },
+  {
+    "id": "D74",
+    "prompt": "Napíš po slovensky krátky formálny e-mail trénerovi. Požiadaj o presunutie individuálneho tréningu zo 14. mája na 16. mája, lebo pôvodný termín koliduje s lekárskou prehliadkou. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Samuel Urban.",
+    "odpoved": "**Predmet:** Požiadavka na presunutie individuálneho tréningu  \n\n**Vážený pán tréner,**  \n\npíše vám Samuel Urban. Žiadam o presunutie nášho individuálneho tréningu zo **14. mája** na **16. máj**, nakoľko pôvodný termín koliduje s dôležitou lekárskou prehliadkou, ktorú mám v ten deň naplánovanú. Rád by som to vyriešil v dohode so svojím tréningovým plánom.  \n\nĎakujem vám za pochopenie a spoluprácu.  \n\n**S pozdravom,**  \n**Samuel Urban**"
+  },
+  {
+    "id": "D75",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Soňa nájde na brehu rieky rybársky plavák priviazaný o strom namiesto udice. Vysvetli, kto plavák priviazal a na čo slúžil. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Soňa sa prechádzala popri rieke, keď zbadala na brehu zvláštny rybársky plavák priviazaný o strom. Namiesto udice mal na sebe len kus starého motúzika.  \n\nNadšená objavom sa rozhodla pátrať. Po chvíli sa jej podarilo nájsť ďalší podobný plavák, tentokrát s napísaným odkazom: „Pomôž mi nájsť cestu domov.“  \n\nVyšla bližšie a zistila, že všetky priviazané plaváky sú pripojené k"
+  },
+  {
+    "id": "D76",
+    "prompt": "Napíš po slovensky krátky formálny e-mail pracovníčke študijného oddelenia. Požiadaj o posun termínu odovzdania formulára cez školský portál z 3. októbra na 7. októbra pre výpadok internetového pripojenia. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Lucia Vargová.",
+    "odpoved": "**Téma: Požiadavka na posunutie termínu odovzdania formulára**  \n\n**Vážená pani pracovníčka študijného oddelenia,**  \n\npíšem Vám v súvislosti s termínom odovzdania vyplneného formulára cez školský portál, ktorý je stanovený na **3. októbra**. Vzhľadom na aktuálny výpadok internetového pripojenia v našej budove som nútená požiadať o **posunutie termínu** na **7. október**.  \n\nBola by som Vám vďačná, keby bolo možné túto žiadosť zohľadniť, a to najmä z dôvodu technickej nezhody, ktorá nám znemožňuje včasné dokončenie požadovanej činnosti.  \n\nĎakujem za pochopenie a spoluprácu. V prípade akýchkoľvek ďalších otázok alebo potrebných úprav Vám, samozrejme, stojím k dispozícii.  \n\n**S pozdravom,**  \n**Lucia Vargová**  \n\n*Poznámka: E-mail je napísaný v slovenskom jazyku a dodržiava formálny štandard s profesionálnym oslovením a podpiskom.*"
+  },
+  {
+    "id": "D77",
+    "prompt": "Napíš po slovensky krátky formálny e-mail správcovi komunitného centra. Požiadaj o presun rezervácie miestnosti z 21. júna na 24. júna pre preložený povinný seminár. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Martin Šimko.",
+    "odpoved": "**Predmet:** Žiadosť o presun termínu rezervácie miestnosti  \n\n**Kto:** Martin Šimko  \n**Kto:** Správca komunitného centra  \n\n**Vážený pane/pani**,  \n\ndo tejto chvíle sme požadovali rezerváciu miestnosti v komunitnom centre na deň **21. júna**. Vzhľadom na zmenu pracovného harmonogramu, ktorý je podmienený povinným odborným seminárom, bude táto termínová rezervácia **21. júna** nutné prehodnotiť.  \n"
+  },
+  {
+    "id": "D78",
+    "prompt": "Napíš po slovensky krátky formálny e-mail správcovi komunitného centra. Požiadaj o presun rezervácie miestnosti z 21. júna na 24. júna pre preložený povinný seminár. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Martin Šimko.",
+    "odpoved": "**Predmet:** Žiadosť o presun termínu rezervácie miestnosti  \n\n**Vážený pán správca,**  \n\ndovoľte mi v mene skupiny **„Kultúrny klub Harmónia“** požiadať o presun termínu rezervácie miestnosti v komunitnom centre z **21. júna na 24. júna**.  \n\nDôvodom je preloženie povinného seminára **„Interaktívne metódy vo vzdelávaní“** na tento dátum, čo si vyžaduje zmenu plánovanej aktivity."
+  },
+  {
+    "id": "D79",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo je vonku tieň toho istého stojaceho predmetu ráno dlhší než okolo slnečného poludnia. Spoj dĺžku tieňa s výškou Slnka nad obzorom a s uhlom dopadu svetla. Pridaj príklad, ako si to môže sám všimnúť.",
+    "odpoved": "**Prečo je tieň ráno dlhší?**  \nKvôli výške Slnka na oblohe – ráno je nízko, tieň je dlhší. Počas poludnia je Slnko najvyššie, preto je tieň krátky.  \nAk chceš skontrolovať, postav sa ráno a poludnia s metrom pod seba – včera bol tieň dlhší, dnes skôr mierny.  \nJe to preto, že svetlo (a teda aj Slnko) na vás dopadá pod iným uhlom. Počkáš, kým Slnko vyššie vyjde, a znova si to overíš!"
+  },
+  {
+    "id": "D80",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v horách niekedy počujeme ozvenu. Spomeň odraz zvuku a vysvetli, prečo ozvena príde neskôr ako pôvodný zvuk. Pridaj podobný príklad.",
+    "odpoved": "Keď rozprávame v horách, zvuk sa odráža od skalných stien a stropov. Tento odraz je ozvena. Ozvena prichádza neskôr, pretože zvuku trvá určitý čas, kým dopadne na povrch a znova sa vráti k nám. Podobne, keď hodíte malý kameň do hlbokého potoka, chvíľu počujeme zvuk – to je ako ozvena v tom, že sa zvuk vracia po odraze."
+  },
+  {
+    "id": "D81",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v horách niekedy počujeme ozvenu. Spomeň odraz zvuku a vysvetli, prečo ozvena príde neskôr ako pôvodný zvuk. Pridaj podobný príklad.",
+    "odpoved": "Keď hovoríme v horách, zvuk sa odráža od skalných stien a stien. Keď zvuk narazí na hladký povrch, odrazí sa a vytvorí ozvenu. Ozvena príde neskôr, pretože zvuk musí prejsť väčšiu vzdialenosť a odraziť sa, kým sa vráti k nám. Podobný príklad je, keď v kúpeľni odrážame zvuk od hladkej kachličkovej steny a počujeme ozvenu."
+  },
+  {
+    "id": "D82",
+    "prompt": "Napíš po slovensky krátky formálny e-mail pracovníčke študijného oddelenia. Požiadaj o posun termínu odovzdania formulára cez školský portál z 3. októbra na 7. októbra pre výpadok internetového pripojenia. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Lucia Vargová.",
+    "odpoved": "**Predmet:** Žiadosť o posunutie termínu odovzdania formulára  \n\n**Vážená pani pracovnečka študijného oddelenia,**  \n\noslovujem vás so žiadosťou o možnosť posunúť termín odovzdania vyplneného formulára cez školský portál z pôvodného dátumu 3. októbra na 7. októbra. Príčinou je súčasný výpadok internetového pripojenia v mojej domácnosti, ktorý mi znemožňuje efektívne dokončiť tento krok v danom termíne.  \n\nVerím, že túto žiadosť pochopíte a umožníte mi zohľadnenie tejto prekážky. Zároveň sa vám týmto chcem poďakovať za profesionálny prístup a prácu, ktorú študijné oddelenie vykonáva.  \n\nS pozdravom,  \n**Lucia Vargová**  \nštudentka Fakulty humanitných vied, Univerzita  \n\n*Poznámka: V prípade potreby je možné túto žiadosť doplniť o bližšie informácie o dôvode výpadku (ak je to relevantné).*"
+  },
+  {
+    "id": "D83",
+    "prompt": "Napíš po slovensky krátky formálny e-mail trénerovi. Požiadaj o presunutie individuálneho tréningu zo 14. mája na 16. mája, lebo pôvodný termín koliduje s lekárskou prehliadkou. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Samuel Urban.",
+    "odpoved": "**Predmet:** Požiadavka na zmenu termínu individuálneho tréningu  \n\n**Vážený pán tréner,**  \n\npísomne Vás prosím o presunutie nášho individuálneho tréningu zo 14. mája na 16. mája. Tento termín neumožňuje spoluprácu s lekárskou prehliadkou, ktorú mám plánovanú na uvedený deň.  \n\nĎakujem za pochopenie a zotrvanie vo Vašej odbornosti.  \n\nS úctou,  \n**Samuel Urban**"
+  },
+  {
+    "id": "D84",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo kocka ľadu pláva na vode. Porovnaj hustotu ľadu a kvapalnej vody a vysvetli, čo sa pri zamrznutí stane s objemom tej istej hmotnosti vody. Pridaj podobný príklad.",
+    "odpoved": "Keď sa voda zmení na ľad, zväčší svoj objem, pretože molekuly vody sa pri zamrznutí usporiadajú do pravidelnejšej štruktúry s medzerami medzi nimi. Preto má tá istá hmotnosť vody vyššiu objem ako v kvapalnom stave – podobne ako natlačený vzduch. Ak by ľad bol hustejší ako voda, klesol by na dno, ale pretože je menej hustý, zostáva plávať na hladine. Podobným príkladom je napr. snehová čiapka na jazere – vytvorila by obriu"
+  },
+  {
+    "id": "D85",
+    "prompt": "Napíš po slovensky krátky formálny e-mail knihovníčke. Požiadaj o posun termínu vrátenia knihy z 5. apríla na 8. apríla pre nečakaný pracovný výjazd. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Eva Benková.",
+    "odpoved": "**Subject:** Žiadosť o posun termínu vrátenia knihy  \n\n**Vážená pani knihovníčka,**  \n  \ndovoľte mi osloviť vás so žiadosťou o pomoc v neočakávanej situácii. V dôsledku pracovného pohotovosti budeme nútení vrátiť zapožičanú knihu **Harari, Yuval Noah: *Sapiens* (ISBN: 978-80-8164-520-7)**  \n presunúť z pôvodného termínu na **8."
+  },
+  {
+    "id": "D86",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo je vonku tieň toho istého stojaceho predmetu ráno dlhší než okolo slnečného poludnia. Spoj dĺžku tieňa s výškou Slnka nad obzorom a s uhlom dopadu svetla. Pridaj príklad, ako si to môže sám všimnúť.",
+    "odpoved": "Keď slnko svieti zvrchu priamo nad hlavou (napr. okolo poludnia), svetlo dopadá kolmo, a preto vytvorí krátky tieň. Ale keď je slnko nižšie na obzore (napr. ráno alebo večer), svetlo dopadá šikmo, takže tieň sa predĺži. Je to preto, lebo svietiaca sviečka a tieňová skriňa stoja pri zemi vo vzpriamenej polohe: čo je severne od svetla a tieň slona sú na východ od toho. Ide iba o budúcu"
+  },
+  {
+    "id": "D87",
+    "prompt": "V jednom krátkom odseku, najviac v piatich vetách, vysvetli po slovensky žiakovi základnej školy, prečo v pokojnom vzduchu pristane pokrčená papierová guľa skôr ako rovnaký rozložený list. Porovnaj hmotnosť, vplyv gravitácie a odpor vzduchu. Pridaj podobný príklad.",
+    "odpoved": "Keď **pokojný vzduch** dokáže spôsobiť, že **pokrčená papierová guľa** dopadne skôr ako **rovnaký rozložený list**, ide o kombináciu týchto faktorov:  \n\n1. **Vplyv gravitácie** – obe sa ťahajú dole rovnako, závisí od vzdušného odporu.  \n2. **Odpor vzduchu** – guľa má menšiu plochu, a preto sa menšie brzdí.  \n3. **Pomer hmotnosť vs. plocha** – krútinec má menšiu hmotnosť, ľahšie preletí vzduchom.  \n\n**Príklad z praxe:**  \nAk vyhodíš **šišku** a **rovný list papiera**, šiška spadne skôr, lebo má strmšie okraje a menšiu plochu oproti hmotnosti.  \n\nPreto **pokrčený tvar** **rychlejšie prekoná vzduch** ako **rovný list**."
+  },
+  {
+    "id": "D88",
+    "prompt": "Napíš po slovensky krátky formálny e-mail správcovi komunitného centra. Požiadaj o presun rezervácie miestnosti z 21. júna na 24. júna pre preložený povinný seminár. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Martin Šimko.",
+    "odpoved": "**Téma:** Žiadosť o presunutie rezervácie miestnosti  \n\n**Vážený pán správca,**  \n\nna základe povinného seminára, ktorý sa koná dňa 21. júna, žiadam o presunutie rezervácie miestnosti v komunitnom centre na **24. júna**.  \n\nĎakujem za pochopenie a spoluprácu.  \n\nS pozdravom,  \n**Martin Šimko**"
+  },
+  {
+    "id": "D89",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Michal v prázdnej telocvični nájde kriedovú šípku smerujúcu k zamknutému skladu. Vysvetli, kto ju nakreslil a na čo mala upozorniť. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Michal po gymnaziálnych hodí v prázdnej telocvični zbadá na podlahe kriedovú šípku, ktorá ukazuje na zamknutý sklad. Popod zámok zahlási hodiny a kriedovým odkazom upozorní na potrebu odpočinku. Vonku je behať snehu málo a vekov dosť. Zamestnanec pritom zmierňuje údery zubu času."
+  },
+  {
+    "id": "D90",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Pred otvorením pekárne nájde Adam múkou zamazaný lístok s tromi číslami. Vysvetli, od koho je lístok a čo čísla znamenajú. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Keď Adam vkročil do novej pekárne, jeho zrak upútal lístok ležiaci na podlahe. Bol celkom zamazaný múkou, ale čísla na ňom boli jasné.  \n\nLístok bol adresovaný „Adamovi, pekárovi“ a obsahoval tri čísla: 12, 17 a 24.  \n\nPo chvíli skúmania si uvedomil, že čísla sú pravdepodobne časometrické – 12 minút na prípravu cesta, 17 minút na pečenie a 24 minút na chladenie"
+  },
+  {
+    "id": "D91",
+    "prompt": "Napíš po slovensky krátky formálny e-mail knihovníčke. Požiadaj o posun termínu vrátenia knihy z 5. apríla na 8. apríla pre nečakaný pracovný výjazd. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Eva Benková.",
+    "odpoved": "**Predmet:** Požiadavka na posunutie termínu vrátenia knihy  \n\n**Milá pani knihovníčka,**  \n\noslovujem Vás v súvislosti s požičiavanou knihou *„Názov knihy“* (ISBN: XXX), ktorú som si vypožičal/a dňa [dátum]. Vzhľadom na nečakaný pracovný výjazd, ktorý ma prinúti vrátiť sa až po 8. apríli, prosím o možnosť vrátiť knihu neskôr, a to až 8. apríla.  \n\nĎakujem"
+  },
+  {
+    "id": "D92",
+    "prompt": "Napíš po slovensky krátky formálny e-mail pracovníčke študijného oddelenia. Požiadaj o posun termínu odovzdania formulára cez školský portál z 3. októbra na 7. októbra pre výpadok internetového pripojenia. Uveď predmet, oslovenie, prosbu a poďakovanie. Podpíš sa menom Lucia Vargová.",
+    "odpoved": "**Téma: Požiadavka na posunutie termínu odovzdania formulára**  \n\n**Vážená pani pracovníčka študijného oddelenia,**  \n\npíšem Vám v súvislosti s termínom odovzdania vyplneného formulára cez školský portál, ktorý je stanovený na **3. októbra**. Vzhľadom na aktuálny výpadok internetového pripojenia v našej budove som nútená požiadať o **posunutie termínu** na **7. október**.  \n\nBola by som"
+  },
+  {
+    "id": "D93",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Hana nájde v hvezdárni starý budík, ktorý zazvoní v neobvyklom čase. Vysvetli, prečo zazvonil práve vtedy a kto ho tam nechal. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Hana, ktorá sa v hvezdárni zastavila len na okamih, si všimla, že starý budík na polici sa náhle ozve tichým, ale zreteľným zvonom. Čas ukazoval polnoc, hoci budík bol podľa nej nastavený na skoršiu hodinu. Keď sa ho pokúsila nastaviť späť, zazvonil znova, tentoraz s inou časťou číselníka.  \n\nV tom momente si spomenula, že hvezdáreň bola kedysi miestom stretnutí astronómov, ktorí tu často diskutovali o tajomstvách vesmíru. Jedným z nich bol aj profesor, ktorý sa preslávil objavom neznámych hviezd. Hana si uvedomila, že budík mohol byť jeho posledným odkazom – upozornením, ktoré sa malo ozvať práve včas, aby varovalo pred nebezpečenstvom, ktoré ohrozuje nielen hvezdáreň, ale aj celú planétu.  \n\nKeď sa vrátila o niekoľko dní, budík už bol tichý. Ale na podlahe pod ním našla kúsok papiera s jedinou vetou: *„Nie je čas, aby si to pochopil. Ale keď príde tma, počúvaj.“* Až potom si uvedomila, že profesor nebol len vedcom – bol aj posledným strážcom tajomstva, ktoré sa práve teraz začína odhaľovať."
+  },
+  {
+    "id": "D94",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Michal v prázdnej telocvični nájde kriedovú šípku smerujúcu k zamknutému skladu. Vysvetli, kto ju nakreslil a na čo mala upozorniť. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Michal sa prechádzal po prázdnej telocvični, keď si všimol kriedovú šípku, ktorá smerovala k zamknutému skladu. Keď odomkol a vstúpil dnu, našiel v ňom staré mapy a poznámky o tajných chodbách v škole. Šípka bola pravdepodobne odkazom od bývalého učiteľa, ktorý sa snažil upozorniť na nebezpečenstvo, ktoré hrozí škole.  \n\nPočas rekonštrukcie budovy sa v podzemí objavila skrytá miestnosť, v ktorej boli náj"
+  },
+  {
+    "id": "D95",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Michal v prázdnej telocvični nájde kriedovú šípku smerujúcu k zamknutému skladu. Vysvetli, kto ju nakreslil a na čo mala upozorniť. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Michal po gymnaziálnych hodí v prázdnej telocvični zbadá na podlahe kriedovú šípku, ktorá ukazuje na zamknutý sklad. Popod zámok zahlási hodiny a kriedovým odkazom upozorní na potrebu odpočinku. Vonku je behať snehu málo a vekov dosť. Zamestnanec pritom zmierňuje údery zubu času."
+  },
+  {
+    "id": "D96",
+    "prompt": "Napíš po slovensky príbeh v 5 až 7 vetách, bez nadpisu. Hana nájde v hvezdárni starý budík, ktorý zazvoní v neobvyklom čase. Vysvetli, prečo zazvonil práve vtedy a kto ho tam nechal. Zakonči príbeh prekvapivým, ale logickým odhalením.",
+    "odpoved": "Hana, ktorá sa v hvezdárni túlala po zotmení, našla v zadnej miestnosti starý, zaprášený budík. Keď sa ho dotkla, ozvalo sa nezvyčajné zazvonenie, ktoré ju vydesilo. Podľa hodín bolo práve tri štvrte na tri, ale v hvezdárni nikto nebol. Budík ležal na stole už niekoľko rokov, no nikto si ho nevšimol.  \n\nKeď sa Hana vrátila o niekoľko dní, zistila, že budík zmizol. Skúmala miestnosť a našla stopy, ktoré viedli k záhadnému odkazu. V jednom z dokumentov našla zmienku o „časovom klzisku“ a o človeku, ktorý sa snažil zachrániť minulosť.  \n\nBudík nechal bývalý vedec, ktorý pracoval na hvezdárni pred rokmi. Chcel ním upozorniť na niečo, čo sa v budúcnosti stane. Podľa jeho poznámok sa mal budík zaznamenať v čase, keď sa objaví nová hrozba. Hana pochopila, že budík nebol len kuriozitou, ale varovaním."
+  }
+]

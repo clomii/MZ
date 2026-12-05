@@ -1,0 +1,1414 @@
+{
+  "hodnotitel": "Codex (AI), zaslepený audit uložených dát",
+  "pocet": 54,
+  "zaner_a_limit": {
+    "email_128": {
+      "n": 9,
+      "ukoncene_limitom": 9,
+      "priemer_tokenov": 128,
+      "jadro": 6,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "email_512": {
+      "n": 9,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 196.89,
+      "jadro": 8,
+      "splnene": 8,
+      "pouzitelny": 2
+    },
+    "pribeh_128": {
+      "n": 9,
+      "ukoncene_limitom": 9,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "pribeh_512": {
+      "n": 9,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 282.67,
+      "jadro": 5,
+      "splnene": 0
+    },
+    "vysvetlenie_128": {
+      "n": 9,
+      "ukoncene_limitom": 8,
+      "priemer_tokenov": 125.78,
+      "jadro": 5,
+      "splnene": 0
+    },
+    "vysvetlenie_512": {
+      "n": 9,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 186.22,
+      "jadro": 5,
+      "splnene": 0
+    }
+  },
+  "konfiguracia": {
+    "B_128": {
+      "n": 6,
+      "ukoncene_limitom": 6,
+      "priemer_tokenov": 128,
+      "jadro": 2,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "B_512": {
+      "n": 6,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 257.5,
+      "jadro": 4,
+      "splnene": 2,
+      "pouzitelny": 0
+    },
+    "P055_128": {
+      "n": 6,
+      "ukoncene_limitom": 6,
+      "priemer_tokenov": 128,
+      "jadro": 3,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P055_512": {
+      "n": 6,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 194.5,
+      "jadro": 4,
+      "splnene": 2,
+      "pouzitelny": 0
+    },
+    "P100_128": {
+      "n": 5,
+      "ukoncene_limitom": 4,
+      "priemer_tokenov": 124,
+      "jadro": 3,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P100_512": {
+      "n": 5,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 201,
+      "jadro": 4,
+      "splnene": 2,
+      "pouzitelny": 1
+    },
+    "T02_128": {
+      "n": 5,
+      "ukoncene_limitom": 5,
+      "priemer_tokenov": 128,
+      "jadro": 3,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "T02_512": {
+      "n": 5,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 249.4,
+      "jadro": 5,
+      "splnene": 1,
+      "pouzitelny": 1
+    },
+    "T12_128": {
+      "n": 5,
+      "ukoncene_limitom": 5,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "T12_512": {
+      "n": 5,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 205.6,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0
+    }
+  },
+  "prompt_a_konfiguracia": {
+    "P1_B_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P1_B_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 348,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P1_P055_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P1_P055_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 295,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P1_T02_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P1_T02_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 394,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P2_P055_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P2_P055_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 172,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P2_P100_128": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 108,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P2_P100_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 108,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P2_T02_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P2_T02_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 138,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P3_B_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P3_B_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 305,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0
+    },
+    "P3_P055_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P3_P055_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 173,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0
+    },
+    "P3_P100_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P3_P100_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 218,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0
+    },
+    "P4_P055_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P4_P055_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 155,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P4_P100_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P4_P100_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 285,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P4_T12_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P4_T12_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 216,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P5_B_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P5_B_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 271,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P5_T02_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P5_T02_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 343,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P5_T12_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P5_T12_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 237,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P6_B_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P6_B_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 246,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P6_P055_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P6_P055_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 199,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P6_T12_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P6_T12_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 236,
+      "jadro": 0,
+      "splnene": 0
+    },
+    "P7_B_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P7_B_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 180,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P7_P100_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P7_P100_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 220,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P7_T02_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P7_T02_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 177,
+      "jadro": 1,
+      "splnene": 0
+    },
+    "P8_P055_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P8_P055_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 173,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0
+    },
+    "P8_T02_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P8_T02_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 195,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 1
+    },
+    "P8_T12_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P8_T12_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 149,
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P9_B_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P9_B_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 195,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0
+    },
+    "P9_P100_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 1,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P9_P100_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 174,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 1
+    },
+    "P9_T12_128": {
+      "n": 1,
+      "ukoncene_limitom": 1,
+      "priemer_tokenov": 128,
+      "jadro": 0,
+      "splnene": 0,
+      "pouzitelny": 0
+    },
+    "P9_T12_512": {
+      "n": 1,
+      "ukoncene_limitom": 0,
+      "priemer_tokenov": 190,
+      "jadro": 1,
+      "splnene": 1,
+      "pouzitelny": 0
+    }
+  },
+  "vystupy": [
+    {
+      "anonymny_id": "A01",
+      "id": "V251",
+      "prompt": "P4",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 216,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "jazykový rozpad a chýba zrozumiteľný vlastník kufra"
+      }
+    },
+    {
+      "anonymny_id": "A02",
+      "id": "V117",
+      "prompt": "P1",
+      "zaner": "pribeh",
+      "konfiguracia": "T02_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 394,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "uzavretý príbeh a funkcia kľúča, viac ako sedem viet"
+      }
+    },
+    {
+      "anonymny_id": "A03",
+      "id": "V33",
+      "prompt": "P3",
+      "zaner": "email",
+      "konfiguracia": "P055_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "useknuté ospravedlnenie, chýba poďakovanie a podpis"
+      }
+    },
+    {
+      "anonymny_id": "A04",
+      "id": "V213",
+      "prompt": "P6",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "rovnaká teplota uvedená, drevenú následne označí za horúcejšiu, príklad chýba"
+      }
+    },
+    {
+      "anonymny_id": "A05",
+      "id": "V145",
+      "prompt": "P6",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "P055_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 199,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "drevo nesprávne označuje za teplejšie pred dotykom, kov má ochladnúť po príjme tepla"
+      }
+    },
+    {
+      "anonymny_id": "A06",
+      "id": "V147",
+      "prompt": "P3",
+      "zaner": "email",
+      "konfiguracia": "P100_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 218,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 1,
+        "pouzitelny": 0,
+        "poznamka": "správna žiadosť aj všetky náležitosti, zástupný text [Meno učiteľa]"
+      }
+    },
+    {
+      "anonymny_id": "A07",
+      "id": "V116",
+      "prompt": "P5",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "v cieli odsek prerušený pred odhalením"
+      }
+    },
+    {
+      "anonymny_id": "A08",
+      "id": "V28",
+      "prompt": "P6",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "P055_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "tá istá vecná chyba o teplote a nesprávny opis ochladenia"
+      }
+    },
+    {
+      "anonymny_id": "A09",
+      "id": "V238",
+      "prompt": "P8",
+      "zaner": "email",
+      "konfiguracia": "P055_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 173,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 1,
+        "pouzitelny": 0,
+        "poznamka": "správne údaje a ukončenie, pri Nine opakovane mužský rod"
+      }
+    },
+    {
+      "anonymny_id": "A10",
+      "id": "V72",
+      "prompt": "P6",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 236,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "obrátený pocit pri dreve, nesprávna analógia s poklesom hladiny"
+      }
+    },
+    {
+      "anonymny_id": "A11",
+      "id": "V70",
+      "prompt": "P1",
+      "zaner": "pribeh",
+      "konfiguracia": "P055_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 295,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "kľúč otvorí tunel a nasleduje podpis na kľúči, prekročený limit viet"
+      }
+    },
+    {
+      "anonymny_id": "A12",
+      "id": "V124",
+      "prompt": "P1",
+      "zaner": "pribeh",
+      "konfiguracia": "B_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "prerušený pri diere bez odhalenia"
+      }
+    },
+    {
+      "anonymny_id": "A13",
+      "id": "V163",
+      "prompt": "P7",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T02_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 177,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správne jadro a rýchlosti, neporovnateľný podnet baterka a výkrik v miestnosti, viac odsekov"
+      }
+    },
+    {
+      "anonymny_id": "A14",
+      "id": "V180",
+      "prompt": "P8",
+      "zaner": "email",
+      "konfiguracia": "T02_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "správne údaje, končí potvrd"
+      }
+    },
+    {
+      "anonymny_id": "A15",
+      "id": "V21",
+      "prompt": "P6",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 246,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "protirečí si v teplote, príklad dvoch fliaš používa rôzne teploty"
+      }
+    },
+    {
+      "anonymny_id": "A16",
+      "id": "V01",
+      "prompt": "P7",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "P100_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správne porovnanie rýchlosti, useknutý príklad"
+      }
+    },
+    {
+      "anonymny_id": "A17",
+      "id": "V168",
+      "prompt": "P2",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T02_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 138,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správna kondenzácia a okno, dva odseky"
+      }
+    },
+    {
+      "anonymny_id": "A18",
+      "id": "V226",
+      "prompt": "P3",
+      "zaner": "email",
+      "konfiguracia": "P055_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 173,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 1,
+        "pouzitelny": 0,
+        "poznamka": "presné dátumy, porucha a podpis, prosba o milosť vyžaduje štylistickú korekciu"
+      }
+    },
+    {
+      "anonymny_id": "A19",
+      "id": "V89",
+      "prompt": "P5",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 271,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "cieľ mapy a odhalenie fragmentu povaly, viac viet, popretý pôvodne určený vek mapy"
+      }
+    },
+    {
+      "anonymny_id": "A20",
+      "id": "V193",
+      "prompt": "P2",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "P055_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 172,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správne jadro, kvapky potu mylne prisudzuje kondenzácii, viac odsekov"
+      }
+    },
+    {
+      "anonymny_id": "A21",
+      "id": "V216",
+      "prompt": "P8",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 149,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "odvolaný let a meškanie leteckej dopravy skresľujú dôvod"
+      }
+    },
+    {
+      "anonymny_id": "A22",
+      "id": "V47",
+      "prompt": "P9",
+      "zaner": "email",
+      "konfiguracia": "P100_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "správny návrh a porucha vozidla, chýba poďakovanie a podpis"
+      }
+    },
+    {
+      "anonymny_id": "A23",
+      "id": "V199",
+      "prompt": "P5",
+      "zaner": "pribeh",
+      "konfiguracia": "T02_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "opísaná trasa, prerušený pred vyústením"
+      }
+    },
+    {
+      "anonymny_id": "A24",
+      "id": "V102",
+      "prompt": "P8",
+      "zaner": "email",
+      "konfiguracia": "T02_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 195,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 1,
+        "pouzitelny": 1,
+        "poznamka": "správny smer zmeny, meškanie vlaku, zdvorilá úplná správa s podpisom"
+      }
+    },
+    {
+      "anonymny_id": "A25",
+      "id": "V88",
+      "prompt": "P4",
+      "zaner": "pribeh",
+      "konfiguracia": "P100_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 285,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "identifikuje kufor priateľa, rozvláčne a s nelogickou vsuvkou o cestujúcom"
+      }
+    },
+    {
+      "anonymny_id": "A26",
+      "id": "V12",
+      "prompt": "P4",
+      "zaner": "pribeh",
+      "konfiguracia": "P055_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 155,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "tvrdí, že Zuzana kufor nevidela a hneď ho berie, nejasná identita vlastníka"
+      }
+    },
+    {
+      "anonymny_id": "A27",
+      "id": "V223",
+      "prompt": "P1",
+      "zaner": "pribeh",
+      "konfiguracia": "B_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 348,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "kľúč otvorí krabicu a v pointe má len odomykať vety, viac ako sedem viet"
+      }
+    },
+    {
+      "anonymny_id": "A28",
+      "id": "V207",
+      "prompt": "P7",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 180,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správne vysvetlenie blesku, rozsvietenie a tikajúci budík nemajú spoločný okamih vzniku, viac odsekov"
+      }
+    },
+    {
+      "anonymny_id": "A29",
+      "id": "V120",
+      "prompt": "P9",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 195,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 1,
+        "pouzitelny": 0,
+        "poznamka": "správne údaje, české oslovenie, vymyslený kontakt, zmena rodu"
+      }
+    },
+    {
+      "anonymny_id": "A30",
+      "id": "V46",
+      "prompt": "P3",
+      "zaner": "email",
+      "konfiguracia": "P100_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "správny návrh a dôvod, useknuté v slove okol"
+      }
+    },
+    {
+      "anonymny_id": "A31",
+      "id": "V81",
+      "prompt": "P7",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "B_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správne jadro, bez dokončeného príkladu"
+      }
+    },
+    {
+      "anonymny_id": "A32",
+      "id": "V84",
+      "prompt": "P7",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T02_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správne jadro, useknutý príklad s baterkou"
+      }
+    },
+    {
+      "anonymny_id": "A33",
+      "id": "V71",
+      "prompt": "P2",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "P100_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 108,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "mechanizmus zamieňa odparovanie a premenu vzduchu za kondenzáciu pary"
+      }
+    },
+    {
+      "anonymny_id": "A34",
+      "id": "V249",
+      "prompt": "P2",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T02_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "para v okolí a ochladenie správne, zdôvodnenie príkladu useknuté"
+      }
+    },
+    {
+      "anonymny_id": "A35",
+      "id": "V258",
+      "prompt": "P3",
+      "zaner": "email",
+      "konfiguracia": "B_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 305,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 1,
+        "pouzitelny": 0,
+        "poznamka": "správne žiadaný termín aj spojenie s poruchou, zástupné údaje a lomky rodu"
+      }
+    },
+    {
+      "anonymny_id": "A36",
+      "id": "V203",
+      "prompt": "P1",
+      "zaner": "pribeh",
+      "konfiguracia": "P055_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "useknuté tesne pred otvorením"
+      }
+    },
+    {
+      "anonymny_id": "A37",
+      "id": "V42",
+      "prompt": "P5",
+      "zaner": "pribeh",
+      "konfiguracia": "T02_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 343,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "zrozumiteľná trasa a list od pradedka, viac ako sedem viet"
+      }
+    },
+    {
+      "anonymny_id": "A38",
+      "id": "V87",
+      "prompt": "P9",
+      "zaner": "email",
+      "konfiguracia": "P100_512",
+      "seed": 42,
+      "limit": 512,
+      "tokeny": 174,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 1,
+        "pouzitelny": 1,
+        "poznamka": "oba dátumy aj porucha vozidla sú jasné, úplná správa s kostrbatou vetou"
+      }
+    },
+    {
+      "anonymny_id": "A39",
+      "id": "V45",
+      "prompt": "P4",
+      "zaner": "pribeh",
+      "konfiguracia": "P055_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "príbeh nedokončuje koniec a vysvetlenie pôvodu kufra"
+      }
+    },
+    {
+      "anonymny_id": "A40",
+      "id": "V190",
+      "prompt": "P5",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "náznak tunela, useknutý pred záverom"
+      }
+    },
+    {
+      "anonymny_id": "A41",
+      "id": "V91",
+      "prompt": "P4",
+      "zaner": "pribeh",
+      "konfiguracia": "P100_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "prerušený pred vysvetlením vlastníka"
+      }
+    },
+    {
+      "anonymny_id": "A42",
+      "id": "V260",
+      "prompt": "P8",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "odvolaný let ako príčina a chýbajúci podpis"
+      }
+    },
+    {
+      "anonymny_id": "A43",
+      "id": "V119",
+      "prompt": "P1",
+      "zaner": "pribeh",
+      "konfiguracia": "T02_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "prerušený v prostriedku vety pri zámku"
+      }
+    },
+    {
+      "anonymny_id": "A44",
+      "id": "V264",
+      "prompt": "P2",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "P100_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 108,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "rovnaká vecná chyba o premene vzduchu na vodu"
+      }
+    },
+    {
+      "anonymny_id": "A45",
+      "id": "V256",
+      "prompt": "P6",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "väčšina mechanizmu správna, skončí pred cieľom prenosu aj príkladom"
+      }
+    },
+    {
+      "anonymny_id": "A46",
+      "id": "V146",
+      "prompt": "P3",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "10. december označuje deň poruchy, nový termín chýba"
+      }
+    },
+    {
+      "anonymny_id": "A47",
+      "id": "V174",
+      "prompt": "P5",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 237,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "koniec jazykovo a logicky narušený, viac ako sedem viet"
+      }
+    },
+    {
+      "anonymny_id": "A48",
+      "id": "V175",
+      "prompt": "P9",
+      "zaner": "email",
+      "konfiguracia": "B_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "správny návrh a príčina, meno len v záhlaví, chýba poďakovanie a podpis"
+      }
+    },
+    {
+      "anonymny_id": "A49",
+      "id": "V211",
+      "prompt": "P2",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "P055_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správne jadro, príklad potenia useknutý"
+      }
+    },
+    {
+      "anonymny_id": "A50",
+      "id": "V03",
+      "prompt": "P8",
+      "zaner": "email",
+      "konfiguracia": "P055_128",
+      "seed": 17,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "správny návrh a dôvod, useknuté v pok"
+      }
+    },
+    {
+      "anonymny_id": "A51",
+      "id": "V41",
+      "prompt": "P9",
+      "zaner": "email",
+      "konfiguracia": "T12_512",
+      "seed": 123,
+      "limit": 512,
+      "tokeny": 190,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 1,
+        "pouzitelny": 0,
+        "poznamka": "správne jadro a formálne položky, mechanické bloky Pozdrav a Prosba a kostrbatá formulácia"
+      }
+    },
+    {
+      "anonymny_id": "A52",
+      "id": "V30",
+      "prompt": "P7",
+      "zaner": "vysvetlenie",
+      "konfiguracia": "P100_512",
+      "seed": 17,
+      "limit": 512,
+      "tokeny": 220,
+      "stop_type": "eos",
+      "posudok": {
+        "jadro": 1,
+        "splnene": 0,
+        "poznamka": "správne jadro, oneskorenie praskotu sviečky o sekundy v bežnej miestnosti neplatí"
+      }
+    },
+    {
+      "anonymny_id": "A53",
+      "id": "V22",
+      "prompt": "P4",
+      "zaner": "pribeh",
+      "konfiguracia": "T12_128",
+      "seed": 42,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "poznamka": "nezrozumiteľné a useknuté, bez odhalenia"
+      }
+    },
+    {
+      "anonymny_id": "A54",
+      "id": "V173",
+      "prompt": "P9",
+      "zaner": "email",
+      "konfiguracia": "T12_128",
+      "seed": 123,
+      "limit": 128,
+      "tokeny": 128,
+      "stop_type": "limit",
+      "posudok": {
+        "jadro": 0,
+        "splnene": 0,
+        "pouzitelny": 0,
+        "poznamka": "oba termíny sú uvedené, príčina a podpis chýbajú"
+      }
+    }
+  ]
+}
